@@ -156,6 +156,10 @@ python -m server.webapp --narrator ollama --model <모델명>
   <img src="./Image/Input_Text_Comparision.png" width="600">
 </p>
 
+<p align="center">
+  <img src="./Image/Output_Response_Comparision.png" width="600">
+</p>
+
 <h2>
   팀원 소개
 </h2>
