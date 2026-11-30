@@ -176,4 +176,3 @@ python -m server.webapp --narrator ollama --model <모델명>
 
 ## 라이선스 및 출처
 - 게임 규칙은 SRD 5.2(CC-BY-4.0)를 기반으로 합니다.
-- 원본 룰북·시나리오 PDF는 저장소에 포함하지 않습니다.
