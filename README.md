@@ -6,7 +6,7 @@
   D&amp;D 5e 룰북과 시나리오를 근거로 게임을 진행하는 AI 게임 마스터
 </b>
   <br>
-  Team DICE
+  <b>KT CLOUD Generative AI BASIC PROJECT / Team 5 DICE</b>
 </p>
 
 <h2>
