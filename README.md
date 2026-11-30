@@ -63,7 +63,7 @@
 | 게임 엔진 | dataclasses, JSON 데이터 기반 설계, 시드 고정 난수 |
 | 웹 | http.server(표준 라이브러리), HTML · CSS · JavaScript, SVG, Web Audio API |
 | RAG | sentence-transformers (intfloat/multilingual-e5-small), numpy 코사인 유사도, ChromaDB(실험 노트북) |
-| LLM | Ollama, Qwen |
+| LLM | Ollama, Qwen3.5:9B |
 | 평가 | 골든셋 120문항, Hit@k · MRR, GM 정보 노출 수 |
 | 테스트 | unittest |
 | 환경·배포 | Google Colab, Render |
@@ -79,6 +79,9 @@
   <tr><td>입력</td><td>장우창</td><td>입력 분류 · 두 RAG 통합 검색</td><td><code>Jang</code></td></tr>
   <tr><td>출력</td><td>배준호</td><td>대사·장면 생성 · 게임 화면</td><td><code>Bae</code></td></tr>
 </table>
+<p>
+  폴더 내부의 파일은 각 폴더의 README.md 파일에 설염이 작성되어 있습니다.
+</p>
 
 <h2>
   실행 방법
@@ -142,26 +145,17 @@ python -m server.webapp --narrator ollama --model <모델명>
   테스트 결과 및 평가 지표
 </h2>
 
-### 시나리오 RAG — 검색 정확도 (골든셋 120문항, 정답이 상위 3개 안에 든 비율 Hit@3)
+<p align="center">
+  <img src="./Image/Rule_RAG_Comparision.png" width="600">
+</p>
 
-| 방식 | Hit@3 |
-|---|---|
-| 원본 PDF를 글자 수·쪽 단위로 분할 (최고 기록) | 69.2% |
-| 정제 카드 (필터 없음) | 76.7% |
-| 정제 카드 + 상태 필터 | **90.8%** |
+<p align="center">
+  <img src="./Image/Scenario_RAG_Comparision.png" width="600">
+</p>
 
-원본 PDF 대비 약 21.6%p 개선되었습니다.
-
-### 시나리오 RAG — 스포 방지 (GM 정보가 검색 상위 3개에 포함된 질문 수 / 120문항)
-
-| 방식 | 포함된 질문 수 |
-|---|---|
-| 원본 PDF | 72 ~ 120 |
-| 정제 카드 (GM 글 제외) | **0** |
-
-### 게임 엔진
-- 자동 테스트: 139개 통과
-- 장면 1 → 장면 2 전체 플레이 확인 (터미널, 브라우저)
+<p align="center">
+  <img src="./Image/Input_Text_Comparision.png" width="600">
+</p>
 
 <h2>
   팀원 소개
