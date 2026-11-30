@@ -103,8 +103,8 @@ python -m server.webapp --narrator ollama --model <모델명>
 - 터미널 실행: `python -m game.cli`
 - 테스트 실행: `python -m unittest discover -s tests -t .`
 - Colab 실행: `colab/README.md` 참고
-- 배포 URL: https://lining-flattery-penny.ngrok-free.dev/
-  -> 서버(Colab)를 실행할 때만 작동
+- 배포 URL: https://ergonomic-gosling-finishing.ngrok-free.dev
+  -> 서버(Colab)를 실행할 때만 작동 / 주소 무작위 변경
 
 <h2>
   사용 방법
