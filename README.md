@@ -103,7 +103,8 @@ python -m server.webapp --narrator ollama --model <모델명>
 - 터미널 실행: `python -m game.cli`
 - 테스트 실행: `python -m unittest discover -s tests -t .`
 - Colab 실행: `colab/README.md` 참고
-- 배포 URL: (추가 예정)
+- 배포 URL: https://lining-flattery-penny.ngrok-free.dev/
+  -> 서버(Colab)를 실행할 때만 작동
 
 <h2>
   사용 방법
@@ -138,8 +139,6 @@ python -m server.webapp --narrator ollama --model <모델명>
    ‘대화·처리 진단’에서 입력·응답·처리 시간·오류를 확인합니다. ‘대화 복사’와 ‘전체 진단 복사’로 기록을 내보내 재현 및 분석에 활용합니다.
 
 개발자 도구로 변경한 상태와 판정 결과는 테스트 기록에 남으며, 일반 플레이 결과와 구분합니다.
-
-(실행 화면 이미지 추가 예정)
 
 <h2>
   테스트 결과 및 평가 지표
