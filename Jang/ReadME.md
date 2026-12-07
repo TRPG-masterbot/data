@@ -1,3 +1,23 @@
+<h3>Input_Code_0.2.ipynb    -- (2026_12_07 업로드)</h3>
+
+<ul>
+  <li>
+    <small>가중치 키워드 검색 기능 추가 (가중치 적용된 최고 점수 적용)</small>
+  </li>
+  <li>
+    <small>벡터 유사도 검색 기능 추가 (코사인 유사도 >= 0.75)</small>
+  </li>
+  <li>
+    <small>입력 목적 분석 기능 추가</small>
+  </li>
+  <li>
+    <small>단일 사용자 입력 의도 분류 코드로 통합 코드 업로드 필요</small>
+  </li>
+  <li>
+    <small>이전 버전보다 F1 Score 60%p 상승 효과를 보임</small>
+  </li>
+</ul>
+
 <h3>Input_Code_0.14_ver.ipynb    -- (2026_11_23 업로드)</h3>
 
 <ul>
