@@ -1,8 +1,8 @@
-<h3>Kim/bell_water_web.zip    -- (2026_12_08 업로드)</h3>
+<h3>Kim/bell_kim_web.zip    -- (2026_12_08 업로드)</h3>
 
 <ul>
   <li>
-    <small>bell_water_web 게임 UI웹화면(물에 잠긴 종 메인 화면으로 통일) zip파일 업로드. 주소 그대로 열면 물 메인 화면이 열림</small>
+    <small>bell_kim_web 게임 UI웹화면(물에 잠긴 종 메인 화면으로 통일, 예전 bell_kim_web.zip을 이 파일로 교체) zip파일 업로드</small>
   </li>
 </ul>
 
