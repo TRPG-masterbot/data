@@ -2,7 +2,7 @@
 
 <ul>
   <li>
-    <small>bell_kim_web 게임 UI웹화면(물에 잠긴 종 메인 화면으로 통일, 예전 bell_kim_web.zip을 이 파일로 교체) zip파일 업로드</small>
+    <small>bell_kim_web 게임 UI웹화면 zip파일 업로드</small>
   </li>
 </ul>
 
