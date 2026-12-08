@@ -2,7 +2,7 @@
 
 <ul>
   <li>
-    <small>bell_water_web 게임 UI웹화면(물에 잠긴 종 메인 버전) zip파일 업로드. 화면 주소 끝에 ?menu=water 를 붙이면 물 메인 화면이 열림</small>
+    <small>bell_water_web 게임 UI웹화면(물에 잠긴 종 메인 화면으로 통일) zip파일 업로드. 주소 그대로 열면 물 메인 화면이 열림</small>
   </li>
 </ul>
 
