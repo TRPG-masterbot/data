@@ -1,0 +1,362 @@
+[
+ {
+  "set": "golden_test",
+  "q": "바드가 적 주사위 수치 낮추는 능력 쓸 수 있어?",
+  "want": "Level 3: Cutting Words",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "골리앗은 무슨 특별한 능력이 있어?",
+  "want": "Goliath",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_test",
+  "q": "무기 없이 맨손으로 때리면 피해가 얼마나 들어가?",
+  "want": "Unarmed Strike",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "열쇠 없이 자물쇠 따는건 열쇠 있는거에 비해 얼마나 어려워져?",
+  "want": "Lock (10 GP)",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "필요한 물건을 꺼내 쓸 수 있는 마법 옷 있어?",
+  "want": "Robe of Useful Items",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "Is there a magic item that lets me shoot fire rays from my head?",
+  "want": "Circlet of Blasting",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "내 몸 주변으로 퍼지는 효과는 내가 움직이면 같이 움직여?",
+  "want": "Emanation [Area of Effect]",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "어린 금룡은 얼마나 세?",
+  "want": "Young Gold Dragon",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "상대를 짐승으로 바꾸는 주문은 어떤 짐승이든 고를 수 있어?",
+  "want": "Polymorph",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "공격은 어떤 순서로 해?",
+  "want": "Making an Attack",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "드래곤 터틀은 물속에서 얼마나 빨라?",
+  "want": "Dragon Turtle",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "How strong is a horse that pulls a wagon?",
+  "want": "Draft Horse",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "바드는 판정에 실패해도 영감으로 성공으로 바꿀 수 있어?",
+  "want": "Level 14: Peerless Skill",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "몬스터가 가진 장비를 빼앗아서 쓸 수 있어?",
+  "want": "Gear",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "멧돼지 인간 몬스터는 얼마나 세?",
+  "want": "Wereboar",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "들고 다니는 짐 무게도 계산해야 돼?",
+  "want": "Carrying Objects",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "멀티클래스하면 클래스 능력은 어떻게 받아?",
+  "want": "Class Features",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_test",
+  "q": "If I make my saving throw, how much damage do I still take?",
+  "want": "Half Damage",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "물 위를 걸어서 건너게 해 주는 주문 있어?",
+  "want": "Water Walk",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "드워프처럼 되게 해 주는 마법 아이템 있어?",
+  "want": "Belt of Dwarvenkind",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "바드 서브클래스는 언제 골라?",
+  "want": "Level 3: Bard Subclass",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "고블린 대장은 공격 몇 번 해?",
+  "want": "Goblin Boss",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "워록이 무기로 때리면서 체력도 흡수할 수 있어?",
+  "want": "Lifedrinker",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "What spells do dragon sorcerers get for free?",
+  "want": "Level 3: Draconic Spells",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "워록 피해 저항 능력은 저항 종류를 바꿀 수 있어?",
+  "want": "Level 10: Fiendish Resilience",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "아군이 공격 안 당하게 지켜 주는 주문 있어?",
+  "want": "Sanctuary",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "물건을 직접 만들면 재료값이 얼마나 들어?",
+  "want": "Raw Materials",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "먹을 거랑 물을 만들어 내는 주문 있어?",
+  "want": "Create Food and Water",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "식물로 적을 묶는 주문 있어?",
+  "want": "Entangle",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "Can a barbarian hit extra hard instead of taking advantage from reckless attack?",
+  "want": "Level 9: Brutal Strike",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "매머드는 얼마나 세?",
+  "want": "Mammoth",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "죽은 동료를 다른 종족으로 다시 살릴 수 있어?",
+  "want": "Reincarnate",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "모든 방향을 볼 수 있게 해 주는 마법 옷 있어?",
+  "want": "Robe of Eyes",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "캐릭터가 정신적으로 큰 충격을 받으면 어떻게 돼?",
+  "want": "Mental Stress Effects",
+  "type": "GM 도구"
+ },
+ {
+  "set": "golden_test",
+  "q": "용 혈통 소서러 서브클래스 있어?",
+  "want": "Sorcerer Subclass: Draconic Sorcery",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "Is there any reason to buy fancy clothes?",
+  "want": "Clothes, Fine (15 GP)",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "지형을 다르게 보이게 하는 환영 주문 있어?",
+  "want": "Hallucinatory Terrain",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "독이 있는지 알아내는 주문 있어?",
+  "want": "Detect Poison and Disease",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "땅 진동으로 적을 느끼는 감각은 날아다니는 적도 알아?",
+  "want": "Tremorsense",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "힘 대신 민첩으로 공격할 수 있는 무기도 있어?",
+  "want": "Finesse",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "매직 미사일은 몇 발 나가?",
+  "want": "Magic Missile",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "Are there rules for characters getting scared?",
+  "want": "Fear and Mental Stress",
+  "type": "GM 도구"
+ },
+ {
+  "set": "golden_test",
+  "q": "에리니에스는 어떤 몬스터야?",
+  "want": "Erinyes",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "소서러가 잠깐 마법을 강화하는 능력 있어?",
+  "want": "Level 1: Innate Sorcery",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "원뿔 모양 범위는 얼마나 넓어져?",
+  "want": "Cone [Area of Effect]",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "경이로운 물건에는 뭐가 있어?",
+  "want": "Wondrous Items",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "사람을 홀리는 마법 지팡이 있어?",
+  "want": "Staff of Charming",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "What's inside the pack for entertainers?",
+  "want": "Entertainer’s Pack (40 GP)",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "브록은 죽으면 어떻게 돼?",
+  "want": "Vrock",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "적 위치를 알려 주는 완드 있어?",
+  "want": "Wand of Enemy Detection",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "디아블로 4에서는 이 스킬 어떻게 써?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "3.5판에서는 기회 공격이 어떻게 돼?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "크툴루의 부름 TRPG에서 이성 판정은 어떻게 해?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "캐릭터 시트 양식은 어디서 받아?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "온라인으로 같이 플레이할 사이트 추천해 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "Is the D&D movie worth watching?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "우리 파티 도적이 내 아이템을 훔쳤는데 어떻게 해야 돼?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "주말에 같이 할 사람 모집하려면 어디에 올려?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "드래곤 그림 하나 그려 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "다음 판본은 언제 나와?",
+  "want": null,
+  "type": "거절"
+ }
+]
