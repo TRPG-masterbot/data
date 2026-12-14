@@ -58,7 +58,8 @@
   "q": "공격은 어떤 순서로 해?",
   "want": [
    "Making an Attack",
-   "Combat Step by Step"
+   "Combat Step by Step",
+   "Initiative"
   ],
   "type": "규칙"
  },
