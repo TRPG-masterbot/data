@@ -563,6 +563,69 @@
  },
  {
   "set": "golden_test",
+  "q": "소서러가 주문을 보너스 행동으로 빨리 쓸 수 있어?",
+  "want": "Quickened Spell",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "위저드는 준비 안 한 의식 주문도 쓸 수 있어?",
+  "want": "Level 1: Ritual Adept",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "범죄자 배경을 고르면 어떤 재주를 받아?",
+  "want": "Criminal",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_test",
+  "q": "책이나 단서를 조사할 때는 무슨 판정을 해?",
+  "want": "Study [Action]",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "적을 죽이지 않고 기절만 시킬 수 있어?",
+  "want": "Knocking Out a Creature",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "Do I need to buy something to carry my arrows?",
+  "want": [
+   "Ammunition (Varies)",
+   "Quiver (1 GP)"
+  ],
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "지성 있는 마법 물건에 목적을 정해 줄 수 있어?",
+  "want": "Special Purpose",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "What makes a shrieker fungus scream?",
+  "want": "Shrieker Fungus",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "체력이 0이 될 때 한 번 버티게 해 주는 주문 있어?",
+  "want": "Death Ward",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "무기 공격에 주문 능력치를 쓰게 해 주는 소마법 있어?",
+  "want": "True Strike",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
   "q": "디아블로 4에서는 이 스킬 어떻게 써?",
   "want": null,
   "type": "거절"
