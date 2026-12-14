@@ -1,42 +1,42 @@
 [
  {
   "set": "golden",
-  "q": "How much does cover improve a target's Armor Class?",
+  "q": "엄폐하고 있으면 방어도가 얼마나 올라가?",
   "want": "Cover"
  },
  {
   "set": "golden",
-  "q": "When does moving away from an enemy provoke an attack?",
+  "q": "적 옆에서 벗어나면 언제 공격을 당해?",
   "want": "Opportunity Attacks"
  },
  {
   "set": "golden",
-  "q": "How much movement does it cost to stand up after being knocked down?",
+  "q": "넘어진 상태에서 일어나려면 이동력이 얼마나 들어?",
   "want": "Prone"
  },
  {
   "set": "golden",
-  "q": "How far does a torch shed bright light?",
+  "q": "횃불은 얼마나 멀리까지 밝혀?",
   "want": "Torch"
  },
  {
   "set": "golden",
-  "q": "What happens if I shoot a bow while an enemy is right next to me?",
+  "q": "적이 바로 옆에 붙어 있을 때 활을 쏘면 어떻게 돼?",
   "want": "Ranged Attacks in Close Combat"
  },
  {
   "set": "golden",
-  "q": "How is Concentration on a spell broken?",
+  "q": "주문 집중은 언제 깨져?",
   "want": "Concentration"
  },
  {
   "set": "golden",
-  "q": "How many failed death saving throws kill a character?",
+  "q": "죽음 내성 굴림을 몇 번 실패하면 캐릭터가 죽어?",
   "want": "Death Saving Throw"
  },
  {
   "set": "golden",
-  "q": "Do temporary hit points stack with each other?",
+  "q": "임시 체력은 여러 번 받으면 합쳐져?",
   "want": [
    "Temporary Hit Points",
    "They Don’t Stack"
@@ -44,87 +44,87 @@
  },
  {
   "set": "golden",
-  "q": "If a creature grabs hold of me, what condition am I under and what does it do?",
+  "q": "적이 나를 붙잡으면 어떤 상태가 되고 뭐가 불리해?",
   "want": "Grappled"
  },
  {
   "set": "golden",
-  "q": "What does taking the Dodge action do?",
+  "q": "회피 행동을 하면 뭐가 좋아?",
   "want": "Dodge"
  },
  {
   "set": "golden",
-  "q": "How long is a short rest?",
+  "q": "짧은 휴식은 얼마나 걸려?",
   "want": "Short Rest"
  },
  {
   "set": "golden",
-  "q": "How much weight can a character carry based on Strength?",
+  "q": "근력에 따라 캐릭터가 얼마나 무겁게 들 수 있어?",
   "want": "Carrying Capacity"
  },
  {
   "set": "golden",
-  "q": "How does difficult terrain affect movement speed?",
+  "q": "험지에서는 이동 속도가 어떻게 돼?",
   "want": "Difficult Terrain"
  },
  {
   "set": "golden",
-  "q": "How much damage do you take from falling?",
+  "q": "높은 데서 떨어지면 피해를 얼마나 받아?",
   "want": "Falling"
  },
  {
   "set": "golden",
-  "q": "How does the Exhaustion condition affect a creature?",
+  "q": "탈진 상태가 되면 어떤 불이익이 있어?",
   "want": "Exhaustion"
  },
  {
   "set": "golden",
-  "q": "What happens to a creature that is surprised when combat starts?",
+  "q": "전투 시작할 때 기습당하면 어떻게 돼?",
   "want": "Surprise"
  },
  {
   "set": "golden",
-  "q": "What can a blinded creature do?",
+  "q": "눈이 먼 상태에서는 뭘 할 수 있어?",
   "want": "Blinded"
  },
  {
   "set": "golden",
-  "q": "What does the Help action let an ally do?",
+  "q": "돕기 행동을 하면 아군한테 뭐가 좋아?",
   "want": "Help"
  },
  {
   "set": "golden",
-  "q": "How is extra damage from a critical hit calculated?",
+  "q": "치명타가 나면 피해를 어떻게 계산해?",
   "want": "Critical Hit"
  },
  {
   "set": "golden",
-  "q": "What roll do you make to hide from enemies?",
+  "q": "적한테서 숨으려면 무슨 굴림을 해?",
   "want": "Hide"
  },
  {
   "set": "golden",
-  "q": "How far can a creature with darkvision see in the dark?",
+  "q": "암시야가 있으면 어둠 속에서 얼마나 멀리 보여?",
   "want": "Darkvision"
  },
  {
   "set": "golden",
-  "q": "What does being invisible actually give you mechanically?",
+  "q": "투명해지면 규칙상 실제로 뭐가 좋아져?",
   "want": "Invisible"
  },
  {
   "set": "golden",
-  "q": "What is the difficulty class for a very hard task?",
+  "q": "아주 어려운 일의 난이도는 몇이야?",
   "want": "Difficulty Class"
  },
  {
   "set": "golden",
-  "q": "Can you take a bonus action and an action on the same turn?",
+  "q": "한 턴에 행동이랑 보너스 행동을 둘 다 할 수 있어?",
   "want": "Bonus Action"
  },
  {
   "set": "golden",
-  "q": "When you roll two d20s and keep the higher result, what is that called?",
+  "q": "d20을 두 번 굴려서 높은 걸 고르는 걸 뭐라고 해?",
   "want": [
    "Advantage",
    "Roll Two D20s"
@@ -929,5 +929,431 @@
   "q": "늑대가 무리로 싸우면 얼마나 강해져?",
   "want": "Wolf",
   "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "몽크는 매혹이나 공포 상태를 스스로 풀 수 있어?",
+  "want": "Level 10: Self-Restoration",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "싸움 실력 자체를 갈고닦는 파이터 서브클래스 있어?",
+  "want": "Fighter Subclass: Champion",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "소서러는 주문 하나에 메타매직을 두 개 쓸 수 있어?",
+  "want": "Level 7: Sorcery Incarnate",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "소서러가 접촉 주문을 멀리서 쓸 수 있어?",
+  "want": "Distant Spell",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "챔피언 파이터는 치명타를 내면 기회 공격 없이 움직일 수 있어?",
+  "want": "Level 3: Remarkable Athlete",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "파이터는 전투 중에 스스로 체력을 회복할 수 있어?",
+  "want": "Level 1: Second Wind",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "바바리안 분노를 10분 내내 유지할 수 있어?",
+  "want": "Level 15: Persistent Rage",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "파이터는 고른 전투 방식을 나중에 바꿀 수 있어?",
+  "want": "Level 1: Fighting Style",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "생명 권역 클레릭은 채널 디비니티로 여러 명을 한 번에 치료할 수 있어?",
+  "want": "Level 3: Preserve Life",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "위저드는 3레벨 주문을 슬롯 없이 쓸 수 있어?",
+  "want": "Level 20: Signature Spells",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "바드는 아군이 매혹이나 공포 내성에 실패하면 다시 굴리게 해 줄 수 있어?",
+  "want": "Level 7: Countercharm",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_add2",
+  "q": "진시야를 얻는 재주 있어?",
+  "want": "Boon of Truesight",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "주문 슬롯을 써도 가끔 안 줄어들게 해 주는 재주 있어?",
+  "want": "Boon of Spell Recall",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "드래곤본 숨결 공격의 속성은 어떻게 정해?",
+  "want": "Dragonborn",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "멀티클래스하면 경험치는 클래스마다 따로 쌓여?",
+  "want": "Experience Points",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "캐릭터 크기는 뭘로 정해져?",
+  "want": "Size",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "날고 있다가 넘어짐 상태가 되면 떨어져?",
+  "want": "Flying",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_add2",
+  "q": "몬스터 스탯 블록에는 어떤 정보가 적혀 있어?",
+  "want": "Stat Block",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_add2",
+  "q": "아군이 있는 칸을 지나서 이동할 수 있어?",
+  "want": "Moving around Other Creatures",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_add2",
+  "q": "캐릭터가 한 방에 바로 죽을 수도 있어?",
+  "want": "Instant Death",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_add2",
+  "q": "근접 공격은 무엇으로 할 수 있어?",
+  "want": "Melee Attacks",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_add2",
+  "q": "탐험 중에 함정 찾기랑 동료 돕기를 동시에 할 수 있어?",
+  "want": "One Thing at a Time",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_add2",
+  "q": "맞히면 적 이동 속도를 줄이는 무기 숙련 효과 있어?",
+  "want": "Slow",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "대장장이 도구로는 뭘 만들 수 있어?",
+  "want": "Smith’s Tools (20 GP)",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "부싯깃 통으로 횃불을 켜는 데 얼마나 걸려?",
+  "want": "Tinderbox (5 SP)",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "한 번 휘둘러서 옆에 있는 적까지 벨 수 있는 무기 효과 있어?",
+  "want": "Cleave",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "드루이드는 나무 지팡이를 주문 도구로 쓸 수 있어?",
+  "want": "Druidic Focus (Varies)",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "방패 두 개를 같이 들 수 있어?",
+  "want": "One at a Time",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "날아다니는 탈것에 타려면 특별한 안장이 필요해?",
+  "want": "Saddles",
+  "type": "장비"
+ },
+ {
+  "set": "golden_add2",
+  "q": "+1 방패는 방어도를 얼마나 올려 줘?",
+  "want": "Shield, +1, +2, or +3",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "무기에 바르면 +3 무기가 되는 기름 있어?",
+  "want": "Oil of Sharpness",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "물약을 마시는 데 무슨 행동이 들어?",
+  "want": "Potions",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "뿌리면 주변 사람들이 재채기하게 만드는 가루 있어?",
+  "want": "Dust of Sneezing and Choking",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "주문에 맞서게 도와주는 마법 방패 아이템 있어?",
+  "want": "Spellguard Shield",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "읽으면 지혜가 오르는 책 있어?",
+  "want": "Tome of Understanding",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "구조물한테 특히 강한 둔기 있어?",
+  "want": "Mace of Smiting",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "넣은 걸 먹어 버리는 가방 있어?",
+  "want": "Bag of Devouring",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "치명타를 내면 생명력을 빼앗는 검 있어?",
+  "want": "Sword of Life Stealing",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "벽을 잘 타게 해 주는 물약 있어?",
+  "want": "Potion of Climbing",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_add2",
+  "q": "거대 올빼미는 말을 할 수 있어?",
+  "want": "Giant Owl",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "비히르는 번개에 면역이야?",
+  "want": "Behir",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "오커 젤리는 베는 공격이 통해?",
+  "want": "Ochre Jelly",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "프테라노돈은 날아서 빠질 때 기회 공격을 당해?",
+  "want": "Pteranodon",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "다이어 울프한테 물리면 넘어져?",
+  "want": "Dire Wolf",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "유니콘은 텔레파시를 쓸 수 있어?",
+  "want": "Unicorn",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "거대 대머리수리는 무리 지어 싸우면 더 잘 맞혀?",
+  "want": "Giant Vulture",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "메두사는 한 턴에 공격을 몇 번 해?",
+  "want": "Medusa",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "성체 금룡은 물속에서 숨 쉴 수 있어?",
+  "want": "Adult Gold Dragon",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "해골 군마는 둔기에 약해?",
+  "want": "Warhorse Skeleton",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "거대 두꺼비는 얼마나 멀리 뛰어?",
+  "want": "Giant Toad",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "새끼 백룡은 얼음 위를 자유롭게 다녀?",
+  "want": "White Dragon Wyrmling",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_add2",
+  "q": "적을 눈멀게 하거나 귀먹게 하는 주문 있어?",
+  "want": "Blindness/Deafness",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "조건이 맞으면 나타나는 환영을 미리 걸어 둘 수 있어?",
+  "want": "Programmed Illusion",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "주변 아군 내성 굴림을 모두 유리하게 해 주는 주문 있어?",
+  "want": "Holy Aura",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "독 피해를 주는 안개를 만드는 주문 있어?",
+  "want": "Cloudkill",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "날씨를 미리 알려 주는 소마법 있어?",
+  "want": "Druidcraft",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "바람으로 적을 밀어내는 주문 있어?",
+  "want": "Gust of Wind",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "냉기 주문에 맞아 죽으면 얼어붙은 조각상이 돼?",
+  "want": "Cone of Cold",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "칼날로 된 벽을 만드는 주문 있어?",
+  "want": "Blade Barrier",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "체력을 한 번에 70 회복시키는 주문 있어?",
+  "want": "Heal",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "상대에게 행동을 제안해서 따르게 하는 주문은 몇 단어까지 말할 수 있어?",
+  "want": "Suggestion",
+  "type": "주문"
+ },
+ {
+  "set": "golden_add2",
+  "q": "전투 난이도에 맞춰 경험치 예산은 어떻게 정해?",
+  "want": "Step 2: Determine Your XP Budget",
+  "type": "GM 도구"
+ },
+ {
+  "set": "golden_add2",
+  "q": "미끄러운 얼음 위를 지나가면 넘어져?",
+  "want": "Slippery Ice",
+  "type": "GM 도구"
+ },
+ {
+  "set": "golden_add2",
+  "q": "패스파인더에서 고블린 종족 능력은 뭐야?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "크툴루의 부름에서 광기 판정은 어떻게 해?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "2014년 플레이어 핸드북 PDF 어디서 받아?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "우리 파티 이름 지어 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "미니어처 색칠은 어떻게 해?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "내일 날씨 어때?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "드래곤랜스 소설 읽는 순서 알려 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_add2",
+  "q": "오프라인 TRPG 모임은 어디서 찾아?",
+  "want": null,
+  "type": "거절"
  }
 ]
