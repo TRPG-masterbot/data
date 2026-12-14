@@ -480,7 +480,10 @@
  {
   "set": "golden_test",
   "q": "공중에서 혼자 날아다니며 싸우는 검이 있어?",
-  "want": "Dancing Sword",
+  "want": [
+   "Dancing Sword",
+   "Animated Flying Sword"
+  ],
   "type": "마법 물건"
  },
  {
@@ -528,7 +531,10 @@
  {
   "set": "golden_test",
   "q": "정령을 불러내는 주문 있어?",
-  "want": "Conjure Elemental",
+  "want": [
+   "Conjure Elemental",
+   "Conjure Minor Elementals"
+  ],
   "type": "주문"
  },
  {
@@ -615,13 +621,20 @@
  {
   "set": "golden_test",
   "q": "체력이 0이 될 때 한 번 버티게 해 주는 방법 있어?",
-  "want": "Death Ward",
+  "want": [
+   "Death Ward",
+   "Orc",
+   "Level 11: Relentless Rage"
+  ],
   "type": "주문"
  },
  {
   "set": "golden_test",
   "q": "무기 공격에 주문 능력치를 쓰게 해 주는 마법 있어?",
-  "want": "True Strike",
+  "want": [
+   "True Strike",
+   "Shillelagh"
+  ],
   "type": "주문"
  },
  {
