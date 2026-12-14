@@ -56,7 +56,10 @@
  {
   "set": "golden_test",
   "q": "공격은 어떤 순서로 해?",
-  "want": "Making an Attack",
+  "want": [
+   "Making an Attack",
+   "Combat Step by Step"
+  ],
   "type": "규칙"
  },
  {
@@ -68,7 +71,10 @@
  {
   "set": "golden_test",
   "q": "How strong is a horse that pulls a wagon?",
-  "want": "Draft Horse",
+  "want": [
+   "Draft Horse",
+   "Mounts and Cargo"
+  ],
   "type": "몬스터"
  },
  {
@@ -80,7 +86,10 @@
  {
   "set": "golden_test",
   "q": "몬스터가 가진 장비를 빼앗아서 쓸 수 있어?",
-  "want": "Gear",
+  "want": [
+   "Gear",
+   "Equipping a Monster with Other Items"
+  ],
   "type": "몬스터"
  },
  {
@@ -92,7 +101,10 @@
  {
   "set": "golden_test",
   "q": "들고 다니는 짐 무게도 계산해야 돼?",
-  "want": "Carrying Objects",
+  "want": [
+   "Carrying Objects",
+   "Carrying Capacity"
+  ],
   "type": "규칙"
  },
  {
@@ -248,7 +260,10 @@
  {
   "set": "golden_test",
   "q": "Are there rules for characters getting scared?",
-  "want": "Fear and Mental Stress",
+  "want": [
+   "Fear and Mental Stress",
+   "Fear Effects"
+  ],
   "type": "GM 도구"
  },
  {
