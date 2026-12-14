@@ -77,7 +77,7 @@
  {
   "set": "golden_ko",
   "q": "탈것으로 쓰는 말은 얼마야?",
-  "want": "Riding Horse"
+  "want": "Mounts and Other Animals"
  },
  {
   "set": "golden_ko",
@@ -296,7 +296,7 @@
  {
   "set": "golden_add",
   "q": "로그 5레벨이면 암습 피해가 몇 개 주사위야?",
-  "want": ["Level 1: Sneak Attack", "Level 3: Steady Aim"],
+  "want": ["Level 1: Sneak Attack", "Rogue Features"],
   "type": "표"
  },
  {
@@ -374,7 +374,7 @@
  {
   "set": "golden_add",
   "q": "바바리안 분노는 몇 번 쓸 수 있어?",
-  "want": "Level 1: Rage",
+  "want": ["Level 1: Rage", "Barbarian Features"],
   "type": "클래스"
  },
  {
