@@ -1,134 +1,13 @@
 [
  {
   "set": "golden",
-  "q": "엄폐하고 있으면 방어도가 얼마나 올라가?",
-  "want": "Cover"
- },
- {
-  "set": "golden",
-  "q": "적 옆에서 벗어나면 언제 공격을 당해?",
-  "want": "Opportunity Attacks"
- },
- {
-  "set": "golden",
-  "q": "넘어진 상태에서 일어나려면 이동력이 얼마나 들어?",
-  "want": "Prone"
- },
- {
-  "set": "golden",
   "q": "횃불은 얼마나 멀리까지 밝혀?",
   "want": "Torch"
  },
  {
   "set": "golden",
-  "q": "적이 바로 옆에 붙어 있을 때 활을 쏘면 어떻게 돼?",
-  "want": "Ranged Attacks in Close Combat"
- },
- {
-  "set": "golden",
-  "q": "주문 집중은 언제 깨져?",
-  "want": "Concentration"
- },
- {
-  "set": "golden",
-  "q": "죽음 내성 굴림을 몇 번 실패하면 캐릭터가 죽어?",
-  "want": "Death Saving Throw"
- },
- {
-  "set": "golden",
-  "q": "임시 체력은 여러 번 받으면 합쳐져?",
-  "want": [
-   "Temporary Hit Points",
-   "They Don’t Stack"
-  ]
- },
- {
-  "set": "golden",
-  "q": "적이 나를 붙잡으면 어떤 상태가 되고 뭐가 불리해?",
-  "want": "Grappled"
- },
- {
-  "set": "golden",
-  "q": "회피 행동을 하면 뭐가 좋아?",
-  "want": "Dodge"
- },
- {
-  "set": "golden",
-  "q": "짧은 휴식은 얼마나 걸려?",
-  "want": "Short Rest"
- },
- {
-  "set": "golden",
-  "q": "근력에 따라 캐릭터가 얼마나 무겁게 들 수 있어?",
-  "want": "Carrying Capacity"
- },
- {
-  "set": "golden",
-  "q": "험지에서는 이동 속도가 어떻게 돼?",
-  "want": "Difficult Terrain"
- },
- {
-  "set": "golden",
-  "q": "높은 데서 떨어지면 피해를 얼마나 받아?",
-  "want": "Falling"
- },
- {
-  "set": "golden",
-  "q": "탈진 상태가 되면 어떤 불이익이 있어?",
-  "want": "Exhaustion"
- },
- {
-  "set": "golden",
-  "q": "전투 시작할 때 기습당하면 어떻게 돼?",
-  "want": "Surprise"
- },
- {
-  "set": "golden",
-  "q": "눈이 먼 상태에서는 뭘 할 수 있어?",
-  "want": "Blinded"
- },
- {
-  "set": "golden",
-  "q": "돕기 행동을 하면 아군한테 뭐가 좋아?",
-  "want": "Help"
- },
- {
-  "set": "golden",
-  "q": "치명타가 나면 피해를 어떻게 계산해?",
-  "want": "Critical Hit"
- },
- {
-  "set": "golden",
-  "q": "적한테서 숨으려면 무슨 굴림을 해?",
-  "want": "Hide"
- },
- {
-  "set": "golden",
   "q": "암시야가 있으면 어둠 속에서 얼마나 멀리 보여?",
   "want": "Darkvision"
- },
- {
-  "set": "golden",
-  "q": "투명해지면 규칙상 실제로 뭐가 좋아져?",
-  "want": "Invisible"
- },
- {
-  "set": "golden",
-  "q": "아주 어려운 일의 난이도는 몇이야?",
-  "want": "Difficulty Class"
- },
- {
-  "set": "golden",
-  "q": "한 턴에 행동이랑 보너스 행동을 둘 다 할 수 있어?",
-  "want": "Bonus Action"
- },
- {
-  "set": "golden",
-  "q": "d20을 두 번 굴려서 높은 걸 고르는 걸 뭐라고 해?",
-  "want": [
-   "Advantage",
-   "Roll Two D20s"
-  ]
  },
  {
   "set": "golden_ko",
@@ -147,21 +26,6 @@
  },
  {
   "set": "golden_ko",
-  "q": "기절하면 움직이거나 말할 수 있어?",
-  "want": "Stunned"
- },
- {
-  "set": "golden_ko",
-  "q": "의식을 잃으면 들고 있던 걸 떨어뜨려?",
-  "want": "Unconscious"
- },
- {
-  "set": "golden_ko",
-  "q": "밧줄에 묶여서 움직일 수 없으면 무슨 상태야?",
-  "want": "Restrained"
- },
- {
-  "set": "golden_ko",
   "q": "매료된 상태에서 나를 홀린 상대를 공격해도 돼?",
   "want": "Charmed"
  },
@@ -172,43 +36,8 @@
  },
  {
   "set": "golden_ko",
-  "q": "긴 휴식은 몇 시간 쉬어야 해?",
-  "want": "Long Rest"
- },
- {
-  "set": "golden_ko",
-  "q": "전투 시작할 때 누가 먼저 움직일지 어떻게 정해?",
-  "want": "Initiative"
- },
- {
-  "set": "golden_ko",
-  "q": "이번 턴에 더 멀리 이동하려면 무슨 행동을 해?",
-  "want": "Dash"
- },
- {
-  "set": "golden_ko",
   "q": "적한테 기회 공격 안 맞고 도망가려면?",
   "want": ["Disengage", "Opportunity Attacks"]
- },
- {
-  "set": "golden_ko",
-  "q": "상대가 뭔가 하면 그때 반응해서 행동하려면 어떻게 해?",
-  "want": "Ready"
- },
- {
-  "set": "golden_ko",
-  "q": "숨겨진 걸 찾으려면 어떤 행동을 해야 해?",
-  "want": "Search"
- },
- {
-  "set": "golden_ko",
-  "q": "상대를 설득하거나 협박하려면 무슨 행동이야?",
-  "want": "Influence"
- },
- {
-  "set": "golden_ko",
-  "q": "주문을 쓰는 행동은 뭐라고 불러?",
-  "want": "Magic"
  },
  {
   "set": "golden_ko",
@@ -222,11 +51,6 @@
  },
  {
   "set": "golden_ko",
-  "q": "말을 타고 싸울 때 규칙이 있어?",
-  "want": "Mounted Combat"
- },
- {
-  "set": "golden_ko",
   "q": "안개가 짙은 곳에서는 시야가 어떻게 돼?",
   "want": ["Heavily Obscured", "Obscured Areas"]
  },
@@ -237,11 +61,6 @@
  },
  {
   "set": "golden_ko",
-  "q": "피해에 저항이 있으면 얼마나 줄어?",
-  "want": "Resistance"
- },
- {
-  "set": "golden_ko",
   "q": "약점이 있는 몬스터는 피해를 얼마나 더 받아?",
   "want": ["Vulnerability", "Resistance and Vulnerability"]
  },
@@ -249,11 +68,6 @@
   "set": "golden_ko",
   "q": "화살통에는 화살이 몇 개 들어가?",
   "want": "Quiver"
- },
- {
-  "set": "golden_ko",
-  "q": "작은 유리병에는 몇 온스가 들어가?",
-  "want": "Vial"
  },
  {
   "set": "golden_ko",
@@ -277,19 +91,6 @@
  },
  {
   "set": "golden_new",
-  "q": "쉬어서 체력을 회복하려면 시간이 얼마나 걸려?",
-  "want": [
-   "Short Rest",
-   "Long Rest"
-  ]
- },
- {
-  "set": "golden_new",
-  "q": "밤새 푹 자면 얼마나 회복돼?",
-  "want": "Long Rest"
- },
- {
-  "set": "golden_new",
   "q": "높은 데서 뛰어내리면 얼마의 피해를 받지?",
   "want": "Falling"
  },
@@ -300,52 +101,18 @@
  },
  {
   "set": "golden_new",
-  "q": "짐을 얼마나 들고 다닐 수 있어?",
-  "want": "Carrying Capacity"
- },
- {
-  "set": "golden_new",
   "q": "주사위가 최고로 나오면 피해가 더 들어가?",
   "want": "Critical Hit"
  },
  {
   "set": "golden_new",
-  "q": "무기 두 개를 양손에 들고 싸울 수 있어?",
-  "want": [
-   "Light",
-   "Two-Weapon Fighting"
-  ]
- },
- {
-  "set": "golden_new",
   "q": "말을 타고 싸울 때 규칙이 달라져?",
-  "want": [
-   "Mounted Combat",
-   "Mounting and Dismounting"
-  ]
- },
- {
-  "set": "golden_new",
-  "q": "상대의 마법을 막는 마법 있어?",
-  "want": "Counterspell"
- },
- {
-  "set": "golden_new",
-  "q": "불을 만드는 마법이 있어?",
-  "want": [
-   "Produce Flame",
-   "Flame Blade",
-   "Fire Bolt",
-   "Burning Hands"
-  ]
+  "want": ["Mounted Combat", "Mounting and Dismounting"]
  },
  {
   "set": "golden_new",
   "q": "힐은 얼마나 회복시켜?",
-  "want": [
-   "Cure Wounds",
-   "Healing Word"
-  ]
+  "want": ["Cure Wounds", "Healing Word"]
  },
  {
   "set": "golden_new",
@@ -354,53 +121,20 @@
  },
  {
   "set": "golden_add",
-  "q": "캐릭터 배경을 정할 수 있어?",
-  "want": [
-   "Choose a Background",
-   "Character Backgrounds"
-  ],
-  "type": "사용자"
- },
- {
-  "set": "golden_add",
   "q": "레벨을 올리려면 어떻게 해야 해?",
-  "want": [
-   "Level Advancement",
-   "Gaining a Level"
-  ],
-  "type": "사용자"
- },
- {
-  "set": "golden_add",
-  "q": "추가공격 하고싶은데 방법이 뭐야?",
-  "want": [
-   "Level 5: Extra Attack",
-   "Extra Attack"
-  ],
+  "want": ["Level Advancement", "Gaining a Level"],
   "type": "사용자"
  },
  {
   "set": "golden_add",
   "q": "웨폰 마스터리가 무슨 스킬이야?",
-  "want": [
-   "Level 1: Weapon Mastery",
-   "Mastery Properties"
-  ],
-  "type": "사용자"
- },
- {
-  "set": "golden_add",
-  "q": "바드 클래스의 장점이 있을까?",
-  "want": ["Bard Class Features"],
+  "want": ["Level 1: Weapon Mastery", "Mastery Properties"],
   "type": "사용자"
  },
  {
   "set": "golden_add",
   "q": "레인저 11레벨엔 무슨 스킬 배울 수 있어?",
-  "want": [
-   "Level 11: Superior Hunter’s Prey",
-   "Ranger Class Features"
-  ],
+  "want": ["Level 11: Superior Hunter’s Prey", "Ranger Class Features"],
   "type": "사용자"
  },
  {
@@ -418,11 +152,7 @@
  {
   "set": "golden_add",
   "q": "필기도구는 어떻게 얻을 수 있어?",
-  "want": [
-   "Ink Pen (2 CP)",
-   "Ink (10 GP)",
-   "Calligrapher’s Supplies (10 GP)"
-  ],
+  "want": ["Ink Pen (2 CP)", "Ink (10 GP)", "Calligrapher’s Supplies (10 GP)"],
   "type": "사용자"
  },
  {
@@ -434,12 +164,7 @@
  {
   "set": "golden_add",
   "q": "순간이동하는 방법이 뭐가 있어?",
-  "want": [
-   "Teleportation",
-   "Misty Step",
-   "Teleport",
-   "Dimension Door"
-  ],
+  "want": ["Teleportation", "Misty Step", "Teleport", "Dimension Door"],
   "type": "사용자"
  },
  {
@@ -450,12 +175,6 @@
  },
  {
   "set": "golden_add",
-  "q": "다음 세션은 언제 해?",
-  "want": null,
-  "type": "거절"
- },
- {
-  "set": "golden_add",
   "q": "가장 센 클래스 하나만 골라 줘",
   "want": null,
   "type": "거절"
@@ -463,24 +182,6 @@
  {
   "set": "golden_add",
   "q": "발더스 게이트 3에서는 이 규칙이 어떻게 달라?",
-  "want": null,
-  "type": "거절"
- },
- {
-  "set": "golden_add",
-  "q": "패스파인더 2판 규칙으로는 어떻게 돼?",
-  "want": null,
-  "type": "거절"
- },
- {
-  "set": "golden_add",
-  "q": "주사위 세트는 어디서 사는 게 좋아?",
-  "want": null,
-  "type": "거절"
- },
- {
-  "set": "golden_add",
-  "q": "우리 GM이 정한 하우스룰 알려 줘",
   "want": null,
   "type": "거절"
  },
@@ -504,12 +205,6 @@
  },
  {
   "set": "golden_add",
-  "q": "4판에서 치유 서지는 어떻게 써?",
-  "want": null,
-  "type": "거절"
- },
- {
-  "set": "golden_add",
   "q": "콩 주머니에서 과일나무가 나오면 그 과일은 얼마 동안 효과가 있어?",
   "want": "Bag of Beans",
   "type": "경계"
@@ -518,12 +213,6 @@
   "set": "golden_add",
   "q": "인스턴트 포트리스 탑의 문은 어떻게 열어?",
   "want": "Instant Fortress",
-  "type": "경계"
- },
- {
-  "set": "golden_add",
-  "q": "언데드 생성으로 만든 언데드를 계속 부리려면 어떻게 해야 해?",
-  "want": "Create Undead",
   "type": "경계"
  },
  {
@@ -589,16 +278,7 @@
  {
   "set": "golden_add",
   "q": "하루 생활비를 넉넉하게 쓰면 얼마나 들어?",
-  "want": [
-   "Lifestyle Expenses",
-   "Comfortable (2 GP per Day)"
-  ],
-  "type": "표"
- },
- {
-  "set": "golden_add",
-  "q": "멀리뛰기는 몇 피트까지 뛸 수 있어?",
-  "want": "Long Jump",
+  "want": ["Lifestyle Expenses", "Comfortable (2 GP per Day)"],
   "type": "표"
  },
  {
@@ -616,10 +296,7 @@
  {
   "set": "golden_add",
   "q": "로그 5레벨이면 암습 피해가 몇 개 주사위야?",
-  "want": [
-   "Level 1: Sneak Attack",
-   "Level 3: Steady Aim"
-  ],
+  "want": ["Level 1: Sneak Attack", "Level 3: Steady Aim"],
   "type": "표"
  },
  {
@@ -630,17 +307,8 @@
  },
  {
   "set": "golden_add",
-  "q": "횃불 하나는 몇 시간 타?",
-  "want": "Torch (1 CP)",
-  "type": "표"
- },
- {
-  "set": "golden_add",
   "q": "치유 물약을 마시면 체력이 얼마나 회복돼?",
-  "want": [
-   "Potion of Healing (50 GP)",
-   "Potions of Healing"
-  ],
+  "want": ["Potion of Healing (50 GP)", "Potions of Healing"],
   "type": "표"
  },
  {
@@ -652,10 +320,7 @@
  {
   "set": "golden_add",
   "q": "투명해지는 주문이 있어?",
-  "want": [
-   "Invisibility",
-   "Greater Invisibility"
-  ],
+  "want": ["Invisibility", "Greater Invisibility"],
   "type": "주문"
  },
  {
@@ -667,27 +332,13 @@
  {
   "set": "golden_add",
   "q": "죽은 동료를 되살리는 주문은 뭐가 있어?",
-  "want": [
-   "Revivify",
-   "Raise Dead",
-   "Resurrection",
-   "True Resurrection"
-  ],
+  "want": ["Revivify", "Raise Dead", "Resurrection", "True Resurrection"],
   "type": "주문"
  },
  {
   "set": "golden_add",
   "q": "독에 걸린 걸 마법으로 치료할 수 있어?",
-  "want": [
-   "Lesser Restoration",
-   "Protection from Poison"
-  ],
-  "type": "주문"
- },
- {
-  "set": "golden_add",
-  "q": "물속에서 숨 쉬게 해 주는 마법 있어?",
-  "want": "Water Breathing",
+  "want": ["Lesser Restoration", "Protection from Poison"],
   "type": "주문"
  },
  {
@@ -706,12 +357,6 @@
   "set": "golden_add",
   "q": "이미 걸린 마법을 없애려면?",
   "want": "Dispel Magic",
-  "type": "주문"
- },
- {
-  "set": "golden_add",
-  "q": "주문 슬롯은 어떻게 회복해?",
-  "want": "Spell Slots",
   "type": "주문"
  },
  {
@@ -735,10 +380,7 @@
  {
   "set": "golden_add",
   "q": "팔라딘은 강타를 어떻게 써?",
-  "want": [
-   "Level 2: Paladin’s Smite",
-   "Divine Smite"
-  ],
+  "want": ["Level 2: Paladin’s Smite", "Divine Smite"],
   "type": "클래스"
  },
  {
@@ -756,28 +398,19 @@
  {
   "set": "golden_add",
   "q": "소서러 메타매직 종류 알려 줘",
-  "want": [
-   "Level 2: Metamagic",
-   "Metamagic Options"
-  ],
+  "want": ["Level 2: Metamagic", "Metamagic Options"],
   "type": "클래스"
  },
  {
   "set": "golden_add",
   "q": "워록은 어떤 기원을 고를 수 있어?",
-  "want": [
-   "Level 1: Eldritch Invocations",
-   "Eldritch Invocation Options"
-  ],
+  "want": ["Level 1: Eldritch Invocations", "Eldritch Invocation Options"],
   "type": "클래스"
  },
  {
   "set": "golden_add",
   "q": "클레릭은 언데드한테 어떤 능력을 써?",
-  "want": [
-   "Level 5: Sear Undead",
-   "Level 2: Channel Divinity"
-  ],
+  "want": ["Level 5: Sear Undead", "Level 2: Channel Divinity"],
   "type": "클래스"
  },
  {
@@ -800,39 +433,6 @@
  },
  {
   "set": "golden_add",
-  "q": "경계 재주를 찍으면 뭐가 좋아져?",
-  "want": "Alert",
-  "type": "클래스"
- },
- {
-  "set": "golden_add",
-  "q": "붙잡기 잘하는 재주가 있어?",
-  "want": "Grappler",
-  "type": "클래스"
- },
- {
-  "set": "golden_add",
-  "q": "숙련 없는 갑옷을 입으면 어떻게 돼?",
-  "want": [
-   "Armor Training",
-   "Light, Medium, or Heavy Armor"
-  ],
-  "type": "장비"
- },
- {
-  "set": "golden_add",
-  "q": "방패를 들면 방어도가 얼마나 올라?",
-  "want": "Shield",
-  "type": "장비"
- },
- {
-  "set": "golden_add",
-  "q": "넘어뜨리기 마스터리는 어떻게 써?",
-  "want": "Topple",
-  "type": "장비"
- },
- {
-  "set": "golden_add",
   "q": "도둑 도구로 뭘 할 수 있어?",
   "want": "Thieves’ Tools (25 GP)",
   "type": "장비"
@@ -840,40 +440,25 @@
  {
   "set": "golden_add",
   "q": "짐을 많이 넣을 수 있는 가방이 있어?",
-  "want": [
-   "Bag of Holding",
-   "Handy Haversack"
-  ],
+  "want": ["Bag of Holding", "Handy Haversack"],
   "type": "장비"
  },
  {
   "set": "golden_add",
   "q": "마법 물품은 몇 개까지 조율할 수 있어?",
-  "want": [
-   "No More Than Three Items",
-   "Attunement"
-  ],
+  "want": ["No More Than Three Items", "Attunement"],
   "type": "장비"
  },
  {
   "set": "golden_add",
   "q": "저주받은 마법 물품은 어떻게 알아봐?",
-  "want": [
-   "Cursed Items",
-   "Cursed Magic Items"
-  ],
+  "want": ["Cursed Items", "Cursed Magic Items"],
   "type": "장비"
  },
  {
   "set": "golden_add",
   "q": "날아다니게 해 주는 마법 물품 있어?",
-  "want": [
-   "Broom of Flying",
-   "Carpet of Flying",
-   "Winged Boots",
-   "Wings of Flying",
-   "Potion of Flying"
-  ],
+  "want": ["Broom of Flying", "Carpet of Flying", "Winged Boots", "Wings of Flying", "Potion of Flying"],
   "type": "장비"
  },
  {
@@ -885,19 +470,13 @@
  {
   "set": "golden_add",
   "q": "숨겨진 구덩이 함정에 빠지면?",
-  "want": [
-   "Hidden Pit",
-   "Spiked Pit"
-  ],
+  "want": ["Hidden Pit", "Spiked Pit"],
   "type": "환경"
  },
  {
   "set": "golden_add",
   "q": "독은 어디서 살 수 있어?",
-  "want": [
-   "Purchasing Poison",
-   "Poison, Basic (100 GP)"
-  ],
+  "want": ["Purchasing Poison", "Poison, Basic (100 GP)"],
   "type": "환경"
  },
  {
@@ -950,12 +529,6 @@
  },
  {
   "set": "golden_add2",
-  "q": "소서러가 접촉 주문을 멀리서 쓸 수 있어?",
-  "want": "Distant Spell",
-  "type": "클래스"
- },
- {
-  "set": "golden_add2",
   "q": "챔피언 파이터는 치명타를 내면 기회 공격 없이 움직일 수 있어?",
   "want": "Level 3: Remarkable Athlete",
   "type": "클래스"
@@ -1004,24 +577,6 @@
  },
  {
   "set": "golden_add2",
-  "q": "주문 슬롯을 써도 가끔 안 줄어들게 해 주는 재주 있어?",
-  "want": "Boon of Spell Recall",
-  "type": "캐릭터"
- },
- {
-  "set": "golden_add2",
-  "q": "드래곤본 숨결 공격의 속성은 어떻게 정해?",
-  "want": "Dragonborn",
-  "type": "캐릭터"
- },
- {
-  "set": "golden_add2",
-  "q": "멀티클래스하면 경험치는 클래스마다 따로 쌓여?",
-  "want": "Experience Points",
-  "type": "캐릭터"
- },
- {
-  "set": "golden_add2",
   "q": "캐릭터 크기는 뭘로 정해져?",
   "want": "Size",
   "type": "캐릭터"
@@ -1030,12 +585,6 @@
   "set": "golden_add2",
   "q": "날고 있다가 넘어짐 상태가 되면 떨어져?",
   "want": "Flying",
-  "type": "규칙"
- },
- {
-  "set": "golden_add2",
-  "q": "몬스터 스탯 블록에는 어떤 정보가 적혀 있어?",
-  "want": "Stat Block",
   "type": "규칙"
  },
  {
@@ -1052,12 +601,6 @@
  },
  {
   "set": "golden_add2",
-  "q": "근접 공격은 무엇으로 할 수 있어?",
-  "want": "Melee Attacks",
-  "type": "규칙"
- },
- {
-  "set": "golden_add2",
   "q": "탐험 중에 함정 찾기랑 동료 돕기를 동시에 할 수 있어?",
   "want": "One Thing at a Time",
   "type": "규칙"
@@ -1066,12 +609,6 @@
   "set": "golden_add2",
   "q": "맞히면 적 이동 속도를 줄이는 무기 숙련 효과 있어?",
   "want": "Slow",
-  "type": "장비"
- },
- {
-  "set": "golden_add2",
-  "q": "대장장이 도구로는 뭘 만들 수 있어?",
-  "want": "Smith’s Tools (20 GP)",
   "type": "장비"
  },
  {
@@ -1090,12 +627,6 @@
   "set": "golden_add2",
   "q": "드루이드는 나무 지팡이를 주문 도구로 쓸 수 있어?",
   "want": "Druidic Focus (Varies)",
-  "type": "장비"
- },
- {
-  "set": "golden_add2",
-  "q": "방패 두 개를 같이 들 수 있어?",
-  "want": "One at a Time",
   "type": "장비"
  },
  {
@@ -1138,12 +669,6 @@
   "set": "golden_add2",
   "q": "읽으면 지혜가 오르는 책 있어?",
   "want": "Tome of Understanding",
-  "type": "마법 물건"
- },
- {
-  "set": "golden_add2",
-  "q": "구조물한테 특히 강한 둔기 있어?",
-  "want": "Mace of Smiting",
   "type": "마법 물건"
  },
  {
@@ -1300,12 +825,6 @@
   "set": "golden_add2",
   "q": "전투 난이도에 맞춰 경험치 예산은 어떻게 정해?",
   "want": "Step 2: Determine Your XP Budget",
-  "type": "GM 도구"
- },
- {
-  "set": "golden_add2",
-  "q": "미끄러운 얼음 위를 지나가면 넘어져?",
-  "want": "Slippery Ice",
   "type": "GM 도구"
  },
  {
