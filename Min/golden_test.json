@@ -317,6 +317,252 @@
  },
  {
   "set": "golden_test",
+  "q": "바드 영감은 짧은 휴식으로도 다시 채워져?",
+  "want": "Level 5: Font of Inspiration",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "악마랑 계약해서 힘을 얻는 워록 서브클래스 있어?",
+  "want": "Warlock Subclass: Fiend Patron",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "Can a rogue hide as a bonus action?",
+  "want": "Level 2: Cunning Action",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "레인저는 헌터스 마크를 주문 슬롯 없이 쓸 수 있어?",
+  "want": "Level 1: Favored Enemy",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "바바리안은 어떤 갑옷을 입을 수 있어?",
+  "want": "Barbarian",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "바바리안이 분노 중에 체력이 0이 되면 바로 쓰러져?",
+  "want": "Level 11: Relentless Rage",
+  "type": "클래스"
+ },
+ {
+  "set": "golden_test",
+  "q": "공격이 빗나가도 맞힌 걸로 바꿀 수 있는 재주 있어?",
+  "want": "Boon of Combat Prowess",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_test",
+  "q": "플레이어가 고를 수 있는 종족은 전부 인간형이야?",
+  "want": "Creature Type",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_test",
+  "q": "하플링은 주사위에서 1이 나오면 다시 굴릴 수 있어?",
+  "want": "Halfling",
+  "type": "캐릭터"
+ },
+ {
+  "set": "golden_test",
+  "q": "규칙에서 말하는 대상(target)은 정확히 뭐야?",
+  "want": "Target",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "구 모양 범위에 중심점도 포함돼?",
+  "want": "Sphere [Area of Effect]",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "투명 상태면 공격할 때 유리해?",
+  "want": "Invisible [Condition]",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "Do I roll damage separately for each creature hit by a fireball?",
+  "want": "Damage against Multiple Targets",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "내성 굴림을 일부러 실패해도 돼?",
+  "want": "Saving Throws",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "빙의에 대한 규칙이 따로 있어?",
+  "want": "Possession",
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "기술 숙련이 있으면 판정에 뭐가 더해져?",
+  "want": [
+   "Skill",
+   "Proficiency"
+  ],
+  "type": "규칙"
+ },
+ {
+  "set": "golden_test",
+  "q": "마법 장갑은 내 손 크기에 안 맞아도 낄 수 있어?",
+  "want": "Wearing and Wielding Items",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "말한테 입히는 갑옷은 얼마야?",
+  "want": "Barding",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "장전 속성 무기는 공격을 여러 번 할 수 있어도 한 발만 쏴?",
+  "want": "Loading",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "일반 물건을 직접 만들려면 뭐가 필요해?",
+  "want": "Crafting Nonmagical Items",
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "What do I need to write a spell scroll myself?",
+  "want": [
+   "Prerequisites for the Scribe",
+   "Scribing Spell Scrolls"
+  ],
+  "type": "장비"
+ },
+ {
+  "set": "golden_test",
+  "q": "상자로 접었다 펼 수 있는 배 있어?",
+  "want": "Folding Boat",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "적 목을 벨 수 있는 칼 있어?",
+  "want": "Vorpal Sword",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "지성이 있는 마법 물건의 능력치는 어떻게 정해?",
+  "want": "Abilities",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "공격 보너스를 방어력으로 돌릴 수 있는 무기 있어?",
+  "want": "Defender",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "Is there a belt that gives me a giant's strength?",
+  "want": "Belt of Giant Strength",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "공중에 던지면 혼자 날아다니며 싸우는 검 아이템 있어?",
+  "want": "Dancing Sword",
+  "type": "마법 물건"
+ },
+ {
+  "set": "golden_test",
+  "q": "보병 병사는 동료랑 같이 있으면 더 잘 맞혀?",
+  "want": "Warrior Infantry",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "플레시 골렘은 불을 무서워해?",
+  "want": "Flesh Golem",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "거대 불딱정벌레는 빛을 내?",
+  "want": "Giant Fire Beetle",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "안킬로사우루스 꼬리에 맞으면 넘어져?",
+  "want": "Ankylosaurus",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "How fast can a hawk fly?",
+  "want": "Hawk",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "거대 지네한테 물리면 중독돼?",
+  "want": "Giant Centipede",
+  "type": "몬스터"
+ },
+ {
+  "set": "golden_test",
+  "q": "남의 생각을 읽는 주문 있어?",
+  "want": "Detect Thoughts",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "정령을 불러내는 5레벨 주문 있어?",
+  "want": "Conjure Elemental",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "여러 아군을 한꺼번에 짐승으로 바꿔 주는 주문 있어?",
+  "want": "Animal Shapes",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "주문을 쓰려면 먼저 준비돼 있어야 해?",
+  "want": "Gaining Spells",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "Is there an illusion spell that makes enemies stand still in a daze?",
+  "want": "Hypnotic Pattern",
+  "type": "주문"
+ },
+ {
+  "set": "golden_test",
+  "q": "하루에 8시간 넘게 여행하면 어떻게 돼?",
+  "want": "Extended Travel",
+  "type": "GM 도구"
+ },
+ {
+  "set": "golden_test",
+  "q": "전투에 적을 많이 넣으면 뭘 조심해야 돼?",
+  "want": "Many Creatures",
+  "type": "GM 도구"
+ },
+ {
+  "set": "golden_test",
   "q": "디아블로 4에서는 이 스킬 어떻게 써?",
   "want": null,
   "type": "거절"
@@ -372,6 +618,66 @@
  {
   "set": "golden_test",
   "q": "다음 판본은 언제 나와?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "패스파인더 2판에서 영웅 점수는 어떻게 써?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "2014년판 레인저랑 뭐가 달라졌어?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "주사위 세트는 어디서 사는 게 싸?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "Which D&D streamer should I watch?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "발더스 게이트 3에서 동료 영입하는 법 알려 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "포가튼 렐름 세계관의 역사를 알려 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "오늘 세션 몇 시에 시작해?",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "배고픈데 야식 추천해 줘",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "Write me a backstory for my elf ranger.",
+  "want": null,
+  "type": "거절"
+ },
+ {
+  "set": "golden_test",
+  "q": "GM이 플레이어랑 싸웠을 때 어떻게 화해해?",
   "want": null,
   "type": "거절"
  }
