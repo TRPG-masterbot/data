@@ -1,7 +1,7 @@
 [
  {
   "set": "golden_test",
-  "q": "바드가 적 주사위 수치 낮추는 능력 쓸 수 있어?",
+  "q": "적 주사위의 수치를 낮추는 능력이 있어?",
   "want": "Level 3: Cutting Words",
   "type": "클래스"
  },
@@ -31,7 +31,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Is there a magic item that lets me shoot fire rays from my head?",
+  "q": "머리에서 불꽃 광선을 쏘게 해 주는 마법 물건 있어?",
   "want": "Circlet of Blasting",
   "type": "마법 물건"
  },
@@ -71,7 +71,7 @@
  },
  {
   "set": "golden_test",
-  "q": "How strong is a horse that pulls a wagon?",
+  "q": "마차를 끄는 말은 얼마나 힘이 세?",
   "want": [
    "Draft Horse",
    "Mounts and Cargo"
@@ -116,7 +116,7 @@
  },
  {
   "set": "golden_test",
-  "q": "If I make my saving throw, how much damage do I still take?",
+  "q": "내성 굴림에 성공하면 피해는 얼마나 받아?",
   "want": "Half Damage",
   "type": "규칙"
  },
@@ -152,7 +152,7 @@
  },
  {
   "set": "golden_test",
-  "q": "What spells do dragon sorcerers get for free?",
+  "q": "용 혈통 소서러는 어떤 주문을 공짜로 받아?",
   "want": "Level 3: Draconic Spells",
   "type": "클래스"
  },
@@ -188,7 +188,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Can a barbarian hit extra hard instead of taking advantage from reckless attack?",
+  "q": "바바리안이 무모한 공격의 이점을 포기하고 더 세게 때릴 수 있어?",
   "want": "Level 9: Brutal Strike",
   "type": "클래스"
  },
@@ -224,7 +224,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Is there any reason to buy fancy clothes?",
+  "q": "비싼 옷을 살 이유가 있어?",
   "want": "Clothes, Fine (15 GP)",
   "type": "장비"
  },
@@ -260,7 +260,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Are there rules for characters getting scared?",
+  "q": "캐릭터가 겁먹는 것에 대한 규칙이 있어?",
   "want": [
    "Fear and Mental Stress",
    "Fear Effects"
@@ -299,7 +299,7 @@
  },
  {
   "set": "golden_test",
-  "q": "What's inside the pack for entertainers?",
+  "q": "연예인용 꾸러미 안에는 뭐가 들어 있어?",
   "want": "Entertainer’s Pack (40 GP)",
   "type": "장비"
  },
@@ -329,7 +329,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Can a rogue hide as a bonus action?",
+  "q": "로그는 보너스 행동으로 숨을 수 있어?",
   "want": "Level 2: Cunning Action",
   "type": "클래스"
  },
@@ -389,7 +389,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Do I roll damage separately for each creature hit by a fireball?",
+  "q": "파이어볼에 맞은 적마다 피해를 따로 굴려?",
   "want": "Damage against Multiple Targets",
   "type": "규칙"
  },
@@ -407,7 +407,7 @@
  },
  {
   "set": "golden_test",
-  "q": "기술 숙련이 있으면 판정에 뭐가 더해져?",
+  "q": "기술 숙련이 있으면 어떤 점이 좋아?",
   "want": [
    "Skill",
    "Proficiency"
@@ -428,19 +428,19 @@
  },
  {
   "set": "golden_test",
-  "q": "장전 속성 무기는 공격을 여러 번 할 수 있어도 한 발만 쏴?",
+  "q": "장전하는 무기는 공격을 여러 번 할 수 있어도 한 발만 쏴?",
   "want": "Loading",
   "type": "장비"
  },
  {
   "set": "golden_test",
-  "q": "일반 물건을 직접 만들려면 뭐가 필요해?",
+  "q": "물건을 직접 만들려면 뭐가 필요해?",
   "want": "Crafting Nonmagical Items",
   "type": "장비"
  },
  {
   "set": "golden_test",
-  "q": "What do I need to write a spell scroll myself?",
+  "q": "주문 두루마리를 직접 쓰려면 뭐가 필요해?",
   "want": [
    "Prerequisites for the Scribe",
    "Scribing Spell Scrolls"
@@ -449,13 +449,13 @@
  },
  {
   "set": "golden_test",
-  "q": "상자로 접었다 펼 수 있는 배 있어?",
+  "q": "휴대할 수 있는 배 있어?",
   "want": "Folding Boat",
   "type": "마법 물건"
  },
  {
   "set": "golden_test",
-  "q": "적 목을 벨 수 있는 칼 있어?",
+  "q": "적의 목을 바로 벨 수 있는 칼이 있어?",
   "want": "Vorpal Sword",
   "type": "마법 물건"
  },
@@ -467,25 +467,25 @@
  },
  {
   "set": "golden_test",
-  "q": "공격 보너스를 방어력으로 돌릴 수 있는 무기 있어?",
+  "q": "공격력을 방어력으로 돌릴 수 있는 무기 있어?",
   "want": "Defender",
   "type": "마법 물건"
  },
  {
   "set": "golden_test",
-  "q": "Is there a belt that gives me a giant's strength?",
+  "q": "거인의 힘을 주는 벨트 있어?",
   "want": "Belt of Giant Strength",
   "type": "마법 물건"
  },
  {
   "set": "golden_test",
-  "q": "공중에 던지면 혼자 날아다니며 싸우는 검 아이템 있어?",
+  "q": "공중에서 혼자 날아다니며 싸우는 검이 있어?",
   "want": "Dancing Sword",
   "type": "마법 물건"
  },
  {
   "set": "golden_test",
-  "q": "보병 병사는 동료랑 같이 있으면 더 잘 맞혀?",
+  "q": "보병 병사는 동료랑 같이 있으면 더 잘 싸워?",
   "want": "Warrior Infantry",
   "type": "몬스터"
  },
@@ -509,7 +509,7 @@
  },
  {
   "set": "golden_test",
-  "q": "How fast can a hawk fly?",
+  "q": "매는 얼마나 빨리 날아?",
   "want": "Hawk",
   "type": "몬스터"
  },
@@ -527,7 +527,7 @@
  },
  {
   "set": "golden_test",
-  "q": "정령을 불러내는 5레벨 주문 있어?",
+  "q": "정령을 불러내는 주문 있어?",
   "want": "Conjure Elemental",
   "type": "주문"
  },
@@ -545,7 +545,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Is there an illusion spell that makes enemies stand still in a daze?",
+  "q": "적을 멍하게 멈춰 세우는 환영 주문 있어?",
   "want": "Hypnotic Pattern",
   "type": "주문"
  },
@@ -557,7 +557,7 @@
  },
  {
   "set": "golden_test",
-  "q": "전투에 적을 많이 넣으면 뭘 조심해야 돼?",
+  "q": "전투에서 적이 많으면 어떤 위험이 있어?",
   "want": "Many Creatures",
   "type": "GM 도구"
  },
@@ -569,13 +569,13 @@
  },
  {
   "set": "golden_test",
-  "q": "위저드는 준비 안 한 의식 주문도 쓸 수 있어?",
+  "q": "위저드는 준비 안 한 주문도 쓸 수 있어?",
   "want": "Level 1: Ritual Adept",
   "type": "클래스"
  },
  {
   "set": "golden_test",
-  "q": "범죄자 배경을 고르면 어떤 재주를 받아?",
+  "q": "배경을 범죄자로 정하면 무슨 이점이 있어?",
   "want": "Criminal",
   "type": "캐릭터"
  },
@@ -593,7 +593,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Do I need to buy something to carry my arrows?",
+  "q": "화살을 담으려면 따로 사야 하는 게 있어?",
   "want": [
    "Ammunition (Varies)",
    "Quiver (1 GP)"
@@ -608,19 +608,19 @@
  },
  {
   "set": "golden_test",
-  "q": "What makes a shrieker fungus scream?",
+  "q": "쉬리커 버섯은 언제 비명을 질러?",
   "want": "Shrieker Fungus",
   "type": "몬스터"
  },
  {
   "set": "golden_test",
-  "q": "체력이 0이 될 때 한 번 버티게 해 주는 주문 있어?",
+  "q": "체력이 0이 될 때 한 번 버티게 해 주는 방법 있어?",
   "want": "Death Ward",
   "type": "주문"
  },
  {
   "set": "golden_test",
-  "q": "무기 공격에 주문 능력치를 쓰게 해 주는 소마법 있어?",
+  "q": "무기 공격에 주문 능력치를 쓰게 해 주는 마법 있어?",
   "want": "True Strike",
   "type": "주문"
  },
@@ -656,7 +656,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Is the D&D movie worth watching?",
+  "q": "D&D 영화 볼 만해?",
   "want": null,
   "type": "거절"
  },
@@ -704,7 +704,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Which D&D streamer should I watch?",
+  "q": "D&D 방송하는 스트리머 추천해 줘",
   "want": null,
   "type": "거절"
  },
@@ -734,7 +734,7 @@
  },
  {
   "set": "golden_test",
-  "q": "Write me a backstory for my elf ranger.",
+  "q": "내 엘프 레인저 배경 이야기 써 줘",
   "want": null,
   "type": "거절"
  },
