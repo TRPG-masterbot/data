@@ -3,18 +3,22 @@
 사용법 (이 폴더에서):
     python build.py
 
-데이터(data/)만 고칠 때는 파이썬만 있으면 됩니다. 화면 코드(src/*.ts)를 고쳤다면 먼저 `npm run tsc` (Node.js 필요). 실행하면 index.html 이 새로 만들어지고,
-브라우저로 열어 확인한 뒤 GitHub 에 올리면 됩니다. (index.html 은 직접 고치지 마세요. 다시 만들 때 덮어써집니다.)
+파이썬과 Node.js 가 필요합니다. 화면 코드(src/*.ts)를 TypeScript 에서 JS(js/ 폴더)로 바꾸는 일도 이 스크립트가
+알아서 합니다. (처음 한 번은 도구 설치로 1분쯤 걸리고, 이후에는 src/*.ts 를 고쳤을 때만 다시 바꿉니다.)
+실행하면 index.html 이 새로 만들어지고, 브라우저로 열어 확인한 뒤 GitHub 에 올리면 됩니다.
+(index.html 은 직접 고치지 마세요. 다시 만들 때 덮어써집니다.)
 """
 import csv
 import json
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 SRC = HERE / "src"
-JS = HERE / "js"  # src/*.ts 를 `npm run tsc` 로 바꾼 결과 (화면 코드)
+JS = HERE / "js"  # src/*.ts 를 바꾼 결과 (자동으로 만들어지며 GitHub 에는 올리지 않음)
 TS_PARTS = ["core", "scenario", "rulebook", "input", "highlight", "tabs_init"]  # 이어 붙이는 순서
 OUT = HERE / "index.html"
 
@@ -106,11 +110,20 @@ input_data = dict(
               "world_action": "세계 행동", "mixed_action": "혼합 행동"},
     diff_ko={"Easy": "쉬움", "Normal": "보통", "Hard": "어려움"})
 
-# ---------------------------------------------------------------- 화면 코드(TS) 가 최신인지 확인
-for n in TS_PARTS:
-    ts, js = SRC / (n + ".ts"), JS / (n + ".js")
-    if not js.exists() or js.stat().st_mtime < ts.stat().st_mtime - 5:  # 5초 여유: 내려받을 때 파일 시각이 조금씩 다를 수 있음
-        fail(f"src/{n}.ts 를 고친 뒤 아직 변환하지 않았습니다. 먼저 `npm run tsc` 를 실행하세요. (오류가 나면 그 내용을 고치면 됩니다)")
+# ---------------------------------------------------------------- 화면 코드(TS) -> JS (필요할 때만)
+ts_files = [SRC / (n + ".ts") for n in TS_PARTS] + [SRC / "types.d.ts", HERE / "tsconfig.json"]
+js_files = [JS / (n + ".js") for n in TS_PARTS]
+if any(not f.exists() for f in js_files) or max(f.stat().st_mtime for f in ts_files) > min(f.stat().st_mtime for f in js_files):
+    npm = shutil.which("npm")
+    if not npm:
+        fail("Node.js 가 필요합니다. https://nodejs.org 에서 설치한 뒤 다시 실행하세요. (설치 확인: node -v)")
+    if not (HERE / "node_modules" / "typescript").exists():
+        print("처음 한 번: TypeScript 도구를 설치합니다 (npm install) ...")
+        if subprocess.run([npm, "install"], cwd=HERE).returncode != 0:
+            fail("npm install 이 실패했습니다. 인터넷 연결을 확인하고 다시 실행하세요.")
+    print("화면 코드를 검사하고 변환합니다 (tsc) ...")
+    if subprocess.run([npm, "run", "tsc"], cwd=HERE).returncode != 0:
+        fail("src/*.ts 에 오류가 있습니다. 위에 나온 파일명:줄번호 를 고친 뒤 다시 실행하세요.")
 
 # ---------------------------------------------------------------- 조립
 html = read(SRC / "base.html")
