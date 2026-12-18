@@ -319,367 +319,404 @@
 
 <script>
 const D = {"search":[{"method":"카드(기준)","filter":false,"chunks":112,"hit1":0.5583,"hit3":0.7667,"mrr":0.6875},{"method":"카드(기준)","filter":true,"chunks":112,"hit1":0.65,"hit3":0.9083,"mrr":0.7765},{"method":"카드(머리말 없음)","filter":false,"chunks":112,"hit1":0.6167,"hit3":0.7667,"mrr":0.7116},{"method":"카드(머리말 없음)","filter":true,"chunks":112,"hit1":0.6917,"hit3":0.875,"mrr":0.7924},{"method":"200자 겹침0","filter":false,"chunks":82,"hit1":0.375,"hit3":0.6417,"mrr":0.5333},{"method":"200자 겹침0","filter":true,"chunks":82,"hit1":0.4667,"hit3":0.7333,"mrr":0.6209},{"method":"200자 겹침50","filter":false,"chunks":109,"hit1":0.4083,"hit3":0.5917,"mrr":0.5391},{"method":"200자 겹침50","filter":true,"chunks":109,"hit1":0.4917,"hit3":0.7,"mrr":0.6331},{"method":"500자 겹침0","filter":false,"chunks":33,"hit1":0.3667,"hit3":0.5917,"mrr":0.5079},{"method":"500자 겹침0","filter":true,"chunks":33,"hit1":0.4083,"hit3":0.6583,"mrr":0.5515},{"method":"500자 겹침100","filter":false,"chunks":41,"hit1":0.4333,"hit3":0.6083,"mrr":0.547},{"method":"500자 겹침100","filter":true,"chunks":41,"hit1":0.475,"hit3":0.6333,"mrr":0.585}],"raw":[{"method":"원본 scenario.jsonl","filter":false,"chunks":166,"hit1":0.575,"hit3":0.75,"mrr":0.6781},{"method":"원본 scenario.jsonl","filter":true,"chunks":166,"hit1":0.6917,"hit3":0.8583,"mrr":0.7803}],"subsets":{"카드(기준)|off":{"전체 120":{"n":120,"hit1":0.5583,"hit3":0.7667,"mrr":0.6875},"기존 40 (팀 작성)":{"n":40,"hit1":0.55,"hit3":0.775,"mrr":0.6912},"나머지 80 (기존5 + Claude 75)":{"n":80,"hit1":0.5625,"hit3":0.7625,"mrr":0.6856},"Claude 작성 75":{"n":75,"hit1":0.5733,"hit3":0.7733,"mrr":0.692}},"카드(기준)|on":{"전체 120":{"n":120,"hit1":0.65,"hit3":0.9083,"mrr":0.7765},"기존 40 (팀 작성)":{"n":40,"hit1":0.65,"hit3":0.9,"mrr":0.7765},"나머지 80 (기존5 + Claude 75)":{"n":80,"hit1":0.65,"hit3":0.9125,"mrr":0.7765},"Claude 작성 75":{"n":75,"hit1":0.6533,"hit3":0.9067,"mrr":0.7794}},"원본 scenario.jsonl|off":{"전체 120":{"n":120,"hit1":0.575,"hit3":0.75,"mrr":0.6781},"기존 40 (팀 작성)":{"n":40,"hit1":0.5,"hit3":0.775,"mrr":0.6558},"나머지 80 (기존5 + Claude 75)":{"n":80,"hit1":0.6125,"hit3":0.7375,"mrr":0.6892},"Claude 작성 75":{"n":75,"hit1":0.6267,"hit3":0.7467,"mrr":0.6983}},"원본 scenario.jsonl|on":{"전체 120":{"n":120,"hit1":0.6917,"hit3":0.8583,"mrr":0.7803},"기존 40 (팀 작성)":{"n":40,"hit1":0.625,"hit3":0.85,"mrr":0.7524},"나머지 80 (기존5 + Claude 75)":{"n":80,"hit1":0.725,"hit3":0.8625,"mrr":0.7942},"Claude 작성 75":{"n":75,"hit1":0.7333,"hit3":0.88,"mrr":0.8023}}},"leaks":[{"corpus":"정제 카드(기준)","filter":false,"gm_in_top3":0,"n":120},{"corpus":"정제 카드(기준)","filter":true,"gm_in_top3":0,"n":120},{"corpus":"원본 scenario.jsonl","filter":false,"gm_in_top3":57,"n":120,"by_kind":{"secret":44,"check":25,"monster":3},"gm_slots":72,"slots":360},{"corpus":"원본 scenario.jsonl","filter":true,"gm_in_top3":39,"n":120,"by_kind":{"check":25,"secret":15,"monster":3},"gm_slots":43,"slots":360}],"miss":11,"spoil":{"n":120,"원본":{"필터없음":{"k1":{"스포 질문":19,"스포 카드 수":19,"전체 카드 수":120,"유형별 질문":{"공개 카드 속 GM 문장":9,"비밀 카드":7,"판정·몬스터 카드":3}},"k2":{"스포 질문":44,"스포 카드 수":50,"전체 카드 수":240,"유형별 질문":{"공개 카드 속 GM 문장":15,"비밀 카드":17,"판정·몬스터 카드":15}},"k3":{"스포 질문":70,"스포 카드 수":91,"전체 카드 수":360,"유형별 질문":{"공개 카드 속 GM 문장":17,"비밀 카드":36,"판정·몬스터 카드":27}}},"필터있음":{"k1":{"스포 질문":11,"스포 카드 수":11,"전체 카드 수":120,"유형별 질문":{"공개 카드 속 GM 문장":8,"판정·몬스터 카드":2,"비밀 카드":1}},"k2":{"스포 질문":39,"스포 카드 수":39,"전체 카드 수":240,"유형별 질문":{"공개 카드 속 GM 문장":20,"판정·몬스터 카드":13,"비밀 카드":6}},"k3":{"스포 질문":64,"스포 카드 수":75,"전체 카드 수":360,"유형별 질문":{"공개 카드 속 GM 문장":29,"판정·몬스터 카드":26,"비밀 카드":14}}},"필터있음_추가":{"1등이 스포":11,"정답보다 위에 스포 카드":16}},"정제":{"필터없음":{"k1":{"스포 질문":0,"스포 카드 수":0,"전체 카드 수":120,"유형별 질문":{}},"k2":{"스포 질문":0,"스포 카드 수":0,"전체 카드 수":240,"유형별 질문":{}},"k3":{"스포 질문":0,"스포 카드 수":0,"전체 카드 수":360,"유형별 질문":{}}},"필터있음":{"k1":{"스포 질문":0,"스포 카드 수":0,"전체 카드 수":120,"유형별 질문":{}},"k2":{"스포 질문":0,"스포 카드 수":0,"전체 카드 수":240,"유형별 질문":{}},"k3":{"스포 질문":0,"스포 카드 수":0,"전체 카드 수":360,"유형별 질문":{}}}}},"leak_examples":[{"scene":4,"q":"갑옷 발치에 놓인 책은 뭐야","rank":3,"id":"scn-s4-monster-armor","종류":"몬스터 카드","내용":"구석의 갑옷은 Animated Armor 1개 (SRD p.256, CR 1, HP 33). 책상의 기록물에 손을 대면 움직인다. 방을 나가려는 자는 공격하지 않는다. 기록을 들고 나가려 하면 끝까지 쫓아온다. 기록"},{"scene":3,"q":"회랑 벽감에 놓여 있던 성수반은 누가 가져갔어?","rank":2,"id":"scn-q2-check-door","종류":"판정 카드","내용":"회랑 서쪽 벽에 이끼로 덮인 문이 있다. 지혜(감지) DC 13이면 알아챈다. 문은 잠겨 있다. 도둑 도구로 자물쇠를 따면 DC 15, 어깨로 부수면 근력(운동) DC 15. 수도사 숙소의 관리인이 열쇠를 지니고 있"},{"scene":4,"q":"책상마다 새겨진 기도문을 읽어 본다","rank":2,"id":"scn-s4-secret-order","종류":"비밀 카드","내용":"수도원의 정체. 이곳은 기도하는 곳이 아니라 지키는 곳이었다. 침묵의 교단은 무언가를 지하에 봉인하고 그 위에 수도원을 세웠다. 수도사들의 유일한 임무는 교대로 종을 치는 것이었다. 교단은 이름을 지우고 숨어 그 임"},{"scene":1,"q":"우물을 덮은 돌판을 자세히 살핀다","rank":1,"id":"scn-s1-clue-well","종류":"공개 카드에 딸려온 GM 문장","내용":"지혜(통찰) 또는 지능(수사) DC 10 — 뚜껑을 연 사람이 최근에 있었다."}]};
-const TEAL="#2ba3a8", BRONZE="#5b7480", VIOLET="#8fd6d8";
-const tip=document.getElementById("tip");
-function showTip(e,h){ tip.innerHTML=h; tip.style.display="block"; tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+"px"; tip.style.top=(e.clientY+14)+"px"; }
-function hideTip(){ tip.style.display="none"; }
-function bindTips(el){ el.querySelectorAll("[data-t]").forEach(n=>{n.addEventListener("mousemove",e=>showTip(e,n.dataset.t));n.addEventListener("mouseleave",hideTip);}); }
-const f2=v=>v.toFixed(2), pct=v=>Math.round(v*100)+"%";
-const grid=(W,L,Rr,yv,txt,align)=>`<line class="${txt?'gl':'ax'}" x1="${L}" x2="${W-Rr}" y1="${yv}" y2="${yv}"/>`;
-
-/* ---------- 탭 전환 ---------- */
-function goTab(name){
-  document.querySelectorAll("section.tab").forEach(s=>s.hidden = s.id!=="tab-"+name);
-  document.querySelectorAll("nav.tabs button").forEach(b=>b.setAttribute("aria-selected", b.dataset.tab===name));
-  try{ history.replaceState(null,"","#"+name); }catch(e){}
-  window.scrollTo(0,0);
-}
-document.querySelectorAll("nav.tabs button").forEach(b=>b.addEventListener("click",()=>goTab(b.dataset.tab)));
-document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>goTab(b.dataset.go)));
-
-/* ---------- 검색 방식 실험 ---------- */
-(function(){
-  const R=D.search;
-  const get=(m,f)=>R.find(r=>r.method===m&&r.filter===f);
-  const A=get("카드(기준)",true), B=get("카드(기준)",false), NB=get("500자 겹침100",false);
-  const naiveOn=R.filter(r=>/자 겹침/.test(r.method)&&r.filter), naiveOff=R.filter(r=>/자 겹침/.test(r.method)&&!r.filter);
-  const bestNaive=[...naiveOn].sort((a,b)=>b.hit3-a.hit3)[0];
-
-  document.getElementById("hero").innerHTML =
-    `카드 단위로 나누고 필터를 쓰면, 정답 카드를 3등 안에 찾는 비율이 <span class="up">${pct(A.hit3)}</span>입니다. 글자 수로 자르면 ${pct(bestNaive.hit3)}에 그쳤습니다.
-     <small>질문 120개 · 같은 임베딩 모델(multilingual-e5-small) · 방식만 바꿔 비교</small>`;
-
-  const kp=[[pct(A.hit3),"카드 + 필터: 3등 안에 정답",TEAL],
-            [pct(bestNaive.hit3),"글자 수 방식 최고 ("+bestNaive.method+", 필터 있음)",BRONZE],
-            ["+"+Math.round((A.hit3-NB.hit3)*100)+"%p","글자 수(500자) → 카드 + 필터로 바꾼 향상 폭",VIOLET]];
-  document.getElementById("kpis").innerHTML=kp.map(k=>`<div class="card kpi"><div class="big" style="color:${k[2]}">${k[0]}</div><div class="lab">${k[1]}</div></div>`).join("");
-
-  // 개선 단계 줄그래프
-  (function(){
-    const st=[["① 글자 수 방식\n(500자·겹침 100)",NB],["② 카드로 나눔",B],["③ 카드 + 필터",A]];
-    const ser=[["Hit@1","hit1",TEAL,26],["Hit@3","hit3",BRONZE,-14],["MRR","mrr",VIOLET,24]];
-    const W=980,H=360,L=48,Rr=50,T=20,Bt=64,iw=W-L-Rr,ih=H-T-Bt;
-    const x=i=>L+iw*(i/(st.length-1)), y=v=>T+ih-v*ih, an=i=>i==0?'start':(i==st.length-1?'end':'middle');
-    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="개선 단계별 점수">`;
-    for(let v=0;v<=1.0001;v+=0.2) s+=`<line class="${v?'gl':'ax'}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
-    st.forEach((a,i)=>a[0].split("\n").forEach((ln,k)=>s+=`<text class="lab" x="${x(i)}" y="${T+ih+24+k*17}" text-anchor="${an(i)}">${ln}</text>`));
-    ser.forEach(([nm,key,col,dy])=>{
-      s+=`<path d="${st.map((a,i)=>(i?'L':'M')+x(i)+','+y(a[1][key])).join(' ')}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
-      st.forEach((a,i)=>{const v=a[1][key];
-        s+=`<circle class="ring" cx="${x(i)}" cy="${y(v)}" r="6" fill="${col}"/>`;
-        s+=`<text class="val" x="${x(i)}" y="${y(v)+dy}" text-anchor="${an(i)}" style="font-size:14px">${f2(v)}</text>`;
-        s+=`<circle cx="${x(i)}" cy="${y(v)}" r="14" fill="transparent" data-t="${nm} · ${a[0].replace('\n',' ')}<br><b>${f2(v)}</b>"/>`;});
-    });
-    s+=`</svg>`; const el=document.getElementById("steps"); el.innerHTML=s; bindTips(el);
-  })();
-
-  // 방식별 막대
-  const order=["카드(기준)","카드(머리말 없음)","200자 겹침0","200자 겹침50","500자 겹침0","500자 겹침100"];
-  const names={"카드(기준)":"카드","카드(머리말 없음)":"카드\n(머리말 뺌)","200자 겹침0":"200자\n겹침 0","200자 겹침50":"200자\n겹침 50","500자 겹침0":"500자\n겹침 0","500자 겹침100":"500자\n겹침 100"};
-  const metrics=[["Hit@1","hit1"],["Hit@3","hit3"],["MRR","mrr"]]; let cur="hit3";
-  function bars(){
-    const W=980,H=380,L=48,Rr=10,T=20,Bt=62,iw=W-L-Rr,ih=H-T-Bt,gw=iw/order.length,bw=44,gap=3,y=v=>T+ih-v*ih;
-    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="방식별 비교">`;
-    for(let v=0;v<=1.0001;v+=0.2) s+=`<line class="${v?'gl':'ax'}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
-    order.forEach((m,i)=>{const cx=L+gw*i+gw/2;
-      [[false,BRONZE,-1,"필터 없음"],[true,TEAL,1,"필터 있음"]].forEach(([fl,col,d,lab])=>{
-        const r=get(m,fl); if(!r) return; const v=r[cur],x=cx+(d<0?-bw-gap/2:gap/2),yy=y(v);
-        s+=`<path d="M${x},${T+ih} V${yy+5} Q${x},${yy} ${x+5},${yy} H${x+bw-5} Q${x+bw},${yy} ${x+bw},${yy+5} V${T+ih} Z" fill="${col}"/>`;
-        s+=`<text class="val" x="${x+bw/2}" y="${yy-7}" text-anchor="middle">${f2(v)}</text>`;
-        s+=`<rect x="${x-2}" y="${T}" width="${bw+4}" height="${ih}" fill="transparent" data-t="${names[m].replace('\n',' ')} · ${lab}<br>${metrics.find(a=>a[1]===cur)[0]} <b>${f2(v)}</b>"/>`;});
-      names[m].split("\n").forEach((ln,k)=>s+=`<text class="lab" x="${cx}" y="${T+ih+22+k*16}" text-anchor="middle" ${i<2?'style="font-weight:700"':''}>${ln}</text>`);});
-    s+=`</svg>`; const el=document.getElementById("bars"); el.innerHTML=s; bindTips(el);
-  }
-  const chips=document.getElementById("chips");
-  chips.innerHTML=metrics.map(m=>`<button class="chip" data-k="${m[1]}" aria-pressed="${m[1]===cur}">${m[0]}</button>`).join("");
-  chips.addEventListener("click",e=>{const b=e.target.closest(".chip"); if(!b) return; cur=b.dataset.k; chips.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===cur)); bars();});
-  bars();
-
-  const c1=get("카드(머리말 없음)",true), gain=(a,b,k)=>Math.round((a[k]-b[k])*100);
-  (function(){
-    const off=R.filter(r=>/자 겹침/.test(r.method)&&!r.filter), bestOff=Math.max(...off.map(r=>r.hit3));
-    const gp=(a,b,k)=>((a[k]-b[k])*100).toFixed(1);
-    const L=D.leaks, rawOn=D.raw.find(r=>r.filter), rawOff=D.raw.find(r=>!r.filter);
-    const lkOn=L.find(l=>l.corpus.startsWith("원본")&&l.filter), lkOff=L.find(l=>l.corpus.startsWith("원본")&&!l.filter);
-    document.getElementById("take").innerHTML=[
-      `<b>카드로 나누는 것 자체가 효과적입니다.</b> 필터 없이 비교해도 카드는 Hit@3 ${pct(B.hit3)}로, 글자 수 방식(최대 ${pct(bestOff)})보다 높습니다.`,
-      `<b>필터를 켜면 카드 방식이 크게 오릅니다.</b> Hit@1이 ${gp(A,B,"hit1")}%p, Hit@3이 ${gp(A,B,"hit3")}%p 올랐습니다. 글자 수 방식은 오른 폭이 작거나 들쭉날쭉합니다.`,
-      `<b>머리말 "[종류] 방 이름"의 영향은 엇갈립니다.</b> 있으면 Hit@3은 ${gp(A,c1,"hit3")}%p 높지만, Hit@1은 ${Math.abs(gp(c1,A,"hit1"))}%p 낮습니다. 결론을 내리지 않았습니다.`,
-      `<b>청크 크기(200 대 500)와 겹침은 일정한 규칙이 없었습니다.</b> 이쪽도 결론을 내리지 않았습니다.`,
-      `<b>원본 파일은 정답을 비슷하게 찾지만 스포 정보도 함께 가져옵니다.</b> 필터를 켜도 상위 3개 중 하나라도 GM 내용이 섞인 질문이 ${D.spoil["원본"]["필터있음"].k3["스포 질문"]}/${D.spoil.n}개(${pct(D.spoil["원본"]["필터있음"].k3["스포 질문"]/D.spoil.n)})였고, 정제한 카드는 0개입니다.`
-    ].map(t=>`<li>${t}</li>`).join("");
-  })();
-
-  const cols=["hit1","hit3","mrr"],mx={}; cols.forEach(k=>mx[k]=Math.max(...R.map(r=>r[k])));
-  document.getElementById("tbl").innerHTML=`<tr><th>방식</th><th>필터</th><th>청크 수</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th></tr>`+
-    order.flatMap(m=>[false,true].map(fl=>get(m,fl))).filter(Boolean).map(r=>
-     `<tr class="${r.method.startsWith('카드')?'cardrow':''}"><td>${r.method}</td><td>${r.filter?'있음':'없음'}</td><td class="n">${r.chunks}</td>`+
-     cols.map(k=>`<td class="n ${Math.abs(r[k]-mx[k])<1e-9?'best':''}">${f2(r[k])}</td>`).join("")+`</tr>`).join("");
-})();
-
-
-/* ---------- 120문제 구성 / 원본 vs 정제 ---------- */
-(function(){
-  const pct1=v=>(v*100).toFixed(1)+"%", f3=v=>v.toFixed(3);
-  const S=D.subsets, key="카드(기준)|on", keyoff="카드(기준)|off";
-  const order=[["전체 120","전체 120"],["기존 40 (팀 작성)","기존 40 (팀 작성)"],["나머지 80 (기존5 + Claude 75)","기존 5 + Claude 75"],["Claude 작성 75","Claude 작성 75만"]];
-  document.getElementById("tbl-sub").innerHTML=`<tr><th>문제 묶음</th><th>문제 수</th><th>필터</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th></tr>`+
-    order.flatMap(([k,lab])=>[[false,S[keyoff][k]],[true,S[key][k]]].map(([fl,r],i)=>
-      `<tr class="${i? 'cardrow':''}"><td>${i?"":lab}</td><td class="n">${i?"":r.n}</td><td>${fl?"있음":"없음"}</td><td class="n">${f3(r.hit1)}</td><td class="n">${f3(r.hit3)}</td><td class="n">${f3(r.mrr)}</td></tr>`)).join("");
-
-  const SP=D.spoil, N=SP.n, all=D.search.concat(D.raw);
-  const rowsA=[["정제 카드 (현재 방식)","카드(기준)",false,SP["정제"]["필터없음"]],["정제 카드 (현재 방식)","카드(기준)",true,SP["정제"]["필터있음"]],
-               ["원본 scenario.jsonl","원본 scenario.jsonl",false,SP["원본"]["필터없음"]],["원본 scenario.jsonl","원본 scenario.jsonl",true,SP["원본"]["필터있음"]]];
-  document.getElementById("tbl-raw").innerHTML=`<tr><th>검색 대상</th><th>카드 수</th><th>필터</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th><th>상위 3개에 스포가<br>섞인 질문</th></tr>`+
-    rowsA.map(([lab,m,fl,sp],i)=>{const r=all.find(x=>x.method===m&&x.filter===fl), s3=sp.k3["스포 질문"];
-      return `<tr class="${lab.startsWith('정제')?'cardrow':''}"><td>${i%2?"":lab}</td><td class="n">${i%2?"":r.chunks}</td><td>${fl?"있음":"없음"}</td><td class="n">${f3(r.hit1)}</td><td class="n">${f3(r.hit3)}</td><td class="n">${f3(r.mrr)}</td><td class="n"><b>${s3}</b> / ${N} (${pct1(s3/N)})</td></tr>`;}).join("");
-
-  const cols=[["원본 · 필터 없음",SP["원본"]["필터없음"]],["원본 · 필터 있음",SP["원본"]["필터있음"]],["정제 · 필터 없음",SP["정제"]["필터없음"]],["정제 · 필터 있음",SP["정제"]["필터있음"]]];
-  document.getElementById("tbl-spoil").innerHTML=`<tr><th>가져오는 카드 수</th>${cols.map(c=>`<th>${c[0]}</th>`).join("")}</tr>`+
-    [["상위 1개 (가장 먼저 보이는 카드)","k1"],["상위 2개 (서술 모델에 넘기는 수)","k2"],["상위 3개 (검색 기본값)","k3"]].map(([lab,k])=>
-      `<tr><td>${lab}</td>${cols.map(c=>{const v=c[1][k]["스포 질문"];return `<td class="n"><b>${v}</b> / ${N} (${pct1(v/N)})</td>`;}).join("")}</tr>`).join("");
-
-  const T3=SP["원본"]["필터있음"].k3["유형별 질문"], ex=SP["원본"]["필터있음_추가"];
-  document.getElementById("tbl-cat").innerHTML=`<tr><th>원본 · 필터 있음 · 상위 3개 안에 있었던 것</th><th>질문 수</th><th>비율</th></tr>`+
-    [["판정·몬스터 카드 (DC, HP, CR, 약점·전술)","판정·몬스터 카드"],["비밀 카드 (수도원·그림자의 정체 등)","비밀 카드"],["공개 카드에 딸려온 GM 문장 (예: 지혜(통찰) DC 13)","공개 카드 속 GM 문장"]].map(([lab,k])=>
-      `<tr><td>${lab}</td><td class="n"><b>${T3[k]||0}</b> / ${N}</td><td class="n">${pct1((T3[k]||0)/N)}</td></tr>`).join("")+
-    `<tr><td>1등으로 보이는 카드가 스포인 질문</td><td class="n"><b>${ex["1등이 스포"]}</b> / ${N}</td><td class="n">${pct1(ex["1등이 스포"]/N)}</td></tr>`+
-    `<tr><td>정답 카드보다 위에 스포 카드가 있는 질문</td><td class="n"><b>${ex["정답보다 위에 스포 카드"]}</b> / ${N}</td><td class="n">${pct1(ex["정답보다 위에 스포 카드"]/N)}</td></tr>`;
-  const exs=D.leak_examples;
-  document.getElementById("leak-ex").innerHTML=exs.map(e=>`<li>장면 ${e.scene} · "${e.q}" → ${e.rank}번째로 <b>${e.종류}</b> <code>${e.id}</code><br><span style="color:var(--ink2)">${e.내용}…</span></li>`).join("");
-})();
 
 /* ---- 룰북 데이터 (data/rulebook.json) ---- */
 const RB = {"tab":"룰북 RAG","title":"룰북 RAG · 근거 규칙 찾기 실험 대시보드","subtitle":"한국어 규칙 질문에 맞는 근거 규칙 하나를 영어 룰북(SRD 5.2, 청크 2,204개)에서 찾고, 확실하지 않으면 거절합니다.","headline":"처음 보는 질문(테스트 120문항)에서 정답 근거 75 → 88. 가장 큰 개선은 번역을 잘하는 생성 모델(Gemini)이었습니다.","note":"정답 근거 = 답 있는 질문 중 맞는 규칙을 근거로 넘긴 수. 로컬 모델 측정은 L4 · Ollama 동시 처리 1 (같은 설정이면 결과 완전히 같음).","stats":[{"value":"88%","label":"테스트 정답 근거 (Gemini, 답 있음 100)","detail":"기본 75%"},{"value":"91.1%","label":"개발셋 정답 근거 (Gemini, 답 있음 135)","detail":"기본 79.3%"},{"value":"13 → 2","label":"맞는 근거가 있는데 거절한 질문 (테스트)","detail":"로컬 9B → Gemini"},{"value":"3.98초","label":"질문당 시간 (Gemini, 테스트)","detail":"한 번 재는 데 약 65원"}],"pipeline":[{"step":"번역","desc":"① 영어 검색 문장, ② 룰북 항목 이름 최대 3개"},{"step":"검색","desc":"원문·번역①·번역② 임베딩 + 번역①② BM25 + 번역② 제목 검색 → 가중 RRF [1,1,1,0.5,0.5,1]"},{"step":"후보","desc":"상위 3개"},{"step":"선택","desc":"LLM이 번호 하나 (번역② 힌트 + 장 이름 함께)"},{"step":"검증","desc":"제목이 번역①에 있으면 바로 통과, 아니면 예/아니오"},{"step":"재시도","desc":"모두 떨어지면 가상 근거 글(HyDE)로 1회 다시 검색, 그래도 없으면 거절"}],"setup":{"embedding":"embeddinggemma (로컬 Ollama)","llm_local":"qwen3.5:9b (팀 기본)","llm_api":"Gemini 3.1 Flash-Lite (생각 minimal)","vector_db":"Chroma (cosine)","reranker":"없음 (실험 후 기각)"},"results":{"columns":["구성","세트","정답 근거","다른 근거","거절","답 없음 거절 / 통과","검색 1등 / 3등 안","질문당","실험"],"rows":[["기본 (v1.8)","개발 150",107,13,15,"14 / 1","80 / 113","1.66초","실험28"],["지금 · 로컬 9B","개발 150",114,11,10,"13 / 2","90 / 119","2.03초","실험42"],["지금 · Gemini","개발 150",123,9,3,"12 / 3","116 / 130","3.99초","실험45"],["기본 (v1.8)","테스트 120",75,16,9,"17 / 3","54 / 79","1.74초","실험27"],["지금 · 로컬 9B","테스트 120",74,13,13,"18 / 2","53 / 76","2.47초","실험43"],["지금 · Gemini","테스트 120",88,10,2,"18 / 2","70 / 90","3.98초","실험41"]],"denominator":{"개발 150":{"answerable":135,"unanswerable":15},"테스트 120":{"answerable":100,"unanswerable":20}}},"chart_results":{"type":"grouped_bar","unit":"%","x":["개발셋 (135)","테스트 (100)"],"series":[{"name":"기본 (v1.8)","values":[79.3,75.0]},{"name":"지금 · 로컬 9B","values":[84.4,74.0]},{"name":"지금 · Gemini","values":[91.1,88.0]}]},"basic":{"title":"기본 프로젝트 (~11-28 · v1.0 ~ v1.8)","note":"옛 개발셋 149문항(답 있음 137)으로 다시 잰 값. A~G 7B, 1~14 14B, 15~ 9B 모델","final":{"correct":117,"answerable":137,"rate":85.4,"seconds":1.4,"model":"qwen3.5:9b"},"key_improvements":[{"change":"한국어 원문 → 번역①으로 검색","exp":"A → B","correct":[64,78],"wrong":[73,59],"refuse":[0,0],"seconds":[0.25,0.45]},{"change":"세 검색을 RRF로 합치기","exp":"B → E","correct":[78,81],"wrong":[59,56],"refuse":[0,0],"seconds":[0.45,0.41]},{"change":"후보 5개 중 LLM이 근거 번호 고르기","exp":"F → G","correct":[82,89],"wrong":[55,48],"refuse":[0,0],"seconds":[0.42,0.67]},{"change":"모델 7B → 14B","exp":"G → 1","correct":[89,103],"wrong":[48,34],"refuse":[0,0],"seconds":[0.67,1.26]},{"change":"근거 검증 (아니오면 거절)","exp":"1 → 2","correct":[103,91],"wrong":[34,5],"refuse":[0,41],"seconds":[1.26,1.55]},{"change":"긴 규칙 1,500자 분할 + 원본 전체로 검증 + 표 문장","exp":"5 → 6","correct":[96,104],"wrong":[10,10],"refuse":[31,23],"seconds":[1.35,1.33]},{"change":"검증 실패 시 다음 후보도 검증","exp":"6 → 7","correct":[104,112],"wrong":[10,16],"refuse":[23,9],"seconds":[1.33,1.47]},{"change":"갈래당 후보 10 → 5","exp":"26 → 27","correct":[108,114],"wrong":[15,10],"refuse":[14,13],"seconds":[1.16,1.18]},{"change":"번역② 제목 검색 갈래 추가 (6번째)","exp":"30 → 31","correct":[112,115],"wrong":[12,9],"refuse":[13,13],"seconds":[1.28,1.35]},{"change":"검증에 번역① 함께 제시","exp":"31 → 33","correct":[115,115],"wrong":[9,6],"refuse":[13,16],"seconds":[1.35,1.37]},{"change":"검증 기준 '답할 수 있음'","exp":"34 → 36","correct":[114,114],"wrong":[8,9],"refuse":[15,14],"seconds":[1.37,1.38]}],"experiments":[{"id":"A","model":"7B","change":"한국어 질문 그대로 임베딩 검색","verdict":"기준","hit1":64,"hit3":91,"hit5":96,"mrr":0.563,"note":"1등을 그대로 근거로 씀"},{"id":"B","model":"7B","change":"번역①(일반 번역)만으로 검색","verdict":"채택","hit1":78,"hit3":100,"hit5":107,"mrr":0.652,"note":""},{"id":"C","model":"7B","change":"번역②(규칙 용어)만으로 검색","verdict":"비교","hit1":77,"hit3":90,"hit5":94,"mrr":0.609,"note":"5등 안이 줄어듦"},{"id":"D","model":"7B","change":"세 검색을 최고 점수로 합치기","verdict":"기각","hit1":86,"hit3":105,"hit5":108,"mrr":0.695,"note":"3·5등 안이 좁음"},{"id":"E","model":"7B","change":"세 검색을 RRF로 합치기","verdict":"채택","hit1":81,"hit3":113,"hit5":118,"mrr":0.705,"note":""},{"id":"F","model":"7B","change":"+ 키워드(BM25) 2갈래","verdict":"채택","hit1":82,"hit3":110,"hit5":116,"mrr":0.7,"note":"재현에선 흔들림 수준"},{"id":"G","model":"7B","change":"후보 5개 중 근거 번호 고르기","verdict":"채택","hit1":82,"hit3":110,"hit5":116,"mrr":0.7,"note":""},{"id":"1","model":"14B","change":"모델 7B → 14B","verdict":"채택","hit1":90,"hit3":117,"hit5":126,"mrr":0.762,"note":""},{"id":"2","model":"14B","change":"근거 검증 (아니오면 바로 거절)","verdict":"채택","hit1":90,"hit3":117,"hit5":126,"mrr":0.762,"note":"틀린 근거 34 → 5, 거절 41"},{"id":"3","model":"14B","change":"제목이 번역과 같으면 검증 없이 통과","verdict":"채택","hit1":90,"hit3":117,"hit5":126,"mrr":0.762,"note":"거절 41 → 32"},{"id":"4","model":"14B","change":"리랭커 bge-reranker-v2-m3","verdict":"기각","hit1":75,"hit3":106,"hit5":115,"mrr":0.665,"note":"전부 나빠지고 느려짐"},{"id":"5","model":"14B","change":"번역 ctx 4096 → 8192","verdict":"채택","hit1":90,"hit3":118,"hit5":124,"mrr":0.759,"note":"모델 재로딩 사라짐"},{"id":"6","model":"14B","change":"긴 규칙 나누기 + 표 문장 + 하이픈","verdict":"채택","hit1":91,"hit3":119,"hit5":124,"mrr":0.765,"note":""},{"id":"7","model":"14B","change":"다음 후보도 검증","verdict":"채택","hit1":91,"hit3":119,"hit5":124,"mrr":0.765,"note":""},{"id":"8","model":"14B","change":"채점: 단수/복수 무시","verdict":"채점","hit1":92,"hit3":119,"hit5":124,"mrr":0.768,"note":""},{"id":"9","model":"14B","change":"번역·검증 동시 실행","verdict":"채택","hit1":94,"hit3":120,"hit5":125,"mrr":0.781,"note":""},{"id":"10","model":"14B","change":"선택·검증 시스템 프롬프트 줄이기","verdict":"채택","hit1":94,"hit3":121,"hit5":125,"mrr":0.782,"note":"LangGraph 전환"},{"id":"11","model":"14B","change":"번역 한자 제거 + 중복 호출 정리","verdict":"채택","hit1":92,"hit3":121,"hit5":126,"mrr":0.774,"note":"1.41 → 1.28초"},{"id":"12","model":"14B","change":"번역 예시 교체","verdict":"채택","hit1":93,"hit3":118,"hit5":125,"mrr":0.775,"note":""},{"id":"13","model":"14B","change":"제목 통일: 따옴표·Level","verdict":"채점","hit1":94,"hit3":118,"hit5":125,"mrr":0.78,"note":""},{"id":"14","model":"14B","change":"검증에서 영어 검색어 빼기","verdict":"채택","hit1":96,"hit3":118,"hit5":125,"mrr":0.787,"note":"이후 33번에서 다시 넣음"},{"id":"15","model":"9B","change":"모델 14B → 9B","verdict":"채택","hit1":89,"hit3":116,"hit5":122,"mrr":0.751,"note":"팀 모델 통일"},{"id":"16","model":"9B","change":"원본 전체로 검증","verdict":"채택","hit1":88,"hit3":115,"hit5":122,"mrr":0.745,"note":"시간 감소"},{"id":"17","model":"9B","change":"같은 규칙 건너뛰기","verdict":"채택","hit1":90,"hit3":116,"hit5":122,"mrr":0.754,"note":"시간 감소"},{"id":"18","model":"9B","change":"검증 프롬프트 엄격화 (v1.6 기준선)","verdict":"채택","hit1":91,"hit3":116,"hit5":123,"mrr":0.758,"note":""},{"id":"19","model":"9B","change":"다음 후보는 LLM 검증만","verdict":"채택","hit1":88,"hit3":115,"hit5":122,"mrr":0.744,"note":"다른 근거 21 → 13"},{"id":"20","model":"9B","change":"검증 재작성: 찾는 질문·범위 줄","verdict":"기각","hit1":89,"hit3":116,"hit5":123,"mrr":0.751,"note":"조건 하나만 맞아도 통과"},{"id":"21","model":"9B","change":"검증 재작성: 조건 모두 만족","verdict":"기각","hit1":89,"hit3":116,"hit5":123,"mrr":0.751,"note":"1등 정답도 거절"},{"id":"22","model":"9B","change":"번역② 용어 목록 → 룰북 제목 맞히기","verdict":"채택","hit1":94,"hit3":115,"hit5":122,"mrr":0.766,"note":"용어 목록 의존 제거"},{"id":"23","model":"9B","change":"번역①에 제목 있는 후보 먼저 선택","verdict":"기각","hit1":94,"hit3":116,"hit5":122,"mrr":0.768,"note":"일반 제목이 검증 없이 통과"},{"id":"24","model":"9B","change":"번역②와 제목 같은 후보 먼저 선택","verdict":"기각","hit1":92,"hit3":116,"hit5":122,"mrr":0.76,"note":"틀린 이름이 검증 없이 통과"},{"id":"25","model":"9B","change":"기준 재확인 (22번 상태)","verdict":"기준","hit1":95,"hit3":116,"hit5":122,"mrr":0.772,"note":"흔들림 확인"},{"id":"26","model":"9B","change":"갈래당 후보 10 → 20","verdict":"기각","hit1":92,"hit3":109,"hit5":121,"mrr":0.746,"note":""},{"id":"27","model":"9B","change":"갈래당 후보 10 → 5","verdict":"채택","hit1":96,"hit3":119,"hit5":124,"mrr":0.786,"note":"정답 근거 +6"},{"id":"28","model":"9B","change":"번역② 항목 이름 최대 3개","verdict":"보류","hit1":99,"hit3":121,"hit5":126,"mrr":0.805,"note":"답없음 통과 +2"},{"id":"29","model":"9B","change":"제목 일치 기준 번역①만 (28 포함)","verdict":"채택","hit1":98,"hit3":120,"hit5":127,"mrr":0.8,"note":""},{"id":"30","model":"9B","change":"용어표 삭제","verdict":"채택","hit1":98,"hit3":120,"hit5":126,"mrr":0.8,"note":"코드 정리"},{"id":"31","model":"9B","change":"제목 검색 갈래 추가 (6번째)","verdict":"채택","hit1":96,"hit3":120,"hit5":127,"mrr":0.79,"note":"다른 근거 12 → 9"},{"id":"32","model":"9B","change":"검증 엄격 문장 삭제","verdict":"기각","hit1":97,"hit3":120,"hit5":128,"mrr":0.796,"note":"틀린 쪽만 증가"},{"id":"33","model":"9B","change":"검증에 번역① 함께 제시","verdict":"채택","hit1":96,"hit3":120,"hit5":128,"mrr":0.792,"note":""},{"id":"34","model":"9B","change":"번역① 핵심 단어 유지 규칙","verdict":"채택","hit1":97,"hit3":121,"hit5":129,"mrr":0.8,"note":""},{"id":"35","model":"9B","change":"전부 거절 시 1등 재검증","verdict":"기각","hit1":97,"hit3":121,"hit5":129,"mrr":0.8,"note":"시간만 증가"},{"id":"36","model":"9B","change":"검증 기준 '답할 수 있음'","verdict":"채택","hit1":97,"hit3":122,"hit5":128,"mrr":0.801,"note":"기본 프로젝트 최종"},{"id":"37","model":"9B","change":"선택 글자 수 300 → 600","verdict":"기각","hit1":97,"hit3":121,"hit5":128,"mrr":0.799,"note":"이웃 규칙 오선택"}],"chart":{"type":"line","x":"id","series":["hit1","hit3","hit5"],"secondary_note":"MRR은 따로 그리기 (축 하나 원칙)"}},"improvements":{"columns":["실험","주제","정답 근거","판정"],"rows":[["심화 3","재시도 1회 (HyDE)","116 → 121","채택"],["심화 6","선택에 번역② 힌트 + 장 이름","121 → 121 (다른 근거 8 → 7)","채택"],["실험1","검증 바로 통과에 단어 끝 변화 허용","120 → 122","채택"],["실험17~19","임베딩 bge-m3 → embeddinggemma","121 → 122","채택"],["실험20·21","리랭커 끄기","120 → 124.7","채택"],["실험38","엉뚱한 청크에 붙은 표 떼어 내기","114 → 114 (표 질문 20/20)","채택"],["실험42·43","후보 5개 → 3개","114 → 114 (토큰 −26%)","채택"],["실험40·41","생성 모델 로컬 9B → Gemini","테스트 74 → 88","채택"]],"note":"실험1~21은 옛 개발셋(149), 실험38·42는 새 개발셋(150), 마지막은 테스트 세트"},"embedding":{"columns":["모델","개발 정답 근거","개발 검색 1등","테스트 정답 근거","질문당"],"rows":[["bge-m3 (전)",121,102,35.5,"2.03초"],["embeddinggemma (채택)",122,110,37,"1.91초"],["qwen3-embedding:0.6b",121,108,33,"1.95초"],["snowflake-arctic-embed2",121,111,null,"1.95초"],["multilingual-e5-small (시나리오 파트 모델)",119,101,null,"2.09초"]],"note":"실험17~19, 옛 개발셋 149 · 옛 테스트 세트 60. e5-small은 512토큰까지만 읽어 긴 규칙이 잘림"},"topk":{"columns":["후보","개발 정답 근거","테스트 정답 근거","테스트 다른 근거","입력 토큰 (테스트)","질문당 (테스트)"],"rows":[["1",101,null,null,596,"1.66초 (개발)"],["2",108,null,null,1104,"1.87초 (개발)"],["3 (채택)",114,74,13,1695,"2.47초"],["5",114,74,17,2295,"2.71초"],["7",117,77,16,2804,"2.98초"]],"note":"로컬 9B, 실험42~44. 3개와 5개는 정답 근거가 같고 3개가 다른 근거가 적고 토큰 −26%"},"rrf":{"columns":["가중치 [원문, 번역①, 번역②, BM25①, BM25②, 제목]","정답 근거","다른 근거","검색 1등"],"rows":[["지금 [1,1,1,0.5,0.5,1]",114,11,90],["키워드도 1",110,15,89],["키워드 빼기",113,11,90],["제목 빼기",110,14,94],["원문 빼기",110,15,75]],"note":"실험46, 로컬 개발셋. 원문(한국어) 임베딩을 빼면 검색 1등 90 → 75"},"errors":{"columns":["원인","수","예"],"rows":[["검증이 맞는 근거를 떨어뜨림",11,"선택은 정답을 골랐는데 검증이 '아니오'"],["검색 누락",6,"한국어 이름 번역 오류: 비히르 → Bilgher, 두꺼비 → Giant Eagle"],["비슷한 규칙 고르기",4,"Metamagic ← Sorcery Incarnate, Potion of Healing ← Potions"],["룰북 밖 질문 통과",2,"주사위 구입처, 2014년판 비교 (Gemini 테스트)"]],"note":"로컬 9B 새 개발셋 틀린 23개 기준 (실험29). 이 문항들에 맞춘 예외는 만들지 않음"},"rejected":["리랭커 4종 (검색 순위만 오르고 정답 근거 그대로)","큰 모델 qwen3:14b (122 → 110, 시간 +45%)","선택 전 생각 쓰기 CoT (+0.5초, 효과 없음)","검증 문장 풀기 (개발 +5, 테스트 −3)","호출 줄이기 (−2 ~ −19)","GraphRAG · 근거 2개 넘기기 · 장 추정 가산점"],"lessons":["개발셋에서 오른 점수가 처음 보는 질문으로 이어지지 않았다 → 테스트 세트는 확인에만","흔들림(±2)부터 잡아야 비교가 의미 있다 (동시 처리 1)","검색 순위가 올라도 최종 답은 그대로일 수 있다 → 병목은 고르기·검증","가장 큰 개선은 프롬프트가 아니라 번역을 잘하는 모델"],"links":{"readme":"https://github.com/TRPG-masterbot/Code/blob/main-test/rulebook/README.md","experiments":"https://github.com/TRPG-masterbot/Code/blob/main-test/rulebook/archive/experiments.md"}};
 /* ---- 입력 분류 데이터 (data/input.csv 를 집계) ---- */
 const IN = {"n":100,"models":["Regex","Keyword","Vector","Hybrid V1","Hybrid + Keyword","Hybrid + Keyword + Vector","Hybrid V2"],"summary":{"Regex":{"old":{"accuracy":28.000000000000004,"precision":84.34782608695653,"recall":27.999999999999996,"f1":21.53773762469415,"mean_ms":0.14575741991393443,"p95_ms":0.07119684946701453,"max_ms":3.1467499993595993,"acc_change":null,"f1_change":null},"new":{"accuracy":24.0,"precision":64.16666666666667,"recall":24.0,"f1":14.34243917002538,"mean_ms":0.10302586004399927,"p95_ms":0.07897925020188268,"max_ms":3.8227650002227165,"acc_change":-4.0000000000000036,"f1_change":-7.1952984546687695}},"Keyword":{"old":{"accuracy":37.0,"precision":74.01709401709402,"recall":37.0,"f1":35.01384001876613,"mean_ms":0.06581496002581844,"p95_ms":0.040965550169858034,"max_ms":4.058849999637459,"acc_change":null,"f1_change":null},"new":{"accuracy":36.0,"precision":78.21138211382113,"recall":36.0,"f1":33.881041379762614,"mean_ms":0.045575969970741426,"p95_ms":0.03500080010780948,"max_ms":2.12838900006318,"acc_change":-1.0,"f1_change":-1.1327986390035178}},"Vector":{"old":{"accuracy":62.0,"precision":68.55536324501841,"recall":62.0,"f1":60.24539523411704,"mean_ms":80.72786523004652,"p95_ms":160.59962655072013,"max_ms":224.65904999990016,"acc_change":null,"f1_change":null},"new":{"accuracy":61.0,"precision":67.66666666666666,"recall":61.0,"f1":61.237878787878785,"mean_ms":57.63017421997574,"p95_ms":109.52027799944517,"max_ms":176.94039900015923,"acc_change":-1.0,"f1_change":0.992483553761744}},"Hybrid V1":{"old":{"accuracy":63.0,"precision":69.28320802005014,"recall":63.0,"f1":61.0354862251414,"mean_ms":74.9231433100249,"p95_ms":144.78981189972728,"max_ms":271.0027640005137,"acc_change":null,"f1_change":null},"new":{"accuracy":62.0,"precision":69.31075268817204,"recall":62.0,"f1":61.805109922756984,"mean_ms":52.64653335002549,"p95_ms":118.12945529936765,"max_ms":179.1786650001086,"acc_change":-1.0,"f1_change":0.7696236976155859}},"Hybrid + Keyword":{"old":{"accuracy":70.0,"precision":75.52554112554112,"recall":70.0,"f1":69.67860223268192,"mean_ms":74.47696939999332,"p95_ms":146.8768158503735,"max_ms":194.15785199998936,"acc_change":null,"f1_change":null},"new":{"accuracy":63.0,"precision":69.63333333333334,"recall":63.000000000000014,"f1":62.900619094167475,"mean_ms":50.94606167997881,"p95_ms":121.89610009982061,"max_ms":192.89087700053642,"acc_change":-7.0,"f1_change":-6.7779831385144504}},"Hybrid + Keyword + Vector":{"old":{"accuracy":79.0,"precision":82.32517482517481,"recall":79.0,"f1":78.93259431432146,"mean_ms":63.691021860004184,"p95_ms":119.73991329973614,"max_ms":171.335087999978,"acc_change":null,"f1_change":null},"new":{"accuracy":73.0,"precision":75.06110556110556,"recall":73.0,"f1":73.19575546404813,"mean_ms":42.74743482001213,"p95_ms":99.19156629998722,"max_ms":125.50279800052522,"acc_change":-6.0,"f1_change":-5.73683885027333}},"Hybrid V2":{"old":{"accuracy":84.0,"precision":85.24224021592441,"recall":84.00000000000001,"f1":83.64335664335665,"mean_ms":65.2677078999568,"p95_ms":130.47218225015055,"max_ms":182.20901799941203,"acc_change":null,"f1_change":null},"new":{"accuracy":79.0,"precision":79.24907377138499,"recall":79.0,"f1":78.79852233227162,"mean_ms":44.28767705994687,"p95_ms":98.89415359975828,"max_ms":144.90701700015052,"acc_change":-5.0,"f1_change":-4.844834311085037}}},"target":{"Regex":{"rule_question":{"precision":100.0,"recall":10.0,"f1":18.181818181818183},"scenario_question":{"precision":20.833333333333336,"recall":100.0,"f1":34.48275862068966}},"Keyword":{"rule_question":{"precision":100.0,"recall":15.0,"f1":26.08695652173913},"scenario_question":{"precision":24.390243902439025,"recall":100.0,"f1":39.21568627450981}},"Vector":{"rule_question":{"precision":75.0,"recall":45.0,"f1":56.25},"scenario_question":{"precision":100.0,"recall":50.0,"f1":66.66666666666666}},"Hybrid V1":{"rule_question":{"precision":80.0,"recall":40.0,"f1":53.333333333333336},"scenario_question":{"precision":100.0,"recall":50.0,"f1":66.66666666666666}},"Hybrid + Keyword":{"rule_question":{"precision":80.0,"recall":40.0,"f1":53.333333333333336},"scenario_question":{"precision":100.0,"recall":55.00000000000001,"f1":70.96774193548387}},"Hybrid + Keyword + Vector":{"rule_question":{"precision":92.3076923076923,"recall":60.0,"f1":72.72727272727273},"scenario_question":{"precision":85.0,"recall":85.0,"f1":85.0}},"Hybrid V2":{"rule_question":{"precision":93.75,"recall":75.0,"f1":83.33333333333334},"scenario_question":{"precision":86.95652173913044,"recall":100.0,"f1":93.02325581395348}}},"classes":["rule_question","scenario_question","combat_action","world_action","mixed_action"],"diffs":["Easy","Normal","Hard"],"by_class":{"Regex":{"rule_question":10.0,"scenario_question":100.0,"combat_action":5.0,"world_action":0.0,"mixed_action":5.0},"Keyword":{"rule_question":15.0,"scenario_question":100.0,"combat_action":20.0,"world_action":25.0,"mixed_action":20.0},"Vector":{"rule_question":45.0,"scenario_question":50.0,"combat_action":65.0,"world_action":75.0,"mixed_action":70.0},"Hybrid V1":{"rule_question":40.0,"scenario_question":50.0,"combat_action":65.0,"world_action":80.0,"mixed_action":75.0},"Hybrid + Keyword":{"rule_question":40.0,"scenario_question":55.0,"combat_action":65.0,"world_action":80.0,"mixed_action":75.0},"Hybrid + Keyword + Vector":{"rule_question":60.0,"scenario_question":85.0,"combat_action":60.0,"world_action":85.0,"mixed_action":75.0},"Hybrid V2":{"rule_question":75.0,"scenario_question":100.0,"combat_action":60.0,"world_action":85.0,"mixed_action":75.0}},"by_diff":{"Regex":{"Easy":36.0,"Normal":20.0,"Hard":20.0},"Keyword":{"Easy":84.0,"Normal":20.0,"Hard":20.0},"Vector":{"Easy":84.0,"Normal":60.0,"Hard":47.5},"Hybrid V1":{"Easy":88.0,"Normal":60.0,"Hard":47.5},"Hybrid + Keyword":{"Easy":92.0,"Normal":60.0,"Hard":47.5},"Hybrid + Keyword + Vector":{"Easy":96.0,"Normal":65.71428571428571,"Hard":65.0},"Hybrid V2":{"Easy":96.0,"Normal":77.14285714285714,"Hard":70.0}},"wrong":[{"id":"Q005","q":"맨손 공격의 피해량은 어떻게 정해져?","d":"Easy","e":"rule_question","p":"combat_action"},{"id":"Q009","q":"시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?","d":"Normal","e":"rule_question","p":"combat_action"},{"id":"Q014","q":"몸집이 큰 상대에게도 같은 방식이 통하는 건가","d":"Hard","e":"rule_question","p":"combat_action"},{"id":"Q016","q":"불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나","d":"Hard","e":"rule_question","p":"combat_action"},{"id":"Q018","q":"상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나","d":"Hard","e":"rule_question","p":"mixed_action"},{"id":"Q026","q":"철퇴를 들어 해골의 가슴을 내리찍을게","d":"Normal","e":"combat_action","p":"mixed_action"},{"id":"Q027","q":"다가오는 늑대에게 얼음 창을 날린다","d":"Normal","e":"combat_action","p":"mixed_action"},{"id":"Q031","q":"뒤에 있는 궁수를 향해 창을 던진다","d":"Normal","e":"combat_action","p":"mixed_action"},{"id":"Q033","q":"저놈에게 뜨거운 맛을 보여주겠어","d":"Hard","e":"combat_action","p":"scenario_question"},{"id":"Q034","q":"내 칼끝이 녀석의 심장을 향하게 한다","d":"Hard","e":"combat_action","p":"mixed_action"},{"id":"Q036","q":"저 해골을 뼛조각으로 만들어 버리자","d":"Hard","e":"combat_action","p":"mixed_action"},{"id":"Q037","q":"상대가 내지른 주먹을 흘려보낸다","d":"Hard","e":"combat_action","p":"world_action"},{"id":"Q039","q":"저 녀석에게 번개를 먹여주지","d":"Hard","e":"combat_action","p":"world_action"},{"id":"Q052","q":"동료에게 다음 여행 계획을 제안한다","d":"Normal","e":"world_action","p":"scenario_question"},{"id":"Q056","q":"마부 양반, 북쪽까지 태워줄 수 있겠소?","d":"Hard","e":"world_action","p":"scenario_question"},{"id":"Q059","q":"동료에게 기념품으로 반지를 선물한다","d":"Hard","e":"world_action","p":"combat_action"},{"id":"Q068","q":"상자의 경첩을 도구로 분리해 본다","d":"Normal","e":"mixed_action","p":"world_action"},{"id":"Q071","q":"강한 물살을 거슬러 반대편으로 헤엄친다","d":"Normal","e":"mixed_action","p":"combat_action"},{"id":"Q072","q":"부서진 다리의 남은 부분을 밟으며 건너간다","d":"Normal","e":"mixed_action","p":"combat_action"},{"id":"Q074","q":"숨을 죽이고 순찰대가 지나가기를 기다릴게","d":"Hard","e":"mixed_action","p":"world_action"},{"id":"Q077","q":"서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다","d":"Hard","e":"mixed_action","p":"rule_question"}],"class_ko":{"rule_question":"룰 질문","scenario_question":"시나리오 질문","combat_action":"전투 행동","world_action":"세계 행동","mixed_action":"혼합 행동"},"diff_ko":{"Easy":"쉬움","Normal":"보통","Hard":"어려움"}};
 
-/* ---------- 룰북 RAG 탭 (데이터 RB는 위에서 정의) ---------- */
-(function(){
-  const R=RB, $=id=>document.getElementById(id);
-  const esc=s=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const ea=s=>esc(s).replace(/"/g,"&quot;");
-  const table=(cols,rows,fmt)=>`<tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>`+
-    rows.map(r=>`<tr>${r.map((v,i)=>`<td class="${typeof v==="number"?"n":""}">${fmt&&fmt[i]?fmt[i](v):esc(v)}</td>`).join("")}</tr>`).join("");
-  const verdict=v=>`<span class="tag ${v==="채택"?"ok":(v==="기각"?"no":"")}" style="margin-left:0">${esc(v)}</span>`;
-
-  $("rb-hero").innerHTML=`${esc(R.headline)}<small>${esc(R.subtitle)}</small>`;
-  const kc=[TEAL,BRONZE,VIOLET,TEAL];
-  $("rb-kpis").innerHTML=R.stats.map((k,i)=>`<div class="card kpi"><div class="big" style="color:${kc[i%4]}">${esc(k.value)}</div><div class="lab">${esc(k.label)}</div><div class="lab" style="color:var(--muted)">${esc(k.detail)}</div></div>`).join("");
-  $("rb-note").textContent=R.note;
-
-  // 묶음 막대: 개발셋 / 테스트 × 세 구성
-  (function(){
-    const C=R.chart_results, cols=[BRONZE,VIOLET,TEAL];
-    const W=980,H=360,L=48,Rr=10,T=20,Bt=44,iw=W-L-Rr,ih=H-T-Bt,gw=iw/C.x.length,bw=64,gap=8,y=v=>T+ih-v/100*ih;
-    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="구성별 정답 근거 비율">`;
-    for(let v=0;v<=100;v+=20) s+=`<line class="${v?"gl":"ax"}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}%</text>`;
-    C.x.forEach((xl,gi)=>{
-      const cx=L+gw*gi+gw/2, start=cx-(C.series.length*bw+(C.series.length-1)*gap)/2;
-      C.series.forEach((se,si)=>{
-        const v=se.values[gi], x=start+si*(bw+gap), yy=y(v);
-        s+=`<path d="M${x},${T+ih} V${yy+5} Q${x},${yy} ${x+5},${yy} H${x+bw-5} Q${x+bw},${yy} ${x+bw},${yy+5} V${T+ih} Z" fill="${cols[si]}"/>`;
-        s+=`<text class="val" x="${x+bw/2}" y="${yy-7}" text-anchor="middle">${v.toFixed(1)}</text>`;
-        s+=`<rect x="${x-2}" y="${T}" width="${bw+4}" height="${ih}" fill="transparent" data-t="${ea(se.name)} · ${ea(xl)}<br><b>${v.toFixed(1)}%</b>"/>`;
-      });
-      s+=`<text class="lab" x="${cx}" y="${T+ih+26}" text-anchor="middle">${esc(xl)}</text>`;
-    });
-    s+=`</svg>`; const el=$("rb-bars"); el.innerHTML=s; bindTips(el);
-  })();
-
-  // 파이프라인
-  $("rb-pipe").innerHTML=R.pipeline.map((p,i)=>`<div class="stp"><b>${i+1}. ${esc(p.step)}</b>${esc(p.desc)}</div>`).join("");
-  const su=R.setup;
-  $("rb-setup").textContent=`임베딩: ${su.embedding} · 로컬 LLM: ${su.llm_local} · API LLM: ${su.llm_api} · 벡터DB: ${su.vector_db} · 리랭커: ${su.reranker}`;
-
-  // 구성별 전체 숫자
-  $("rb-res").innerHTML=table(R.results.columns,R.results.rows);
-  const dn=R.results.denominator;
-  $("rb-den").textContent=Object.keys(dn).map(k=>`${k}: 답 있음 ${dn[k].answerable} · 답 없음 ${dn[k].unanswerable}`).join("  /  ")+"  (정답 근거는 '답 있음' 질문 중 맞는 규칙을 넘긴 수)";
-
-  // 기본 프로젝트 줄그래프
-  const B=R.basic, ex=B.experiments;
-  $("rb-line-note").textContent=`${B.title}. ${B.note}. 최종: ${B.final.correct}/${B.final.answerable} (${B.final.rate}%), 질문당 ${B.final.seconds}초 (${B.final.model}).`;
-  (function(){
-    const W=980,H=390,L=48,Rr=14,T=20,Bt=62,iw=W-L-Rr,ih=H-T-Bt,lo=60,hi=135;
-    const x=i=>L+iw*(i/(ex.length-1)), y=v=>T+ih-(v-lo)/(hi-lo)*ih, step=iw/(ex.length-1);
-    const ser=[["Hit@1","hit1",TEAL],["Hit@3","hit3",BRONZE],["Hit@5","hit5",VIOLET]];
-    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="실험별 Hit 점수">`;
-    for(let v=lo;v<=hi;v+=15) s+=`<line class="${v===lo?"ax":"gl"}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
-    ser.forEach(([nm,key,col])=>{
-      s+=`<path d="${ex.map((e,i)=>(i?"L":"M")+x(i)+","+y(e[key])).join(" ")}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
-      ex.forEach((e,i)=>{ s+=`<circle class="ring" cx="${x(i)}" cy="${y(e[key])}" r="3.5" fill="${col}"/>`; });
-    });
-    ex.forEach((e,i)=>{ s+=`<text class="tick" x="${x(i)}" y="${T+ih+18}" text-anchor="middle" style="font-size:11px">${esc(e.id)}</text>`; });
-    // 모델이 바뀌는 구간 표시 (7B → 14B → 9B)
-    let a=0;
-    for(let i=1;i<=ex.length;i++){
-      if(i===ex.length||ex[i].model!==ex[a].model){
-        const x0=x(a)-step/2, x1=x(i-1)+step/2;
-        s+=`<line x1="${x0}" x2="${x1}" y1="${T+ih+30}" y2="${T+ih+30}" stroke="var(--axis)" stroke-width="2"/>`;
-        s+=`<text class="lab" x="${(x0+x1)/2}" y="${T+ih+50}" text-anchor="middle" style="font-size:13px">모델 ${esc(ex[a].model)}</text>`;
-        a=i;
-      }
+"use strict";
+/* ---------- 공통: 색, 말풍선, 탭 전환 ---------- */
+const TEAL = "#2ba3a8", BRONZE = "#5b7480", VIOLET = "#8fd6d8";
+const byId = (id) => document.getElementById(id); // id 로 찾는 요소가 반드시 있다고 가정 (없으면 아래 줄에서 에러)
+const tip = byId("tip");
+function showTip(e, h) { tip.innerHTML = h; tip.style.display = "block"; tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function hideTip() { tip.style.display = "none"; }
+function bindTips(el) { el.querySelectorAll("[data-t]").forEach(n => { n.addEventListener("mousemove", e => showTip(e, n.dataset.t)); n.addEventListener("mouseleave", hideTip); }); }
+const f2 = (v) => v.toFixed(2), pct = (v) => Math.round(v * 100) + "%";
+const grid = (W, L, Rr, yv, txt, align) => `<line class="${txt ? 'gl' : 'ax'}" x1="${L}" x2="${W - Rr}" y1="${yv}" y2="${yv}"/>`;
+/* ---------- 탭 전환 ---------- */
+function goTab(name) {
+    document.querySelectorAll("section.tab").forEach(s => s.hidden = s.id !== "tab-" + name);
+    document.querySelectorAll("nav.tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
+    try {
+        history.replaceState(null, "", "#" + name);
     }
-    ex.forEach((e,i)=>{
-      s+=`<rect x="${x(i)-step/2}" y="${T}" width="${step}" height="${ih}" fill="transparent" data-t="실험 ${ea(e.id)} (${ea(e.model)}) · ${ea(e.verdict)}<br>${ea(e.change)}<br>Hit@1 <b>${e.hit1}</b> · Hit@3 <b>${e.hit3}</b> · Hit@5 <b>${e.hit5}</b>${e.note?"<br>"+ea(e.note):""}"/>`;
-    });
-    s+=`</svg>`; const el=$("rb-line"); el.innerHTML=s; bindTips(el);
-  })();
+    catch (e) { }
+    window.scrollTo(0, 0);
+}
+document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => goTab(b.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => goTab(b.dataset.go)));
 
-  // hiGood: true=클수록 좋음(초록 대신 노랑), false=작을수록 좋음, null=방향 없음(색 없음)
-  const pair=(a,hiGood)=>{ if(!Array.isArray(a)) return esc(a); const x=a[0], y=a[1];
-    const c=(hiGood==null||y===x)?"":((y>x)===hiGood?"up":"down");
-    return x+" → "+(c?`<span class="${c}">${y}</span>`:y); };
-  $("rb-key").innerHTML=table(["바꾼 것","실험","정답 근거","틀린 근거","거절","질문당(초)"],
-    B.key_improvements.map(k=>[k.change,k.exp,pair(k.correct,true),pair(k.wrong,false),pair(k.refuse,null),pair(k.seconds,false)]),
-    [null,null,v=>v,v=>v,v=>v,v=>v]);
-  $("rb-exp").innerHTML=table(["실험","모델","바꾼 것","판정","Hit@1","Hit@3","Hit@5","MRR","메모"],
-    ex.map(e=>[e.id,e.model,e.change,e.verdict,e.hit1,e.hit3,e.hit5,e.mrr,e.note]),
-    [null,null,null,verdict,null,null,null,v=>v.toFixed(3),null]);
-
-  // 심화·임베딩·후보 수·RRF·틀린 이유
-  $("rb-imp").innerHTML=table(R.improvements.columns,R.improvements.rows,[null,null,null,verdict]);
-  $("rb-imp-note").textContent=R.improvements.note;
-  $("rb-emb").innerHTML=table(R.embedding.columns,R.embedding.rows);
-  $("rb-emb-note").textContent=R.embedding.note;
-  $("rb-topk").innerHTML=table(R.topk.columns,R.topk.rows);
-  $("rb-topk-note").textContent=R.topk.note;
-  $("rb-rrf").innerHTML=table(R.rrf.columns,R.rrf.rows);
-  $("rb-rrf-note").textContent=R.rrf.note;
-  $("rb-err").innerHTML=table(R.errors.columns,R.errors.rows);
-  $("rb-err-note").textContent=R.errors.note;
-  $("rb-rej").innerHTML=R.rejected.map(t=>`<li>${esc(t)}</li>`).join("");
-  $("rb-less").innerHTML=R.lessons.map(t=>`<li>${esc(t)}</li>`).join("");
-  $("rb-links").innerHTML=`자세한 기록: <a class="lnk" href="${ea(R.links.readme)}" target="_blank" rel="noopener">룰북 README</a> · <a class="lnk" href="${ea(R.links.experiments)}" target="_blank" rel="noopener">실험 기록 전체</a>`;
+"use strict";
+/* ---------- 시나리오 RAG 탭 (데이터 D는 base.html 에서 정의) ---------- */
+/* ---------- 검색 방식 실험 ---------- */
+(function () {
+    const R = D.search;
+    const get = (m, f) => R.find(r => r.method === m && r.filter === f);
+    const A = get("카드(기준)", true), B = get("카드(기준)", false), NB = get("500자 겹침100", false);
+    const naiveOn = R.filter(r => /자 겹침/.test(r.method) && r.filter), naiveOff = R.filter(r => /자 겹침/.test(r.method) && !r.filter);
+    const bestNaive = [...naiveOn].sort((a, b) => b.hit3 - a.hit3)[0];
+    byId("hero").innerHTML =
+        `카드 단위로 나누고 필터를 쓰면, 정답 카드를 3등 안에 찾는 비율이 <span class="up">${pct(A.hit3)}</span>입니다. 글자 수로 자르면 ${pct(bestNaive.hit3)}에 그쳤습니다.
+     <small>질문 120개 · 같은 임베딩 모델(multilingual-e5-small) · 방식만 바꿔 비교</small>`;
+    const kp = [[pct(A.hit3), "카드 + 필터: 3등 안에 정답", TEAL],
+        [pct(bestNaive.hit3), "글자 수 방식 최고 (" + bestNaive.method + ", 필터 있음)", BRONZE],
+        ["+" + Math.round((A.hit3 - NB.hit3) * 100) + "%p", "글자 수(500자) → 카드 + 필터로 바꾼 향상 폭", VIOLET]];
+    byId("kpis").innerHTML = kp.map(k => `<div class="card kpi"><div class="big" style="color:${k[2]}">${k[0]}</div><div class="lab">${k[1]}</div></div>`).join("");
+    // 개선 단계 줄그래프
+    (function () {
+        const st = [["① 글자 수 방식\n(500자·겹침 100)", NB], ["② 카드로 나눔", B], ["③ 카드 + 필터", A]];
+        const ser = [["Hit@1", "hit1", TEAL, 26], ["Hit@3", "hit3", BRONZE, -14], ["MRR", "mrr", VIOLET, 24]];
+        const W = 980, H = 360, L = 48, Rr = 50, T = 20, Bt = 64, iw = W - L - Rr, ih = H - T - Bt;
+        const x = (i) => L + iw * (i / (st.length - 1)), y = (v) => T + ih - v * ih, an = (i) => i == 0 ? 'start' : (i == st.length - 1 ? 'end' : 'middle');
+        let s = `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="개선 단계별 점수">`;
+        for (let v = 0; v <= 1.0001; v += 0.2)
+            s += `<line class="${v ? 'gl' : 'ax'}" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v.toFixed(1)}</text>`;
+        st.forEach((a, i) => a[0].split("\n").forEach((ln, k) => s += `<text class="lab" x="${x(i)}" y="${T + ih + 24 + k * 17}" text-anchor="${an(i)}">${ln}</text>`));
+        ser.forEach(([nm, key, col, dy]) => {
+            s += `<path d="${st.map((a, i) => (i ? 'L' : 'M') + x(i) + ',' + y(a[1][key])).join(' ')}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+            st.forEach((a, i) => {
+                const v = a[1][key];
+                s += `<circle class="ring" cx="${x(i)}" cy="${y(v)}" r="6" fill="${col}"/>`;
+                s += `<text class="val" x="${x(i)}" y="${y(v) + dy}" text-anchor="${an(i)}" style="font-size:14px">${f2(v)}</text>`;
+                s += `<circle cx="${x(i)}" cy="${y(v)}" r="14" fill="transparent" data-t="${nm} · ${a[0].replace('\n', ' ')}<br><b>${f2(v)}</b>"/>`;
+            });
+        });
+        s += `</svg>`;
+        const el = byId("steps");
+        el.innerHTML = s;
+        bindTips(el);
+    })();
+    // 방식별 막대
+    const order = ["카드(기준)", "카드(머리말 없음)", "200자 겹침0", "200자 겹침50", "500자 겹침0", "500자 겹침100"];
+    const names = { "카드(기준)": "카드", "카드(머리말 없음)": "카드\n(머리말 뺌)", "200자 겹침0": "200자\n겹침 0", "200자 겹침50": "200자\n겹침 50", "500자 겹침0": "500자\n겹침 0", "500자 겹침100": "500자\n겹침 100" };
+    const metrics = [["Hit@1", "hit1"], ["Hit@3", "hit3"], ["MRR", "mrr"]];
+    let cur = "hit3";
+    function bars() {
+        const W = 980, H = 380, L = 48, Rr = 10, T = 20, Bt = 62, iw = W - L - Rr, ih = H - T - Bt, gw = iw / order.length, bw = 44, gap = 3, y = (v) => T + ih - v * ih;
+        let s = `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="방식별 비교">`;
+        for (let v = 0; v <= 1.0001; v += 0.2)
+            s += `<line class="${v ? 'gl' : 'ax'}" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v.toFixed(1)}</text>`;
+        order.forEach((m, i) => {
+            const cx = L + gw * i + gw / 2;
+            [[false, BRONZE, -1, "필터 없음"], [true, TEAL, 1, "필터 있음"]].forEach(([fl, col, d, lab]) => {
+                const r = get(m, fl);
+                if (!r)
+                    return;
+                const v = r[cur], x = cx + (d < 0 ? -bw - gap / 2 : gap / 2), yy = y(v);
+                s += `<path d="M${x},${T + ih} V${yy + 5} Q${x},${yy} ${x + 5},${yy} H${x + bw - 5} Q${x + bw},${yy} ${x + bw},${yy + 5} V${T + ih} Z" fill="${col}"/>`;
+                s += `<text class="val" x="${x + bw / 2}" y="${yy - 7}" text-anchor="middle">${f2(v)}</text>`;
+                s += `<rect x="${x - 2}" y="${T}" width="${bw + 4}" height="${ih}" fill="transparent" data-t="${names[m].replace('\n', ' ')} · ${lab}<br>${metrics.find(a => a[1] === cur)[0]} <b>${f2(v)}</b>"/>`;
+            });
+            names[m].split("\n").forEach((ln, k) => s += `<text class="lab" x="${cx}" y="${T + ih + 22 + k * 16}" text-anchor="middle" ${i < 2 ? 'style="font-weight:700"' : ''}>${ln}</text>`);
+        });
+        s += `</svg>`;
+        const el = byId("bars");
+        el.innerHTML = s;
+        bindTips(el);
+    }
+    const chips = byId("chips");
+    chips.innerHTML = metrics.map(m => `<button class="chip" data-k="${m[1]}" aria-pressed="${m[1] === cur}">${m[0]}</button>`).join("");
+    chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b)
+        return; cur = b.dataset.k; chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.k === cur))); bars(); });
+    bars();
+    const c1 = get("카드(머리말 없음)", true), gain = (a, b, k) => Math.round((a[k] - b[k]) * 100);
+    (function () {
+        const off = R.filter(r => /자 겹침/.test(r.method) && !r.filter), bestOff = Math.max(...off.map(r => r.hit3));
+        const gp = (a, b, k) => ((a[k] - b[k]) * 100).toFixed(1);
+        const L = D.leaks, rawOn = D.raw.find(r => r.filter), rawOff = D.raw.find(r => !r.filter);
+        const lkOn = L.find(l => l.corpus.startsWith("원본") && l.filter), lkOff = L.find(l => l.corpus.startsWith("원본") && !l.filter);
+        byId("take").innerHTML = [
+            `<b>카드로 나누는 것 자체가 효과적입니다.</b> 필터 없이 비교해도 카드는 Hit@3 ${pct(B.hit3)}로, 글자 수 방식(최대 ${pct(bestOff)})보다 높습니다.`,
+            `<b>필터를 켜면 카드 방식이 크게 오릅니다.</b> Hit@1이 ${gp(A, B, "hit1")}%p, Hit@3이 ${gp(A, B, "hit3")}%p 올랐습니다. 글자 수 방식은 오른 폭이 작거나 들쭉날쭉합니다.`,
+            `<b>머리말 "[종류] 방 이름"의 영향은 엇갈립니다.</b> 있으면 Hit@3은 ${gp(A, c1, "hit3")}%p 높지만, Hit@1은 ${Math.abs(Number(gp(c1, A, "hit1")))}%p 낮습니다. 결론을 내리지 않았습니다.`,
+            `<b>청크 크기(200 대 500)와 겹침은 일정한 규칙이 없었습니다.</b> 이쪽도 결론을 내리지 않았습니다.`,
+            `<b>원본 파일은 정답을 비슷하게 찾지만 스포 정보도 함께 가져옵니다.</b> 필터를 켜도 상위 3개 중 하나라도 GM 내용이 섞인 질문이 ${D.spoil["원본"]["필터있음"].k3["스포 질문"]}/${D.spoil.n}개(${pct(D.spoil["원본"]["필터있음"].k3["스포 질문"] / D.spoil.n)})였고, 정제한 카드는 0개입니다.`
+        ].map(t => `<li>${t}</li>`).join("");
+    })();
+    const cols = ["hit1", "hit3", "mrr"], mx = {};
+    cols.forEach(k => mx[k] = Math.max(...R.map(r => r[k])));
+    byId("tbl").innerHTML = `<tr><th>방식</th><th>필터</th><th>청크 수</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th></tr>` +
+        order.flatMap(m => [false, true].map(fl => get(m, fl))).filter((r) => Boolean(r)).map(r => `<tr class="${r.method.startsWith('카드') ? 'cardrow' : ''}"><td>${r.method}</td><td>${r.filter ? '있음' : '없음'}</td><td class="n">${r.chunks}</td>` +
+            cols.map(k => `<td class="n ${Math.abs(r[k] - mx[k]) < 1e-9 ? 'best' : ''}">${f2(r[k])}</td>`).join("") + `</tr>`).join("");
+})();
+/* ---------- 120문제 구성 / 원본 vs 정제 ---------- */
+(function () {
+    const pct1 = (v) => (v * 100).toFixed(1) + "%", f3 = (v) => v.toFixed(3);
+    const S = D.subsets, key = "카드(기준)|on", keyoff = "카드(기준)|off";
+    const order = [["전체 120", "전체 120"], ["기존 40 (팀 작성)", "기존 40 (팀 작성)"], ["나머지 80 (기존5 + Claude 75)", "기존 5 + Claude 75"], ["Claude 작성 75", "Claude 작성 75만"]];
+    byId("tbl-sub").innerHTML = `<tr><th>문제 묶음</th><th>문제 수</th><th>필터</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th></tr>` +
+        order.flatMap(([k, lab]) => [[false, S[keyoff][k]], [true, S[key][k]]].map(([fl, r], i) => `<tr class="${i ? 'cardrow' : ''}"><td>${i ? "" : lab}</td><td class="n">${i ? "" : r.n}</td><td>${fl ? "있음" : "없음"}</td><td class="n">${f3(r.hit1)}</td><td class="n">${f3(r.hit3)}</td><td class="n">${f3(r.mrr)}</td></tr>`)).join("");
+    const SP = D.spoil, N = SP.n, all = D.search.concat(D.raw);
+    const rowsA = [["정제 카드 (현재 방식)", "카드(기준)", false, SP["정제"]["필터없음"]], ["정제 카드 (현재 방식)", "카드(기준)", true, SP["정제"]["필터있음"]],
+        ["원본 scenario.jsonl", "원본 scenario.jsonl", false, SP["원본"]["필터없음"]], ["원본 scenario.jsonl", "원본 scenario.jsonl", true, SP["원본"]["필터있음"]]];
+    byId("tbl-raw").innerHTML = `<tr><th>검색 대상</th><th>카드 수</th><th>필터</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th><th>상위 3개에 스포가<br>섞인 질문</th></tr>` +
+        rowsA.map(([lab, m, fl, sp], i) => {
+            const r = all.find(x => x.method === m && x.filter === fl), s3 = sp.k3["스포 질문"];
+            return `<tr class="${lab.startsWith('정제') ? 'cardrow' : ''}"><td>${i % 2 ? "" : lab}</td><td class="n">${i % 2 ? "" : r.chunks}</td><td>${fl ? "있음" : "없음"}</td><td class="n">${f3(r.hit1)}</td><td class="n">${f3(r.hit3)}</td><td class="n">${f3(r.mrr)}</td><td class="n"><b>${s3}</b> / ${N} (${pct1(s3 / N)})</td></tr>`;
+        }).join("");
+    const cols = [["원본 · 필터 없음", SP["원본"]["필터없음"]], ["원본 · 필터 있음", SP["원본"]["필터있음"]], ["정제 · 필터 없음", SP["정제"]["필터없음"]], ["정제 · 필터 있음", SP["정제"]["필터있음"]]];
+    byId("tbl-spoil").innerHTML = `<tr><th>가져오는 카드 수</th>${cols.map(c => `<th>${c[0]}</th>`).join("")}</tr>` +
+        [["상위 1개 (가장 먼저 보이는 카드)", "k1"], ["상위 2개 (서술 모델에 넘기는 수)", "k2"], ["상위 3개 (검색 기본값)", "k3"]].map(([lab, k]) => `<tr><td>${lab}</td>${cols.map(c => { const v = c[1][k]["스포 질문"]; return `<td class="n"><b>${v}</b> / ${N} (${pct1(v / N)})</td>`; }).join("")}</tr>`).join("");
+    const T3 = SP["원본"]["필터있음"].k3["유형별 질문"], ex = SP["원본"]["필터있음_추가"];
+    byId("tbl-cat").innerHTML = `<tr><th>원본 · 필터 있음 · 상위 3개 안에 있었던 것</th><th>질문 수</th><th>비율</th></tr>` +
+        [["판정·몬스터 카드 (DC, HP, CR, 약점·전술)", "판정·몬스터 카드"], ["비밀 카드 (수도원·그림자의 정체 등)", "비밀 카드"], ["공개 카드에 딸려온 GM 문장 (예: 지혜(통찰) DC 13)", "공개 카드 속 GM 문장"]].map(([lab, k]) => `<tr><td>${lab}</td><td class="n"><b>${T3[k] || 0}</b> / ${N}</td><td class="n">${pct1((T3[k] || 0) / N)}</td></tr>`).join("") +
+        `<tr><td>1등으로 보이는 카드가 스포인 질문</td><td class="n"><b>${ex["1등이 스포"]}</b> / ${N}</td><td class="n">${pct1(ex["1등이 스포"] / N)}</td></tr>` +
+        `<tr><td>정답 카드보다 위에 스포 카드가 있는 질문</td><td class="n"><b>${ex["정답보다 위에 스포 카드"]}</b> / ${N}</td><td class="n">${pct1(ex["정답보다 위에 스포 카드"] / N)}</td></tr>`;
+    const exs = D.leak_examples;
+    byId("leak-ex").innerHTML = exs.map(e => `<li>장면 ${e.scene} · "${e.q}" → ${e.rank}번째로 <b>${e.종류}</b> <code>${e.id}</code><br><span style="color:var(--ink2)">${e.내용}…</span></li>`).join("");
 })();
 
+"use strict";
+/* ---------- 룰북 RAG 탭 (데이터 RB는 위에서 정의) ---------- */
+(function () {
+    const R = RB, $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s == null ? "–" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const ea = (s) => esc(s).replace(/"/g, "&quot;");
+    const table = (cols, rows, fmt) => `<tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr>` +
+        rows.map(r => `<tr>${r.map((v, i) => `<td class="${typeof v === "number" ? "n" : ""}">${fmt && fmt[i] ? fmt[i](v) : esc(v)}</td>`).join("")}</tr>`).join("");
+    const verdict = (v) => `<span class="tag ${v === "채택" ? "ok" : (v === "기각" ? "no" : "")}" style="margin-left:0">${esc(v)}</span>`;
+    $("rb-hero").innerHTML = `${esc(R.headline)}<small>${esc(R.subtitle)}</small>`;
+    const kc = [TEAL, BRONZE, VIOLET, TEAL];
+    $("rb-kpis").innerHTML = R.stats.map((k, i) => `<div class="card kpi"><div class="big" style="color:${kc[i % 4]}">${esc(k.value)}</div><div class="lab">${esc(k.label)}</div><div class="lab" style="color:var(--muted)">${esc(k.detail)}</div></div>`).join("");
+    $("rb-note").textContent = R.note;
+    // 묶음 막대: 개발셋 / 테스트 × 세 구성
+    (function () {
+        const C = R.chart_results, cols = [BRONZE, VIOLET, TEAL];
+        const W = 980, H = 360, L = 48, Rr = 10, T = 20, Bt = 44, iw = W - L - Rr, ih = H - T - Bt, gw = iw / C.x.length, bw = 64, gap = 8, y = (v) => T + ih - v / 100 * ih;
+        let s = `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="구성별 정답 근거 비율">`;
+        for (let v = 0; v <= 100; v += 20)
+            s += `<line class="${v ? "gl" : "ax"}" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v}%</text>`;
+        C.x.forEach((xl, gi) => {
+            const cx = L + gw * gi + gw / 2, start = cx - (C.series.length * bw + (C.series.length - 1) * gap) / 2;
+            C.series.forEach((se, si) => {
+                const v = se.values[gi], x = start + si * (bw + gap), yy = y(v);
+                s += `<path d="M${x},${T + ih} V${yy + 5} Q${x},${yy} ${x + 5},${yy} H${x + bw - 5} Q${x + bw},${yy} ${x + bw},${yy + 5} V${T + ih} Z" fill="${cols[si]}"/>`;
+                s += `<text class="val" x="${x + bw / 2}" y="${yy - 7}" text-anchor="middle">${v.toFixed(1)}</text>`;
+                s += `<rect x="${x - 2}" y="${T}" width="${bw + 4}" height="${ih}" fill="transparent" data-t="${ea(se.name)} · ${ea(xl)}<br><b>${v.toFixed(1)}%</b>"/>`;
+            });
+            s += `<text class="lab" x="${cx}" y="${T + ih + 26}" text-anchor="middle">${esc(xl)}</text>`;
+        });
+        s += `</svg>`;
+        const el = $("rb-bars");
+        el.innerHTML = s;
+        bindTips(el);
+    })();
+    // 파이프라인
+    $("rb-pipe").innerHTML = R.pipeline.map((p, i) => `<div class="stp"><b>${i + 1}. ${esc(p.step)}</b>${esc(p.desc)}</div>`).join("");
+    const su = R.setup;
+    $("rb-setup").textContent = `임베딩: ${su.embedding} · 로컬 LLM: ${su.llm_local} · API LLM: ${su.llm_api} · 벡터DB: ${su.vector_db} · 리랭커: ${su.reranker}`;
+    // 구성별 전체 숫자
+    $("rb-res").innerHTML = table(R.results.columns, R.results.rows);
+    const dn = R.results.denominator;
+    $("rb-den").textContent = Object.keys(dn).map(k => `${k}: 답 있음 ${dn[k].answerable} · 답 없음 ${dn[k].unanswerable}`).join("  /  ") + "  (정답 근거는 '답 있음' 질문 중 맞는 규칙을 넘긴 수)";
+    // 기본 프로젝트 줄그래프
+    const B = R.basic, ex = B.experiments;
+    $("rb-line-note").textContent = `${B.title}. ${B.note}. 최종: ${B.final.correct}/${B.final.answerable} (${B.final.rate}%), 질문당 ${B.final.seconds}초 (${B.final.model}).`;
+    (function () {
+        const W = 980, H = 390, L = 48, Rr = 14, T = 20, Bt = 62, iw = W - L - Rr, ih = H - T - Bt, lo = 60, hi = 135;
+        const x = (i) => L + iw * (i / (ex.length - 1)), y = (v) => T + ih - (v - lo) / (hi - lo) * ih, step = iw / (ex.length - 1);
+        const ser = [["Hit@1", "hit1", TEAL], ["Hit@3", "hit3", BRONZE], ["Hit@5", "hit5", VIOLET]];
+        let s = `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="실험별 Hit 점수">`;
+        for (let v = lo; v <= hi; v += 15)
+            s += `<line class="${v === lo ? "ax" : "gl"}" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+        ser.forEach(([nm, key, col]) => {
+            s += `<path d="${ex.map((e, i) => (i ? "L" : "M") + x(i) + "," + y(e[key])).join(" ")}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+            ex.forEach((e, i) => { s += `<circle class="ring" cx="${x(i)}" cy="${y(e[key])}" r="3.5" fill="${col}"/>`; });
+        });
+        ex.forEach((e, i) => { s += `<text class="tick" x="${x(i)}" y="${T + ih + 18}" text-anchor="middle" style="font-size:11px">${esc(e.id)}</text>`; });
+        // 모델이 바뀌는 구간 표시 (7B → 14B → 9B)
+        let a = 0;
+        for (let i = 1; i <= ex.length; i++) {
+            if (i === ex.length || ex[i].model !== ex[a].model) {
+                const x0 = x(a) - step / 2, x1 = x(i - 1) + step / 2;
+                s += `<line x1="${x0}" x2="${x1}" y1="${T + ih + 30}" y2="${T + ih + 30}" stroke="var(--axis)" stroke-width="2"/>`;
+                s += `<text class="lab" x="${(x0 + x1) / 2}" y="${T + ih + 50}" text-anchor="middle" style="font-size:13px">모델 ${esc(ex[a].model)}</text>`;
+                a = i;
+            }
+        }
+        ex.forEach((e, i) => {
+            s += `<rect x="${x(i) - step / 2}" y="${T}" width="${step}" height="${ih}" fill="transparent" data-t="실험 ${ea(e.id)} (${ea(e.model)}) · ${ea(e.verdict)}<br>${ea(e.change)}<br>Hit@1 <b>${e.hit1}</b> · Hit@3 <b>${e.hit3}</b> · Hit@5 <b>${e.hit5}</b>${e.note ? "<br>" + ea(e.note) : ""}"/>`;
+        });
+        s += `</svg>`;
+        const el = $("rb-line");
+        el.innerHTML = s;
+        bindTips(el);
+    })();
+    // hiGood: true=클수록 좋음(초록 대신 노랑), false=작을수록 좋음, null=방향 없음(색 없음)
+    const pair = (a, hiGood) => {
+        if (!Array.isArray(a))
+            return esc(a);
+        const x = a[0], y = a[1];
+        const c = (hiGood == null || y === x) ? "" : ((y > x) === hiGood ? "up" : "down");
+        return x + " → " + (c ? `<span class="${c}">${y}</span>` : y);
+    };
+    $("rb-key").innerHTML = table(["바꾼 것", "실험", "정답 근거", "틀린 근거", "거절", "질문당(초)"], B.key_improvements.map(k => [k.change, k.exp, pair(k.correct, true), pair(k.wrong, false), pair(k.refuse, null), pair(k.seconds, false)]), [null, null, v => v, v => v, v => v, v => v]);
+    $("rb-exp").innerHTML = table(["실험", "모델", "바꾼 것", "판정", "Hit@1", "Hit@3", "Hit@5", "MRR", "메모"], ex.map(e => [e.id, e.model, e.change, e.verdict, e.hit1, e.hit3, e.hit5, e.mrr, e.note]), [null, null, null, verdict, null, null, null, v => v.toFixed(3), null]);
+    // 심화·임베딩·후보 수·RRF·틀린 이유
+    $("rb-imp").innerHTML = table(R.improvements.columns, R.improvements.rows, [null, null, null, verdict]);
+    $("rb-imp-note").textContent = R.improvements.note;
+    $("rb-emb").innerHTML = table(R.embedding.columns, R.embedding.rows);
+    $("rb-emb-note").textContent = R.embedding.note;
+    $("rb-topk").innerHTML = table(R.topk.columns, R.topk.rows);
+    $("rb-topk-note").textContent = R.topk.note;
+    $("rb-rrf").innerHTML = table(R.rrf.columns, R.rrf.rows);
+    $("rb-rrf-note").textContent = R.rrf.note;
+    $("rb-err").innerHTML = table(R.errors.columns, R.errors.rows);
+    $("rb-err-note").textContent = R.errors.note;
+    $("rb-rej").innerHTML = R.rejected.map(t => `<li>${esc(t)}</li>`).join("");
+    $("rb-less").innerHTML = R.lessons.map(t => `<li>${esc(t)}</li>`).join("");
+    $("rb-links").innerHTML = `자세한 기록: <a class="lnk" href="${ea(R.links.readme)}" target="_blank" rel="noopener">룰북 README</a> · <a class="lnk" href="${ea(R.links.experiments)}" target="_blank" rel="noopener">실험 기록 전체</a>`;
+})();
+
+"use strict";
 /* ---------- 입력(의도 분류) 탭 (데이터 IN은 위에서 정의) ---------- */
-(function(){
-  const $=id=>document.getElementById(id);
-  const esc=s=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const ea=s=>esc(s).replace(/"/g,"&quot;");
-  const M=IN.models, S=IN.summary, KO=IN.class_ko, DK=IN.diff_ko;
-  const best=[...M].sort((a,b)=>S[b].new.accuracy-S[a].new.accuracy)[0];
-  const base=M[0];
-  const nw=m=>S[m].new, ol=m=>S[m].old;
-  const f1=v=>v.toFixed(1);
-  const ms=v=>v<1?v.toFixed(2):v.toFixed(1);
-
-  $("in-hero").innerHTML=`입력 분류 정확도가 ${esc(base)} ${f1(nw(base).accuracy)}% → ${esc(best)} <span class="up">${f1(nw(best).accuracy)}%</span>로 올랐습니다.<small>새 평가셋 ${IN.n}문항 · 문장 종류 5가지 · 방식 ${M.length}개 비교</small>`;
-  const fastest=[...M].sort((a,b)=>nw(a).mean_ms-nw(b).mean_ms)[0];
-  const kp=[[f1(nw(best).accuracy)+"%","가장 정확한 방식: "+best,TEAL],
-            ["+"+f1(nw(best).accuracy-nw(base).accuracy)+"%p",esc(base)+" → "+esc(best)+" 향상 폭",VIOLET],
-            [f1(nw(best).f1)+"%","F1 점수 ("+best+")",BRONZE],
-            [ms(nw(best).mean_ms)+"ms","질문당 평균 시간 ("+best+")",TEAL]];
-  $("in-kpis").innerHTML=kp.map(k=>`<div class="card kpi"><div class="big" style="color:${k[2]}">${k[0]}</div><div class="lab">${k[1]}</div></div>`).join("");
-
-  // 막대: 이전 / 새
-  (function(){
-    const W=980,H=400,L=48,Rr=10,T=20,Bt=64,iw=W-L-Rr,ih=H-T-Bt,gw=iw/M.length,bw=34,gap=3,y=v=>T+ih-v/100*ih;
-    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="방식별 정확도">`;
-    for(let v=0;v<=100;v+=20) s+=`<line class="${v?"gl":"ax"}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}%</text>`;
-    M.forEach((m,i)=>{
-      const cx=L+gw*i+gw/2;
-      [[ol(m),BRONZE,-1,"이전 평가셋"],[nw(m),TEAL,1,"새 평가셋"]].forEach(([r,col,d,lab])=>{
-        const v=r.accuracy,x=cx+(d<0?-bw-gap/2:gap/2),yy=y(v);
-        s+=`<path d="M${x},${T+ih} V${yy+5} Q${x},${yy} ${x+5},${yy} H${x+bw-5} Q${x+bw},${yy} ${x+bw},${yy+5} V${T+ih} Z" fill="${col}"/>`;
-        s+=`<text class="val" x="${x+bw/2}" y="${yy-7}" text-anchor="middle" style="font-size:12px">${Math.round(v)}</text>`;
-        s+=`<rect x="${x-2}" y="${T}" width="${bw+4}" height="${ih}" fill="transparent" data-t="${ea(m)} · ${lab}<br>정확도 <b>${f1(v)}%</b>"/>`;
-      });
-      const words=m.split(" + ").length>1?m.split(" + "):m.split(" ");
-      words.forEach((w,k)=>s+=`<text class="lab" x="${cx}" y="${T+ih+22+k*16}" text-anchor="middle" style="font-size:12px;${m===best?"font-weight:700":""}">${esc(w)}</text>`);
-    });
-    s+=`</svg>`; const el=$("in-bars"); el.innerHTML=s; bindTips(el);
-  })();
-
-  // 전체 숫자 (좋은 값 강조)
-  (function(){
-    const cols=[["정확도","accuracy",1],["정밀도","precision",1],["재현율","recall",1],["F1","f1",1],["평균(ms)","mean_ms",-1],["p95(ms)","p95_ms",-1],["최대(ms)","max_ms",-1]];
-    const bestv={}; cols.forEach(([,k,dir])=>{const vs=M.map(m=>nw(m)[k]); bestv[k]=dir>0?Math.max(...vs):Math.min(...vs);});
-    let h=`<tr><th>방식</th>${cols.map(c=>`<th>${c[0]}</th>`).join("")}<th>정확도 변화</th><th>F1 변화</th></tr>`;
-    M.forEach(m=>{const r=nw(m);
-      h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+cols.map(([,k])=>`<td class="n ${Math.abs(r[k]-bestv[k])<1e-9?"best":""}">${k.endsWith("_ms")?ms(r[k]):f1(r[k])}</td>`).join("")+
-        `<td class="n">${r.acc_change==null?"–":(r.acc_change>0?"+":"")+r.acc_change.toFixed(1)}</td><td class="n">${r.f1_change==null?"–":(r.f1_change>0?"+":"")+r.f1_change.toFixed(1)}</td></tr>`;});
-    $("in-sum").innerHTML=h;
-  })();
-
-  // 히트맵식 표
-  function heat(id,keys,labels,data){
-    const col=v=>`background:rgba(43,163,168,${(0.08+0.5*v/100).toFixed(2)})`;
-    let h=`<tr><th>방식</th>${keys.map(k=>`<th>${esc(labels[k]||k)}</th>`).join("")}</tr>`;
-    M.forEach(m=>{h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+keys.map(k=>{const v=data[m][k];return `<td class="n" style="${col(v)}">${Math.round(v)}</td>`;}).join("")+`</tr>`;});
-    $(id).innerHTML=h;
-  }
-  heat("in-cls",IN.classes,KO,IN.by_class);
-  heat("in-dif",IN.diffs,DK,IN.by_diff);
-
-  // 룰/시나리오 목표 의도
-  (function(){
-    let h=`<tr><th rowspan="2">방식</th><th colspan="3">룰 질문</th><th colspan="3">시나리오 질문</th></tr><tr><th>정밀도</th><th>재현율</th><th>F1</th><th>정밀도</th><th>재현율</th><th>F1</th></tr>`;
-    M.forEach(m=>{const t=IN.target[m];
-      h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+["rule_question","scenario_question"].map(c=>["precision","recall","f1"].map(k=>`<td class="n">${f1(t[c][k])}</td>`).join("")).join("")+`</tr>`;});
-    $("in-tgt").innerHTML=h;
-  })();
-
-  // 틀린 문장
-  const W=IN.wrong;
-  $("in-wrong-h").textContent=`${best}가 틀린 ${W.length}문항`;
-  $("in-wrong").innerHTML=`<tr><th>번호</th><th>문장</th><th>난이도</th><th>정답 종류</th><th>예측한 종류</th></tr>`+
-    W.map(w=>`<tr><td>${esc(w.id)}</td><td>${esc(w.q)}</td><td>${esc(DK[w.d]||w.d)}</td><td>${esc(KO[w.e]||w.e)}</td><td>${esc(KO[w.p]||w.p)}</td></tr>`).join("");
-
-  // 알게 된 것 (데이터에서 계산)
-  const worstCls=[...IN.classes].sort((a,b)=>IN.by_class[best][a]-IN.by_class[best][b])[0];
-  const bestCls=[...IN.classes].sort((a,b)=>IN.by_class[best][b]-IN.by_class[best][a])[0];
-  const hard=IN.by_diff[best].Hard, easy=IN.by_diff[best].Easy;
-  const drops=M.filter(m=>nw(m).acc_change!=null&&nw(m).acc_change<0).length;
-  const top2=[...M].sort((a,b)=>nw(b).accuracy-nw(a).accuracy).slice(0,2);
-  const lat=[...M].sort((a,b)=>nw(a).mean_ms-nw(b).mean_ms);
-  $("in-take").innerHTML=[
-    `<b>${esc(best)}가 가장 정확합니다.</b> 정확도 ${f1(nw(best).accuracy)}%로 ${esc(top2[1])}(${f1(nw(top2[1]).accuracy)}%)보다 ${f1(nw(best).accuracy-nw(top2[1]).accuracy)}%p 높고, 단순 규칙 방식(${esc(base)})은 ${f1(nw(base).accuracy)}%에 그쳤습니다.`,
-    `<b>쉬운 문장보다 어려운 문장에서 점수가 낮습니다.</b> ${esc(best)} 기준 쉬움 ${Math.round(easy)}% · 어려움 ${Math.round(hard)}%입니다.`,
-    `<b>종류별로 차이가 있습니다.</b> ${esc(best)}는 ${esc(KO[bestCls])}(${Math.round(IN.by_class[best][bestCls])}%)을 가장 잘 맞히고, ${esc(KO[worstCls])}(${Math.round(IN.by_class[best][worstCls])}%)에서 가장 많이 틀립니다.`,
-    `<b>새 평가셋에서는 이전보다 점수가 내려간 방식이 많습니다.</b> ${drops===M.length?"모든 방식":M.length+"개 중 "+drops+"개"}의 정확도가 내려갔습니다. 평가셋이 달라지면 점수도 달라지므로, 새 질문으로 다시 재는 것이 의미 있습니다.`,
-    `<b>정확도와 속도는 맞바꾸는 면이 있습니다.</b> 가장 빠른 ${esc(lat[0])}(${ms(nw(lat[0]).mean_ms)}ms)는 정확도가 ${f1(nw(lat[0]).accuracy)}%이고, ${esc(best)}는 ${ms(nw(best).mean_ms)}ms로 느리지만 정확합니다. 다만 분류 한 번의 평균 시간은 모든 방식이 ${ms(Math.max(...M.map(m=>nw(m).mean_ms)))}ms 이하입니다.`
-  ].map(t=>`<li>${t}</li>`).join("");
+(function () {
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s == null ? "–" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const ea = (s) => esc(s).replace(/"/g, "&quot;");
+    const M = IN.models, S = IN.summary, KO = IN.class_ko, DK = IN.diff_ko;
+    const best = [...M].sort((a, b) => S[b].new.accuracy - S[a].new.accuracy)[0];
+    const base = M[0];
+    const nw = (m) => S[m].new, ol = (m) => S[m].old;
+    const f1 = (v) => v.toFixed(1);
+    const ms = (v) => v < 1 ? v.toFixed(2) : v.toFixed(1);
+    $("in-hero").innerHTML = `입력 분류 정확도가 ${esc(base)} ${f1(nw(base).accuracy)}% → ${esc(best)} <span class="up">${f1(nw(best).accuracy)}%</span>로 올랐습니다.<small>새 평가셋 ${IN.n}문항 · 문장 종류 5가지 · 방식 ${M.length}개 비교</small>`;
+    const fastest = [...M].sort((a, b) => nw(a).mean_ms - nw(b).mean_ms)[0];
+    const kp = [[f1(nw(best).accuracy) + "%", "가장 정확한 방식: " + best, TEAL],
+        ["+" + f1(nw(best).accuracy - nw(base).accuracy) + "%p", esc(base) + " → " + esc(best) + " 향상 폭", VIOLET],
+        [f1(nw(best).f1) + "%", "F1 점수 (" + best + ")", BRONZE],
+        [ms(nw(best).mean_ms) + "ms", "질문당 평균 시간 (" + best + ")", TEAL]];
+    $("in-kpis").innerHTML = kp.map(k => `<div class="card kpi"><div class="big" style="color:${k[2]}">${k[0]}</div><div class="lab">${k[1]}</div></div>`).join("");
+    // 막대: 이전 / 새
+    (function () {
+        const W = 980, H = 400, L = 48, Rr = 10, T = 20, Bt = 64, iw = W - L - Rr, ih = H - T - Bt, gw = iw / M.length, bw = 34, gap = 3, y = (v) => T + ih - v / 100 * ih;
+        let s = `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="방식별 정확도">`;
+        for (let v = 0; v <= 100; v += 20)
+            s += `<line class="${v ? "gl" : "ax"}" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v}%</text>`;
+        M.forEach((m, i) => {
+            const cx = L + gw * i + gw / 2;
+            [[ol(m), BRONZE, -1, "이전 평가셋"], [nw(m), TEAL, 1, "새 평가셋"]].forEach(([r, col, d, lab]) => {
+                const v = r.accuracy, x = cx + (d < 0 ? -bw - gap / 2 : gap / 2), yy = y(v);
+                s += `<path d="M${x},${T + ih} V${yy + 5} Q${x},${yy} ${x + 5},${yy} H${x + bw - 5} Q${x + bw},${yy} ${x + bw},${yy + 5} V${T + ih} Z" fill="${col}"/>`;
+                s += `<text class="val" x="${x + bw / 2}" y="${yy - 7}" text-anchor="middle" style="font-size:12px">${Math.round(v)}</text>`;
+                s += `<rect x="${x - 2}" y="${T}" width="${bw + 4}" height="${ih}" fill="transparent" data-t="${ea(m)} · ${lab}<br>정확도 <b>${f1(v)}%</b>"/>`;
+            });
+            const words = m.split(" + ").length > 1 ? m.split(" + ") : m.split(" ");
+            words.forEach((w, k) => s += `<text class="lab" x="${cx}" y="${T + ih + 22 + k * 16}" text-anchor="middle" style="font-size:12px;${m === best ? "font-weight:700" : ""}">${esc(w)}</text>`);
+        });
+        s += `</svg>`;
+        const el = $("in-bars");
+        el.innerHTML = s;
+        bindTips(el);
+    })();
+    // 전체 숫자 (좋은 값 강조)
+    (function () {
+        const cols = [["정확도", "accuracy", 1], ["정밀도", "precision", 1], ["재현율", "recall", 1], ["F1", "f1", 1], ["평균(ms)", "mean_ms", -1], ["p95(ms)", "p95_ms", -1], ["최대(ms)", "max_ms", -1]];
+        const bestv = {};
+        cols.forEach(([, k, dir]) => { const vs = M.map(m => nw(m)[k]); bestv[k] = dir > 0 ? Math.max(...vs) : Math.min(...vs); });
+        let h = `<tr><th>방식</th>${cols.map(c => `<th>${c[0]}</th>`).join("")}<th>정확도 변화</th><th>F1 변화</th></tr>`;
+        M.forEach(m => {
+            const r = nw(m);
+            h += `<tr class="${m === best ? "cardrow" : ""}"><td>${esc(m)}</td>` + cols.map(([, k]) => `<td class="n ${Math.abs(r[k] - bestv[k]) < 1e-9 ? "best" : ""}">${k.endsWith("_ms") ? ms(r[k]) : f1(r[k])}</td>`).join("") +
+                `<td class="n">${r.acc_change == null ? "–" : (r.acc_change > 0 ? "+" : "") + r.acc_change.toFixed(1)}</td><td class="n">${r.f1_change == null ? "–" : (r.f1_change > 0 ? "+" : "") + r.f1_change.toFixed(1)}</td></tr>`;
+        });
+        $("in-sum").innerHTML = h;
+    })();
+    // 히트맵식 표
+    function heat(id, keys, labels, data) {
+        const col = (v) => `background:rgba(43,163,168,${(0.08 + 0.5 * v / 100).toFixed(2)})`;
+        let h = `<tr><th>방식</th>${keys.map((k) => `<th>${esc(labels[k] || k)}</th>`).join("")}</tr>`;
+        M.forEach(m => { h += `<tr class="${m === best ? "cardrow" : ""}"><td>${esc(m)}</td>` + keys.map((k) => { const v = data[m][k]; return `<td class="n" style="${col(v)}">${Math.round(v)}</td>`; }).join("") + `</tr>`; });
+        $(id).innerHTML = h;
+    }
+    heat("in-cls", IN.classes, KO, IN.by_class);
+    heat("in-dif", IN.diffs, DK, IN.by_diff);
+    // 룰/시나리오 목표 의도
+    (function () {
+        let h = `<tr><th rowspan="2">방식</th><th colspan="3">룰 질문</th><th colspan="3">시나리오 질문</th></tr><tr><th>정밀도</th><th>재현율</th><th>F1</th><th>정밀도</th><th>재현율</th><th>F1</th></tr>`;
+        M.forEach(m => {
+            const t = IN.target[m];
+            h += `<tr class="${m === best ? "cardrow" : ""}"><td>${esc(m)}</td>` + ["rule_question", "scenario_question"].map(c => ["precision", "recall", "f1"].map(k => `<td class="n">${f1(t[c][k])}</td>`).join("")).join("") + `</tr>`;
+        });
+        $("in-tgt").innerHTML = h;
+    })();
+    // 틀린 문장
+    const W = IN.wrong;
+    $("in-wrong-h").textContent = `${best}가 틀린 ${W.length}문항`;
+    $("in-wrong").innerHTML = `<tr><th>번호</th><th>문장</th><th>난이도</th><th>정답 종류</th><th>예측한 종류</th></tr>` +
+        W.map(w => `<tr><td>${esc(w.id)}</td><td>${esc(w.q)}</td><td>${esc(DK[w.d] || w.d)}</td><td>${esc(KO[w.e] || w.e)}</td><td>${esc(KO[w.p] || w.p)}</td></tr>`).join("");
+    // 알게 된 것 (데이터에서 계산)
+    const worstCls = [...IN.classes].sort((a, b) => IN.by_class[best][a] - IN.by_class[best][b])[0];
+    const bestCls = [...IN.classes].sort((a, b) => IN.by_class[best][b] - IN.by_class[best][a])[0];
+    const hard = IN.by_diff[best].Hard, easy = IN.by_diff[best].Easy;
+    const drops = M.filter(m => (nw(m).acc_change ?? 0) < 0).length;
+    const top2 = [...M].sort((a, b) => nw(b).accuracy - nw(a).accuracy).slice(0, 2);
+    const lat = [...M].sort((a, b) => nw(a).mean_ms - nw(b).mean_ms);
+    $("in-take").innerHTML = [
+        `<b>${esc(best)}가 가장 정확합니다.</b> 정확도 ${f1(nw(best).accuracy)}%로 ${esc(top2[1])}(${f1(nw(top2[1]).accuracy)}%)보다 ${f1(nw(best).accuracy - nw(top2[1]).accuracy)}%p 높고, 단순 규칙 방식(${esc(base)})은 ${f1(nw(base).accuracy)}%에 그쳤습니다.`,
+        `<b>쉬운 문장보다 어려운 문장에서 점수가 낮습니다.</b> ${esc(best)} 기준 쉬움 ${Math.round(easy)}% · 어려움 ${Math.round(hard)}%입니다.`,
+        `<b>종류별로 차이가 있습니다.</b> ${esc(best)}는 ${esc(KO[bestCls])}(${Math.round(IN.by_class[best][bestCls])}%)을 가장 잘 맞히고, ${esc(KO[worstCls])}(${Math.round(IN.by_class[best][worstCls])}%)에서 가장 많이 틀립니다.`,
+        `<b>새 평가셋에서는 이전보다 점수가 내려간 방식이 많습니다.</b> ${drops === M.length ? "모든 방식" : M.length + "개 중 " + drops + "개"}의 정확도가 내려갔습니다. 평가셋이 달라지면 점수도 달라지므로, 새 질문으로 다시 재는 것이 의미 있습니다.`,
+        `<b>정확도와 속도는 맞바꾸는 면이 있습니다.</b> 가장 빠른 ${esc(lat[0])}(${ms(nw(lat[0]).mean_ms)}ms)는 정확도가 ${f1(nw(lat[0]).accuracy)}%이고, ${esc(best)}는 ${ms(nw(best).mean_ms)}ms로 느리지만 정확합니다. 다만 분류 한 번의 평균 시간은 모든 방식이 ${ms(Math.max(...M.map(m => nw(m).mean_ms)))}ms 이하입니다.`
+    ].map(t => `<li>${t}</li>`).join("");
 })();
 
+"use strict";
 /* ---------- 개선 수치 강조 (노랑 = 좋아짐, 주황빛 붉은색 = 나빠짐) ---------- */
-(function(){
-  const arrow=/(\d+(?:\.\d+)?)\s*→\s*(\d+(?:\.\d+)?)/;
-  // 1) 큰 숫자 카드: 향상 폭(+), 화살표(→) 카드는 노랑
-  document.querySelectorAll(".kpi .big").forEach(b=>{
-    const t=b.textContent.trim();
-    if(/^\+/.test(t)||arrow.test(t)) b.closest(".kpi").classList.add("imp");
-  });
-  // 2) 맨 위 한 줄 설명: "75 → 88"의 뒤 숫자
-  const rh=document.getElementById("rb-hero");
-  if(rh) rh.firstChild && (rh.innerHTML=rh.innerHTML.replace(/(\d+(?:\.\d+)?)\s*→\s*(\d+(?:\.\d+)?)/,'$1 → <span class="up">$2</span>'));
-  // 3) 룰북 '이후 개선' 표의 정답 근거 열: 늘면 노랑
-  document.querySelectorAll("#rb-imp tr").forEach(tr=>{
-    const td=tr.children[2]; if(!td) return;
-    const m=td.textContent.match(arrow); if(!m) return;
-    const a=parseFloat(m[1]), b=parseFloat(m[2]);
-    if(b>a) td.innerHTML=td.textContent.replace(arrow,'$1 → <span class="up">$2</span>');
-  });
-  // 4) 룰북 전체 숫자 표: 같은 세트 안에서 정답 근거가 가장 높은 칸
-  (function(){
-    const rows=[...document.querySelectorAll("#rb-res tr")].slice(1), best={};
-    rows.forEach(tr=>{const s=tr.children[1].textContent, v=parseFloat(tr.children[2].textContent); if(!(s in best)||v>best[s]) best[s]=v;});
-    rows.forEach(tr=>{const s=tr.children[1].textContent; if(parseFloat(tr.children[2].textContent)===best[s]) tr.children[2].classList.add("up");});
-  })();
-  // 5) 입력 탭 요약표: 변화 열(+면 노랑, -면 붉은색)
-  document.querySelectorAll("#in-sum tr").forEach((tr,i)=>{
-    if(!i) return;
-    [tr.children[8],tr.children[9]].forEach(td=>{
-      if(!td) return; const t=td.textContent.trim();
-      if(/^\+/.test(t)) td.classList.add("up"); else if(/^-/.test(t)) td.classList.add("down");
+(function () {
+    const arrow = /(\d+(?:\.\d+)?)\s*→\s*(\d+(?:\.\d+)?)/;
+    // 1) 큰 숫자 카드: 향상 폭(+), 화살표(→) 카드는 노랑
+    document.querySelectorAll(".kpi .big").forEach(b => {
+        const t = b.textContent.trim();
+        if (/^\+/.test(t) || arrow.test(t))
+            b.closest(".kpi").classList.add("imp");
     });
-  });
+    // 2) 맨 위 한 줄 설명: "75 → 88"의 뒤 숫자
+    const rh = document.getElementById("rb-hero");
+    if (rh && rh.firstChild)
+        (rh.innerHTML = rh.innerHTML.replace(/(\d+(?:\.\d+)?)\s*→\s*(\d+(?:\.\d+)?)/, '$1 → <span class="up">$2</span>'));
+    // 3) 룰북 '이후 개선' 표의 정답 근거 열: 늘면 노랑
+    document.querySelectorAll("#rb-imp tr").forEach(tr => {
+        const td = tr.children[2];
+        if (!td)
+            return;
+        const m = td.textContent.match(arrow);
+        if (!m)
+            return;
+        const a = parseFloat(m[1]), b = parseFloat(m[2]);
+        if (b > a)
+            td.innerHTML = td.textContent.replace(arrow, '$1 → <span class="up">$2</span>');
+    });
+    // 4) 룰북 전체 숫자 표: 같은 세트 안에서 정답 근거가 가장 높은 칸
+    (function () {
+        const rows = [...document.querySelectorAll("#rb-res tr")].slice(1), best = {};
+        rows.forEach(tr => { const s = tr.children[1].textContent, v = parseFloat(tr.children[2].textContent); if (!(s in best) || v > best[s])
+            best[s] = v; });
+        rows.forEach(tr => { const s = tr.children[1].textContent; if (parseFloat(tr.children[2].textContent) === best[s])
+            tr.children[2].classList.add("up"); });
+    })();
+    // 5) 입력 탭 요약표: 변화 열(+면 노랑, -면 붉은색)
+    document.querySelectorAll("#in-sum tr").forEach((tr, i) => {
+        if (!i)
+            return;
+        [tr.children[8], tr.children[9]].forEach(td => {
+            if (!td)
+                return;
+            const t = td.textContent.trim();
+            if (/^\+/.test(t))
+                td.classList.add("up");
+            else if (/^-/.test(t))
+                td.classList.add("down");
+        });
+    });
 })();
 
+"use strict";
 /* 주소 끝이 #rulebook 또는 #input 이면 그 탭을 먼저 연다 */
-(function(){ const h=location.hash.slice(1); if(h==="rulebook"||h==="input") goTab(h); })();
+(function () { const h = location.hash.slice(1); if (h === "rulebook" || h === "input")
+    goTab(h); })();
 
 
 </script>

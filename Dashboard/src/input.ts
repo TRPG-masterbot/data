@@ -1,14 +1,14 @@
 /* ---------- 입력(의도 분류) 탭 (데이터 IN은 위에서 정의) ---------- */
 (function(){
-  const $=id=>document.getElementById(id);
-  const esc=s=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const ea=s=>esc(s).replace(/"/g,"&quot;");
+  const $=(id:string)=>document.getElementById(id)!;
+  const esc=(s:unknown)=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const ea=(s:unknown)=>esc(s).replace(/"/g,"&quot;");
   const M=IN.models, S=IN.summary, KO=IN.class_ko, DK=IN.diff_ko;
   const best=[...M].sort((a,b)=>S[b].new.accuracy-S[a].new.accuracy)[0];
   const base=M[0];
-  const nw=m=>S[m].new, ol=m=>S[m].old;
-  const f1=v=>v.toFixed(1);
-  const ms=v=>v<1?v.toFixed(2):v.toFixed(1);
+  const nw=(m:string)=>S[m].new, ol=(m:string)=>S[m].old;
+  const f1=(v:number)=>v.toFixed(1);
+  const ms=(v:number)=>v<1?v.toFixed(2):v.toFixed(1);
 
   $("in-hero").innerHTML=`입력 분류 정확도가 ${esc(base)} ${f1(nw(base).accuracy)}% → ${esc(best)} <span class="up">${f1(nw(best).accuracy)}%</span>로 올랐습니다.<small>새 평가셋 ${IN.n}문항 · 문장 종류 5가지 · 방식 ${M.length}개 비교</small>`;
   const fastest=[...M].sort((a,b)=>nw(a).mean_ms-nw(b).mean_ms)[0];
@@ -20,12 +20,12 @@
 
   // 막대: 이전 / 새
   (function(){
-    const W=980,H=400,L=48,Rr=10,T=20,Bt=64,iw=W-L-Rr,ih=H-T-Bt,gw=iw/M.length,bw=34,gap=3,y=v=>T+ih-v/100*ih;
+    const W=980,H=400,L=48,Rr=10,T=20,Bt=64,iw=W-L-Rr,ih=H-T-Bt,gw=iw/M.length,bw=34,gap=3,y=(v:number)=>T+ih-v/100*ih;
     let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="방식별 정확도">`;
     for(let v=0;v<=100;v+=20) s+=`<line class="${v?"gl":"ax"}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}%</text>`;
     M.forEach((m,i)=>{
       const cx=L+gw*i+gw/2;
-      [[ol(m),BRONZE,-1,"이전 평가셋"],[nw(m),TEAL,1,"새 평가셋"]].forEach(([r,col,d,lab])=>{
+      ([[ol(m),BRONZE,-1,"이전 평가셋"],[nw(m),TEAL,1,"새 평가셋"]] as [InScores,string,number,string][]).forEach(([r,col,d,lab])=>{
         const v=r.accuracy,x=cx+(d<0?-bw-gap/2:gap/2),yy=y(v);
         s+=`<path d="M${x},${T+ih} V${yy+5} Q${x},${yy} ${x+5},${yy} H${x+bw-5} Q${x+bw},${yy} ${x+bw},${yy+5} V${T+ih} Z" fill="${col}"/>`;
         s+=`<text class="val" x="${x+bw/2}" y="${yy-7}" text-anchor="middle" style="font-size:12px">${Math.round(v)}</text>`;
@@ -39,8 +39,9 @@
 
   // 전체 숫자 (좋은 값 강조)
   (function(){
-    const cols=[["정확도","accuracy",1],["정밀도","precision",1],["재현율","recall",1],["F1","f1",1],["평균(ms)","mean_ms",-1],["p95(ms)","p95_ms",-1],["최대(ms)","max_ms",-1]];
-    const bestv={}; cols.forEach(([,k,dir])=>{const vs=M.map(m=>nw(m)[k]); bestv[k]=dir>0?Math.max(...vs):Math.min(...vs);});
+    type SKey="accuracy"|"precision"|"recall"|"f1"|"mean_ms"|"p95_ms"|"max_ms";
+    const cols:[string,SKey,number][]=[["정확도","accuracy",1],["정밀도","precision",1],["재현율","recall",1],["F1","f1",1],["평균(ms)","mean_ms",-1],["p95(ms)","p95_ms",-1],["최대(ms)","max_ms",-1]];
+    const bestv:Record<string,number>={}; cols.forEach(([,k,dir])=>{const vs=M.map(m=>nw(m)[k]); bestv[k]=dir>0?Math.max(...vs):Math.min(...vs);});
     let h=`<tr><th>방식</th>${cols.map(c=>`<th>${c[0]}</th>`).join("")}<th>정확도 변화</th><th>F1 변화</th></tr>`;
     M.forEach(m=>{const r=nw(m);
       h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+cols.map(([,k])=>`<td class="n ${Math.abs(r[k]-bestv[k])<1e-9?"best":""}">${k.endsWith("_ms")?ms(r[k]):f1(r[k])}</td>`).join("")+
@@ -49,10 +50,10 @@
   })();
 
   // 히트맵식 표
-  function heat(id,keys,labels,data){
-    const col=v=>`background:rgba(43,163,168,${(0.08+0.5*v/100).toFixed(2)})`;
-    let h=`<tr><th>방식</th>${keys.map(k=>`<th>${esc(labels[k]||k)}</th>`).join("")}</tr>`;
-    M.forEach(m=>{h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+keys.map(k=>{const v=data[m][k];return `<td class="n" style="${col(v)}">${Math.round(v)}</td>`;}).join("")+`</tr>`;});
+  function heat(id:string,keys:string[],labels:Record<string,string>,data:Record<string,Record<string,number>>){
+    const col=(v:number)=>`background:rgba(43,163,168,${(0.08+0.5*v/100).toFixed(2)})`;
+    let h=`<tr><th>방식</th>${keys.map((k:string)=>`<th>${esc(labels[k]||k)}</th>`).join("")}</tr>`;
+    M.forEach(m=>{h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+keys.map((k:string)=>{const v=data[m][k];return `<td class="n" style="${col(v)}">${Math.round(v)}</td>`;}).join("")+`</tr>`;});
     $(id).innerHTML=h;
   }
   heat("in-cls",IN.classes,KO,IN.by_class);
@@ -62,7 +63,7 @@
   (function(){
     let h=`<tr><th rowspan="2">방식</th><th colspan="3">룰 질문</th><th colspan="3">시나리오 질문</th></tr><tr><th>정밀도</th><th>재현율</th><th>F1</th><th>정밀도</th><th>재현율</th><th>F1</th></tr>`;
     M.forEach(m=>{const t=IN.target[m];
-      h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+["rule_question","scenario_question"].map(c=>["precision","recall","f1"].map(k=>`<td class="n">${f1(t[c][k])}</td>`).join("")).join("")+`</tr>`;});
+      h+=`<tr class="${m===best?"cardrow":""}"><td>${esc(m)}</td>`+["rule_question","scenario_question"].map(c=>(["precision","recall","f1"] as const).map(k=>`<td class="n">${f1(t[c][k])}</td>`).join("")).join("")+`</tr>`;});
     $("in-tgt").innerHTML=h;
   })();
 
@@ -76,7 +77,7 @@
   const worstCls=[...IN.classes].sort((a,b)=>IN.by_class[best][a]-IN.by_class[best][b])[0];
   const bestCls=[...IN.classes].sort((a,b)=>IN.by_class[best][b]-IN.by_class[best][a])[0];
   const hard=IN.by_diff[best].Hard, easy=IN.by_diff[best].Easy;
-  const drops=M.filter(m=>nw(m).acc_change!=null&&nw(m).acc_change<0).length;
+  const drops=M.filter(m=>(nw(m).acc_change??0)<0).length;
   const top2=[...M].sort((a,b)=>nw(b).accuracy-nw(a).accuracy).slice(0,2);
   const lat=[...M].sort((a,b)=>nw(a).mean_ms-nw(b).mean_ms);
   $("in-take").innerHTML=[

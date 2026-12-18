@@ -1,0 +1,1 @@
+﻿{"name":"dashboard-ts","private":true,"scripts":{"tsc":"tsc -p tsconfig.json"},"devDependencies":{"typescript":"^5"}}

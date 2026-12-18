@@ -1,11 +1,11 @@
 /* ---------- 룰북 RAG 탭 (데이터 RB는 위에서 정의) ---------- */
 (function(){
-  const R=RB, $=id=>document.getElementById(id);
-  const esc=s=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const ea=s=>esc(s).replace(/"/g,"&quot;");
-  const table=(cols,rows,fmt)=>`<tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>`+
+  const R=RB, $=(id:string)=>document.getElementById(id)!;
+  const esc=(s:unknown)=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const ea=(s:unknown)=>esc(s).replace(/"/g,"&quot;");
+  const table=(cols:string[],rows:unknown[][],fmt?:(((v:any)=>string)|null)[])=>`<tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>`+
     rows.map(r=>`<tr>${r.map((v,i)=>`<td class="${typeof v==="number"?"n":""}">${fmt&&fmt[i]?fmt[i](v):esc(v)}</td>`).join("")}</tr>`).join("");
-  const verdict=v=>`<span class="tag ${v==="채택"?"ok":(v==="기각"?"no":"")}" style="margin-left:0">${esc(v)}</span>`;
+  const verdict=(v:string)=>`<span class="tag ${v==="채택"?"ok":(v==="기각"?"no":"")}" style="margin-left:0">${esc(v)}</span>`;
 
   $("rb-hero").innerHTML=`${esc(R.headline)}<small>${esc(R.subtitle)}</small>`;
   const kc=[TEAL,BRONZE,VIOLET,TEAL];
@@ -15,7 +15,7 @@
   // 묶음 막대: 개발셋 / 테스트 × 세 구성
   (function(){
     const C=R.chart_results, cols=[BRONZE,VIOLET,TEAL];
-    const W=980,H=360,L=48,Rr=10,T=20,Bt=44,iw=W-L-Rr,ih=H-T-Bt,gw=iw/C.x.length,bw=64,gap=8,y=v=>T+ih-v/100*ih;
+    const W=980,H=360,L=48,Rr=10,T=20,Bt=44,iw=W-L-Rr,ih=H-T-Bt,gw=iw/C.x.length,bw=64,gap=8,y=(v:number)=>T+ih-v/100*ih;
     let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="구성별 정답 근거 비율">`;
     for(let v=0;v<=100;v+=20) s+=`<line class="${v?"gl":"ax"}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}%</text>`;
     C.x.forEach((xl,gi)=>{
@@ -46,8 +46,8 @@
   $("rb-line-note").textContent=`${B.title}. ${B.note}. 최종: ${B.final.correct}/${B.final.answerable} (${B.final.rate}%), 질문당 ${B.final.seconds}초 (${B.final.model}).`;
   (function(){
     const W=980,H=390,L=48,Rr=14,T=20,Bt=62,iw=W-L-Rr,ih=H-T-Bt,lo=60,hi=135;
-    const x=i=>L+iw*(i/(ex.length-1)), y=v=>T+ih-(v-lo)/(hi-lo)*ih, step=iw/(ex.length-1);
-    const ser=[["Hit@1","hit1",TEAL],["Hit@3","hit3",BRONZE],["Hit@5","hit5",VIOLET]];
+    const x=(i:number)=>L+iw*(i/(ex.length-1)), y=(v:number)=>T+ih-(v-lo)/(hi-lo)*ih, step=iw/(ex.length-1);
+    const ser:[string,"hit1"|"hit3"|"hit5",string][]=[["Hit@1","hit1",TEAL],["Hit@3","hit3",BRONZE],["Hit@5","hit5",VIOLET]];
     let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="실험별 Hit 점수">`;
     for(let v=lo;v<=hi;v+=15) s+=`<line class="${v===lo?"ax":"gl"}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
     ser.forEach(([nm,key,col])=>{
@@ -72,7 +72,7 @@
   })();
 
   // hiGood: true=클수록 좋음(초록 대신 노랑), false=작을수록 좋음, null=방향 없음(색 없음)
-  const pair=(a,hiGood)=>{ if(!Array.isArray(a)) return esc(a); const x=a[0], y=a[1];
+  const pair=(a:RbPair,hiGood:boolean|null)=>{ if(!Array.isArray(a)) return esc(a); const x=a[0], y=a[1];
     const c=(hiGood==null||y===x)?"":((y>x)===hiGood?"up":"down");
     return x+" → "+(c?`<span class="${c}">${y}</span>`:y); };
   $("rb-key").innerHTML=table(["바꾼 것","실험","정답 근거","틀린 근거","거절","질문당(초)"],

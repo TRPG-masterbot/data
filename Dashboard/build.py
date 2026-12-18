@@ -3,7 +3,7 @@
 사용법 (이 폴더에서):
     python build.py
 
-파이썬만 있으면 되고 따로 설치할 것은 없습니다. 실행하면 index.html 이 새로 만들어지고,
+데이터(data/)만 고칠 때는 파이썬만 있으면 됩니다. 화면 코드(src/*.ts)를 고쳤다면 먼저 `npm run tsc` (Node.js 필요). 실행하면 index.html 이 새로 만들어지고,
 브라우저로 열어 확인한 뒤 GitHub 에 올리면 됩니다. (index.html 은 직접 고치지 마세요. 다시 만들 때 덮어써집니다.)
 """
 import csv
@@ -14,6 +14,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 SRC = HERE / "src"
+JS = HERE / "js"  # src/*.ts 를 `npm run tsc` 로 바꾼 결과 (화면 코드)
+TS_PARTS = ["core", "scenario", "rulebook", "input", "highlight", "tabs_init"]  # 이어 붙이는 순서
 OUT = HERE / "index.html"
 
 
@@ -104,6 +106,12 @@ input_data = dict(
               "world_action": "세계 행동", "mixed_action": "혼합 행동"},
     diff_ko={"Easy": "쉬움", "Normal": "보통", "Hard": "어려움"})
 
+# ---------------------------------------------------------------- 화면 코드(TS) 가 최신인지 확인
+for n in TS_PARTS:
+    ts, js = SRC / (n + ".ts"), JS / (n + ".js")
+    if not js.exists() or js.stat().st_mtime < ts.stat().st_mtime - 5:  # 5초 여유: 내려받을 때 파일 시각이 조금씩 다를 수 있음
+        fail(f"src/{n}.ts 를 고친 뒤 아직 변환하지 않았습니다. 먼저 `npm run tsc` 를 실행하세요. (오류가 나면 그 내용을 고치면 됩니다)")
+
 # ---------------------------------------------------------------- 조립
 html = read(SRC / "base.html")
 
@@ -121,7 +129,7 @@ put("/*__EXTRA_CSS__*/", read(SRC / "style_extra.css") + read(SRC / "theme.css")
 put("/*__EXTRA_JS__*/",
     "/* ---- 룰북 데이터 (data/rulebook.json) ---- */\nconst RB = " + js_json(rulebook) + ";\n"
     "/* ---- 입력 분류 데이터 (data/input.csv 를 집계) ---- */\nconst IN = " + js_json(input_data) + ";\n\n"
-    + read(SRC / "rulebook.js") + "\n" + read(SRC / "input.js") + "\n" + read(SRC / "highlight.js") + "\n" + read(SRC / "tabs_init.js"))
+    + "\n".join(read(JS / (n + ".js")) for n in TS_PARTS))
 
 OUT.write_text(html, encoding="utf-8")
 print(f"완료: {OUT.name} ({len(html):,}자)  | 입력 분류 최고: {best}, 틀린 문항 {len(wrong)}개")
