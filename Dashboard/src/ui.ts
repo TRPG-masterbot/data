@@ -2,7 +2,7 @@
 (function(){
   const esc=(s:unknown)=>String(s==null?"–":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
   const kc=[TEAL,BRONZE,VIOLET,TEAL];
-  const kpis=(stats:{value:string;label:string;detail:string}[])=>stats.map((k,i)=>`<div class="card kpi"><div class="big" style="color:${kc[i%4]};font-size:${k.value.length>10?"24px":k.value.length>5?"32px":""}">${esc(k.value)}</div><div class="lab">${esc(k.label)}</div><div class="lab" style="color:var(--muted)">${esc(k.detail)}</div></div>`).join("");
+  const kpis=(stats:{value:string;label:string;detail:string}[])=>stats.map((k,i)=>`<div class="card kpi"><div class="big" style="color:${kc[i%4]};font-size:${k.value.length>14?"22px":k.value.length>10?"26px":k.value.length>5?"32px":""}">${esc(k.value)}</div><div class="lab">${esc(k.label)}</div><div class="lab" style="color:var(--muted)">${esc(k.detail)}</div></div>`).join("");
   const list=(items:string[])=>items.map(t=>`<li>${esc(t)}</li>`).join("");
   const meta=(d:{author:string;period:string})=>`작성: ${esc(d.author)} · ${esc(d.period)}`;
 

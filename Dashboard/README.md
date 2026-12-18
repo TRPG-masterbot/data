@@ -21,7 +21,7 @@ Dashboard/
 │   ├─ ui.json         UI(게임 화면) 정리
 │   └─ devmode.json    시험 도구(개발자 모드) 정리
 └─ src/              화면 모양과 그래프 코드 (화면을 바꿀 때만 만짐)
-    ├─ *.ts            그래프·표 코드 (TypeScript)
+    ├─ *.ts            그래프·표 코드 (TypeScript). 탭마다 `*_section.html`(화면 뼈대) + `*.ts`(데이터로 채우는 코드) 한 쌍
     ├─ types.d.ts      data/ 파일의 모양 설명 (키 이름을 바꾸면 여기도 고침)
     └─ base.html, *_section.html, *.css   화면 뼈대와 색
 ```
@@ -94,4 +94,5 @@ Dashboard/
 | 2026-12-18 | woguur-lgtm | 전체(화면 코드) | `src/*.ts`, `build.py`, `package.json`, `tsconfig.json`, `.gitignore`, `README.md` | 화면 코드를 JS 에서 TypeScript 로 변경 (화면 결과는 동일, 위 "달라진 점" 참고). 출력 파트는 아직 받지 못해 포함하지 않음 |
 | 2026-12-18 | woguur-lgtm | 전체(빌드 방식) | `build.py`, `.gitignore`, `README.md` | 변환 결과 `js/` 를 GitHub 에서 뺌. `python build.py` 가 TS 변환(npm install 포함)을 자동으로 실행. Node.js 필요 |
 | 2026-12-18 | RIbbon-star | AI 출력 · UI · 시험 도구 | `data/output.json`, `data/ui.json`, `data/devmode.json` | `output.json` 끝에 `play_fixes`(플레이하며 고친 서술·진행 문제 22개) 추가, 기존 값은 그대로. UI 탭(`ui.json`, 김재혁 · 민관기)과 시험 도구 탭(`devmode.json`, 개발자 모드) 데이터 새로 추가. 화면 코드는 아직 없음 |
+| 2026-12-18 | woguur-lgtm | AI 출력 · UI · 시험 도구 | `src/output.ts`, `src/ui.ts`, `src/output_section.html`, `src/ui_section.html`, `src/devmode_section.html`, `src/core.ts`, `src/types.d.ts`, `src/base.html`, `src/tabs_init.ts`, `build.py`, `data/ui.json`, `README.md` | 올라온 `output.json`·`ui.json`·`devmode.json` 으로 탭 3개(AI 출력, UI, 시험 도구) 화면 추가. `src/` 파일 12개 → 17개(탭마다 `*_section.html` + `*.ts` 한 쌍). `build.py` 에 출력 값 검산 추가. `ui.json` 보완: 이식 순서 Gradio → 웹 → React, 선택지 키 1~9 다음 a~z, 화폐는 화면 표시만 gp, 그림 71장·결말 슬라이드·체력바·도움말·저장 항목과 확인하지 못한 것 추가 |
 |  |  |  |  |  |
