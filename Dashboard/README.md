@@ -87,4 +87,5 @@ Dashboard/
 | 2026-12-18 | woguur-lgtm | 전체 | 전체 | 처음 통합. 시나리오 RAG, 룰북 RAG, 입력 분류 3개 탭으로 구성 (시나리오 120문제 실험, 룰북 성능 데이터, 입력 성능 CSV 반영) |
 | 2026-12-18 | woguur-lgtm | 전체(화면 코드) | `src/*.ts`, `build.py`, `package.json`, `tsconfig.json`, `.gitignore`, `README.md` | 화면 코드를 JS 에서 TypeScript 로 변경 (화면 결과는 동일, 위 "달라진 점" 참고). 출력 파트는 아직 받지 못해 포함하지 않음 |
 | 2026-12-18 | woguur-lgtm | 전체(빌드 방식) | `build.py`, `.gitignore`, `README.md` | 변환 결과 `js/` 를 GitHub 에서 뺌. `python build.py` 가 TS 변환(npm install 포함)을 자동으로 실행. Node.js 필요 |
+| 2026-12-18 | RIbbon-star | AI 출력 · UI · 시험 도구 | `data/output.json`, `data/ui.json`, `data/devmode.json` | `output.json` 끝에 `play_fixes`(플레이하며 고친 서술·진행 문제 22개) 추가, 기존 값은 그대로. UI 탭(`ui.json`, 김재혁 · 민관기)과 시험 도구 탭(`devmode.json`, 개발자 모드) 데이터 새로 추가. 화면 코드는 아직 없음 |
 |  |  |  |  |  |
