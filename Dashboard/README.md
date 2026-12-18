@@ -16,7 +16,10 @@ Dashboard/
 ├─ data/             ★ 숫자만 담긴 파일. 보통은 여기만 고치면 됩니다
 │   ├─ scenario.json   시나리오 RAG 결과 (질문 120개 실험)
 │   ├─ rulebook.json   룰북 RAG 결과
-│   └─ input.csv       입력 분류 결과 (평가 700건 + 요약)
+│   ├─ input.csv       입력 분류 결과 (평가 700건 + 요약)
+│   ├─ output.json     AI 출력 결과 (대화 응답 속도·정확도, 게임 완주 테스트, 플레이하며 고친 문제)
+│   ├─ ui.json         UI(게임 화면) 정리
+│   └─ devmode.json    시험 도구(개발자 모드) 정리
 └─ src/              화면 모양과 그래프 코드 (화면을 바꿀 때만 만짐)
     ├─ *.ts            그래프·표 코드 (TypeScript)
     ├─ types.d.ts      data/ 파일의 모양 설명 (키 이름을 바꾸면 여기도 고침)
@@ -68,6 +71,9 @@ Dashboard/
 |---|---|---|
 | 시나리오 RAG | `data/scenario.json` | 실험 결과 JSON. 질문 120개 실험 코드(`발표자료/골든셋120_실험/실험코드/make_dash120.py`)가 만드는 값과 같은 형식 |
 | 룰북 RAG | `data/rulebook.json` | `headline`, `stats`, `results`, `basic`, `improvements` 등을 가진 JSON. 기존 파일을 열어 같은 키로 값만 바꾸면 됨 |
+| AI 출력 | `data/output.json` | `headline`, `stats`, `setup`, `results`, `chart_results`, `examples`, `playthrough`, `play_fixes` 등을 가진 JSON. 정답률·평균 시간이 원자료(정답 수, 총 시간)에서 계산한 값과 같은지, 완주 판 수와 고친 문제 개수가 맞는지 자동 검산함 |
+| UI | `data/ui.json` | `headline`, `stats`, `groups`(이식·연출·화면 정리 등), `case`(문제 사례), `limits` 가진 JSON. 사례는 증상·원인·고침·배운 점 4칸 |
+| 시험 도구 | `data/devmode.json` | `headline`, `stats`, `stages`(단계별 기능), `rules`, `case` 를 가진 JSON |
 | 입력 분류 | `data/input.csv` | 열: `record_type`(model_summary / intent_summary / evaluation), `dataset_version`, `model`, `sample_id`, `query`, `expected`, `difficulty`, `predicted`, `correct`, `latency_ms`, `accuracy_pct` 등. 평가 줄의 정답 수가 요약 줄과 맞는지 자동 검산함 |
 
 ## 규칙

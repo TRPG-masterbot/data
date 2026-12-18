@@ -62,7 +62,44 @@ interface ScenarioData {
   leak_examples: { scene: number; q: string; rank: number; id: string; 종류: string; 내용: string }[];
 }
 
+/* ---------- AI 출력 (data/output.json) ---------- */
+interface OpResult { name: string; direct_correct: number; within_2s: number; total_ms: number; output_tokens: number; mean_seconds: number; mean_output_tokens: number }
+interface OutData {
+  title: string; author: string; subtitle: string; headline: string; note: string;
+  stats: { value: string; label: string; detail: string }[];
+  setup: { model: string; quantization: string; device: string; runtime: string; context_length: number; characters: number; chapter: number;
+           direct_questions: number; total_questions: number; repeats: number; criterion: string; timing: string; tokens: string };
+  results: OpResult[];
+  chart_results: { x: string[]; units: string[]; description: string[]; series: { name: string; values: number[] }[] };
+  examples: { speaker: string; question: string; reference: string; before: string; after: string }[];
+  play_fixes?: PlayFixes;
+  playthrough: { version: string; runs: number; completed: number; completion_pct: number; hp_depleted: number; blocked: number;
+                 by_role: { role: string; completed: number; runs: number }[]; note: string };
+}
+
+/* ---------- 플레이하며 고친 문제 (data/output.json 의 play_fixes) ---------- */
+interface PlayFixes {
+  title: string; author: string; period: string; summary: string; note: string; count: number;
+  highlights: { head: string; before: string; after: string }[];
+  groups: { name: string; items: string[] }[];
+}
+
+/* ---------- UI · 시험 도구 (data/ui.json, data/devmode.json) ---------- */
+interface CaseInfo { title: string; symptom: string; cause: string; fix: string; lesson: string }
+interface TeamStat { value: string; label: string; detail: string }
+interface UiData {
+  author: string; period: string; subtitle: string; headline: string;
+  stats: TeamStat[]; groups: { name: string; items: string[] }[]; case: CaseInfo; limits?: string; related?: string;
+}
+interface DevData {
+  author: string; period: string; subtitle: string; headline: string;
+  stats: TeamStat[]; stages: { step: string; name: string; items: string[] }[]; rules: string[]; case: CaseInfo;
+}
+
 /* ---------- base.html 이 미리 만들어 두는 값 (색·함수는 core.ts 에 있음) ---------- */
 declare const D: ScenarioData;
 declare const RB: RbData;
 declare const IN: InData;
+declare const OP: OutData;
+declare const UI_D: UiData;
+declare const DEV_D: DevData;

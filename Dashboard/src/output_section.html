@@ -1,0 +1,47 @@
+  <!-- ===================== AI 출력 (대화 응답 · 게임 완주) ===================== -->
+  <section class="tab" id="tab-output" hidden>
+    <div class="hero" id="op-hero"></div>
+    <div class="kpis" id="op-kpis"></div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>이전 버전과 개선본 비교</h2>
+      <p class="note" id="op-note"></p>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--bronze)" id="op-lg0"></i><b id="op-lg0t"></b></span>
+        <span><i class="sw" style="background:var(--teal)" id="op-lg1"></i><b id="op-lg1t"></b></span>
+      </div>
+      <div id="op-dots"></div>
+      <p class="foot">줄마다 눈금(축)이 다릅니다. 점이 이전 버전에서 개선본으로 얼마나 움직였는지를 봅니다.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>버전별 전체 숫자</h2>
+      <div class="scroll"><table id="op-res"></table></div>
+      <p class="foot">좋은 쪽 값을 노란색으로 표시했습니다. 정답과 2초 안 답변은 높을수록, 시간과 토큰은 낮을수록 좋습니다.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>측정 환경</h2><div class="scroll"><table id="op-setup"></table></div></div>
+      <div class="card"><h2>이렇게 계산했습니다</h2><ul class="take" id="op-how"></ul></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>답변이 달라진 예</h2>
+      <div class="scroll"><table id="op-ex"></table></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px" id="op-fix-card" hidden>
+      <h2 id="op-fix-h"></h2>
+      <p class="note" id="op-fix-sum"></p>
+      <div class="scroll"><table id="op-fix-hl"></table></div>
+      <div id="op-fix-groups"></div>
+      <p class="foot" id="op-fix-note"></p>
+    </div>
+
+    <div class="card">
+      <h2 id="op-play-h">게임 완주 테스트</h2>
+      <p class="note" id="op-play-sum"></p>
+      <div class="scroll"><table id="op-play"></table></div>
+      <p class="foot" id="op-play-note"></p>
+    </div>
+  </section>

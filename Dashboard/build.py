@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 SRC = HERE / "src"
 JS = HERE / "js"  # src/*.ts 를 바꾼 결과 (자동으로 만들어지며 GitHub 에는 올리지 않음)
-TS_PARTS = ["core", "scenario", "rulebook", "input", "highlight", "tabs_init"]  # 이어 붙이는 순서
+TS_PARTS = ["core", "scenario", "rulebook", "input", "output", "ui", "highlight", "tabs_init"]  # 이어 붙이는 순서
 OUT = HERE / "index.html"
 
 
@@ -52,6 +52,53 @@ need = ["headline", "subtitle", "note", "stats", "pipeline", "setup", "results",
 missing = [k for k in need if k not in rulebook]
 if missing:
     fail("data/rulebook.json 에 빠진 항목이 있습니다: " + ", ".join(missing))
+
+# ---------------------------------------------------------------- AI 출력 (data/output.json)
+try:
+    output = json.loads(read(DATA / "output.json"))
+except Exception as e:
+    fail(f"data/output.json 을 읽지 못했습니다: {e}")
+need = ["headline", "subtitle", "note", "stats", "setup", "results", "chart_results", "examples", "playthrough"]
+missing = [k for k in need if k not in output]
+if missing:
+    fail("data/output.json 에 빠진 항목이 있습니다: " + ", ".join(missing))
+# 검산: 그래프에 쓰는 값이 표의 원자료에서 계산한 값과 같은지, 완주 판 수가 맞는지
+try:
+    S, R = output["setup"], output["results"]
+    for i, r in enumerate(R):
+        calc = [round(100 * r["direct_correct"] / S["direct_questions"], 1), round(100 * r["within_2s"] / S["total_questions"], 1),
+                round(r["total_ms"] / S["total_questions"] / 1000, 2), round(r["output_tokens"] / S["total_questions"], 1)]
+        shown = [output["chart_results"]["series"][i]["values"][j] for j in range(4)]
+        if abs(calc[0] - shown[0]) > 0.051 or abs(calc[1] - shown[1]) > 0.051 or abs(calc[2] - shown[2]) > 0.0051 or abs(calc[3] - shown[3]) > 0.051:
+            fail(f"data/output.json 검산 불일치: '{r['name']}' 표 원자료로 계산하면 {calc} 인데 그래프 값은 {shown} 입니다.")
+        if abs(round(r["total_ms"] / S["total_questions"] / 1000, 2) - r["mean_seconds"]) > 0.0051 or abs(round(r["output_tokens"] / S["total_questions"], 1) - r["mean_output_tokens"]) > 0.051:
+            fail(f"data/output.json 검산 불일치: '{r['name']}' 의 평균 시간/토큰이 합계÷질문 수와 다릅니다.")
+    P = output["playthrough"]
+    if sum(x["completed"] for x in P["by_role"]) != P["completed"] or sum(x["runs"] for x in P["by_role"]) != P["runs"]:
+        fail("data/output.json 검산 불일치: 직업별 완주·판 수의 합이 전체 값과 다릅니다.")
+    if P["completed"] + P["hp_depleted"] + P["blocked"] != P["runs"]:
+        fail("data/output.json 검산 불일치: 완주 + 체력 소진 + 막힘 판 수가 전체 판 수와 다릅니다.")
+except KeyError as e:
+    fail(f"data/output.json 에 필요한 값이 없습니다: {e}")
+
+# ---------------------------------------------------------------- UI · 시험 도구 (data/ui.json, data/devmode.json)
+team_need = ["author", "period", "subtitle", "headline", "stats", "case"]
+try:
+    ui = json.loads(read(DATA / "ui.json"))
+    devmode = json.loads(read(DATA / "devmode.json"))
+except Exception as e:
+    fail(f"data/ui.json 또는 data/devmode.json 을 읽지 못했습니다: {e}")
+for name, obj, extra in (("ui.json", ui, ["groups"]), ("devmode.json", devmode, ["stages", "rules"])):
+    missing = [k for k in team_need + extra if k not in obj]
+    if missing:
+        fail(f"data/{name} 에 빠진 항목이 있습니다: " + ", ".join(missing))
+    for k in ["title", "symptom", "cause", "fix", "lesson"]:
+        if k not in obj["case"]:
+            fail(f"data/{name} 의 case 에 '{k}' 가 없습니다.")
+# 검산: 플레이 수정 개수가 묶음별 항목 수의 합과 같은지
+pf = output.get("play_fixes")
+if pf and sum(len(g["items"]) for g in pf["groups"]) != pf["count"]:
+    fail(f"data/output.json 검산 불일치: play_fixes.count 는 {pf['count']} 인데 묶음별 항목은 {sum(len(g['items']) for g in pf['groups'])}개입니다.")
 
 # ---------------------------------------------------------------- 입력 분류 (data/input.csv 를 집계)
 try:
@@ -137,11 +184,13 @@ def put(marker, text):
 
 
 put("/*__SCENARIO_DATA__*/null", js_json(scenario))
-put("<!--__TAB_SECTIONS__-->", read(SRC / "rulebook_section.html") + "\n" + read(SRC / "input_section.html"))
+put("<!--__TAB_SECTIONS__-->", read(SRC / "rulebook_section.html") + "\n" + read(SRC / "input_section.html") + "\n" + read(SRC / "output_section.html") + "\n" + read(SRC / "ui_section.html") + "\n" + read(SRC / "devmode_section.html"))
 put("/*__EXTRA_CSS__*/", read(SRC / "style_extra.css") + read(SRC / "theme.css"))
 put("/*__EXTRA_JS__*/",
     "/* ---- 룰북 데이터 (data/rulebook.json) ---- */\nconst RB = " + js_json(rulebook) + ";\n"
-    "/* ---- 입력 분류 데이터 (data/input.csv 를 집계) ---- */\nconst IN = " + js_json(input_data) + ";\n\n"
+    "/* ---- 입력 분류 데이터 (data/input.csv 를 집계) ---- */\nconst IN = " + js_json(input_data) + ";\n"
+    "/* ---- AI 출력 데이터 (data/output.json) ---- */\nconst OP = " + js_json(output) + ";\n"
+    "/* ---- UI · 시험 도구 데이터 (data/ui.json, data/devmode.json) ---- */\nconst UI_D = " + js_json(ui) + ";\nconst DEV_D = " + js_json(devmode) + ";\n\n"
     + "\n".join(read(JS / (n + ".js")) for n in TS_PARTS))
 
 OUT.write_text(html, encoding="utf-8")

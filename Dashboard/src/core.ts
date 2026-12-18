@@ -17,3 +17,10 @@ function goTab(name:string){
 }
 document.querySelectorAll<HTMLElement>("nav.tabs button").forEach(b=>b.addEventListener("click",()=>goTab(b.dataset.tab!)));
 document.querySelectorAll<HTMLElement>("[data-go]").forEach(b=>b.addEventListener("click",()=>goTab(b.dataset.go!)));
+
+/* ---------- 공통: 문제 사례 카드 (증상 · 원인 · 고침 · 배운 점) ---------- */
+function caseHtml(c:CaseInfo){
+  const e=(t:string)=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const row=(k:string,v:string)=>`<tr><th style="width:84px;white-space:nowrap">${k}</th><td>${e(v)}</td></tr>`;
+  return `<h2>사례: ${e(c.title)}</h2><div class="scroll"><table>${row("증상",c.symptom)}${row("원인",c.cause)}${row("고침",c.fix)}${row("배운 점",c.lesson)}</table></div>`;
+}

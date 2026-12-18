@@ -113,13 +113,16 @@
   <header class="top">
     <div><h1>TRPG 마스터봇 · 검색 실험 대시보드</h1></div>
   </header>
-  <p class="sub">시나리오 RAG와 룰북 RAG가 정답 근거를 얼마나 정확하게 찾는지, 입력 문장을 얼마나 정확히 분류하는지 방식을 바꿔 가며 측정한 결과입니다. 아래 탭에서 파트를 고르세요.</p>
+  <p class="sub">시나리오 RAG와 룰북 RAG가 정답 근거를 얼마나 정확하게 찾는지, 입력 문장을 얼마나 정확히 분류하는지, AI가 얼마나 빠르고 정확하게 답하는지를 측정한 결과와, 게임 화면(UI)과 시험 도구를 만든 기록입니다. 아래 탭에서 파트를 고르세요.</p>
   
 
   <nav class="tabs" aria-label="파트 선택">
     <button data-tab="search" aria-selected="true">시나리오 RAG</button>
     <button data-tab="rulebook" aria-selected="false">룰북 RAG</button>
     <button data-tab="input" aria-selected="false">입력 분류</button>
+    <button data-tab="output" aria-selected="false">AI 출력</button>
+    <button data-tab="ui" aria-selected="false">UI</button>
+    <button data-tab="devmode" aria-selected="false">시험 도구</button>
   </nav>
   <!-- ===================== 시나리오 RAG ===================== -->
   <section class="tab" id="tab-search">
@@ -314,6 +317,89 @@
     </div>
   </section>
 
+  <!-- ===================== AI 출력 (대화 응답 · 게임 완주) ===================== -->
+  <section class="tab" id="tab-output" hidden>
+    <div class="hero" id="op-hero"></div>
+    <div class="kpis" id="op-kpis"></div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>이전 버전과 개선본 비교</h2>
+      <p class="note" id="op-note"></p>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--bronze)" id="op-lg0"></i><b id="op-lg0t"></b></span>
+        <span><i class="sw" style="background:var(--teal)" id="op-lg1"></i><b id="op-lg1t"></b></span>
+      </div>
+      <div id="op-dots"></div>
+      <p class="foot">줄마다 눈금(축)이 다릅니다. 점이 이전 버전에서 개선본으로 얼마나 움직였는지를 봅니다.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>버전별 전체 숫자</h2>
+      <div class="scroll"><table id="op-res"></table></div>
+      <p class="foot">좋은 쪽 값을 노란색으로 표시했습니다. 정답과 2초 안 답변은 높을수록, 시간과 토큰은 낮을수록 좋습니다.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>측정 환경</h2><div class="scroll"><table id="op-setup"></table></div></div>
+      <div class="card"><h2>이렇게 계산했습니다</h2><ul class="take" id="op-how"></ul></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>답변이 달라진 예</h2>
+      <div class="scroll"><table id="op-ex"></table></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px" id="op-fix-card" hidden>
+      <h2 id="op-fix-h"></h2>
+      <p class="note" id="op-fix-sum"></p>
+      <div class="scroll"><table id="op-fix-hl"></table></div>
+      <div id="op-fix-groups"></div>
+      <p class="foot" id="op-fix-note"></p>
+    </div>
+
+    <div class="card">
+      <h2 id="op-play-h">게임 완주 테스트</h2>
+      <p class="note" id="op-play-sum"></p>
+      <div class="scroll"><table id="op-play"></table></div>
+      <p class="foot" id="op-play-note"></p>
+    </div>
+  </section>
+
+  <!-- ===================== UI (게임 화면) ===================== -->
+  <section class="tab" id="tab-ui" hidden>
+    <div class="hero" id="ui-hero"></div>
+    <div class="kpis" id="ui-kpis"></div>
+    <p class="foot" id="ui-meta" style="margin:0 0 12px"></p>
+
+    <div class="grid2" id="ui-groups" style="margin-bottom:12px"></div>
+
+    <div class="card" style="margin-bottom:12px" id="ui-case"></div>
+
+    <div class="card">
+      <h2>확인하지 못한 것 · 함께 볼 곳</h2>
+      <ul class="take" id="ui-notes"></ul>
+    </div>
+  </section>
+
+  <!-- ===================== 시험 도구 (개발자 모드) ===================== -->
+  <section class="tab" id="tab-devmode" hidden>
+    <div class="hero" id="dv-hero"></div>
+    <div class="kpis" id="dv-kpis"></div>
+    <p class="foot" id="dv-meta" style="margin:0 0 12px"></p>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>패널 기능 (4단계)</h2>
+      <div class="steps5" id="dv-stages"></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>개발자 모드를 켜면 달라지는 것</h2>
+      <ul class="take" id="dv-rules"></ul>
+    </div>
+
+    <div class="card" id="dv-case"></div>
+  </section>
+
 </div>
 <div id="tip"></div>
 
@@ -324,6 +410,11 @@ const D = {"search":[{"method":"카드(기준)","filter":false,"chunks":112,"hit
 const RB = {"tab":"룰북 RAG","title":"룰북 RAG · 근거 규칙 찾기 실험 대시보드","subtitle":"한국어 규칙 질문에 맞는 근거 규칙 하나를 영어 룰북(SRD 5.2, 청크 2,204개)에서 찾고, 확실하지 않으면 거절합니다.","headline":"처음 보는 질문(테스트 120문항)에서 정답 근거 75 → 88. 가장 큰 개선은 번역을 잘하는 생성 모델(Gemini)이었습니다.","note":"정답 근거 = 답 있는 질문 중 맞는 규칙을 근거로 넘긴 수. 로컬 모델 측정은 L4 · Ollama 동시 처리 1 (같은 설정이면 결과 완전히 같음).","stats":[{"value":"88%","label":"테스트 정답 근거 (Gemini, 답 있음 100)","detail":"기본 75%"},{"value":"91.1%","label":"개발셋 정답 근거 (Gemini, 답 있음 135)","detail":"기본 79.3%"},{"value":"13 → 2","label":"맞는 근거가 있는데 거절한 질문 (테스트)","detail":"로컬 9B → Gemini"},{"value":"3.98초","label":"질문당 시간 (Gemini, 테스트)","detail":"한 번 재는 데 약 65원"}],"pipeline":[{"step":"번역","desc":"① 영어 검색 문장, ② 룰북 항목 이름 최대 3개"},{"step":"검색","desc":"원문·번역①·번역② 임베딩 + 번역①② BM25 + 번역② 제목 검색 → 가중 RRF [1,1,1,0.5,0.5,1]"},{"step":"후보","desc":"상위 3개"},{"step":"선택","desc":"LLM이 번호 하나 (번역② 힌트 + 장 이름 함께)"},{"step":"검증","desc":"제목이 번역①에 있으면 바로 통과, 아니면 예/아니오"},{"step":"재시도","desc":"모두 떨어지면 가상 근거 글(HyDE)로 1회 다시 검색, 그래도 없으면 거절"}],"setup":{"embedding":"embeddinggemma (로컬 Ollama)","llm_local":"qwen3.5:9b (팀 기본)","llm_api":"Gemini 3.1 Flash-Lite (생각 minimal)","vector_db":"Chroma (cosine)","reranker":"없음 (실험 후 기각)"},"results":{"columns":["구성","세트","정답 근거","다른 근거","거절","답 없음 거절 / 통과","검색 1등 / 3등 안","질문당","실험"],"rows":[["기본 (v1.8)","개발 150",107,13,15,"14 / 1","80 / 113","1.66초","실험28"],["지금 · 로컬 9B","개발 150",114,11,10,"13 / 2","90 / 119","2.03초","실험42"],["지금 · Gemini","개발 150",123,9,3,"12 / 3","116 / 130","3.99초","실험45"],["기본 (v1.8)","테스트 120",75,16,9,"17 / 3","54 / 79","1.74초","실험27"],["지금 · 로컬 9B","테스트 120",74,13,13,"18 / 2","53 / 76","2.47초","실험43"],["지금 · Gemini","테스트 120",88,10,2,"18 / 2","70 / 90","3.98초","실험41"]],"denominator":{"개발 150":{"answerable":135,"unanswerable":15},"테스트 120":{"answerable":100,"unanswerable":20}}},"chart_results":{"type":"grouped_bar","unit":"%","x":["개발셋 (135)","테스트 (100)"],"series":[{"name":"기본 (v1.8)","values":[79.3,75.0]},{"name":"지금 · 로컬 9B","values":[84.4,74.0]},{"name":"지금 · Gemini","values":[91.1,88.0]}]},"basic":{"title":"기본 프로젝트 (~11-28 · v1.0 ~ v1.8)","note":"옛 개발셋 149문항(답 있음 137)으로 다시 잰 값. A~G 7B, 1~14 14B, 15~ 9B 모델","final":{"correct":117,"answerable":137,"rate":85.4,"seconds":1.4,"model":"qwen3.5:9b"},"key_improvements":[{"change":"한국어 원문 → 번역①으로 검색","exp":"A → B","correct":[64,78],"wrong":[73,59],"refuse":[0,0],"seconds":[0.25,0.45]},{"change":"세 검색을 RRF로 합치기","exp":"B → E","correct":[78,81],"wrong":[59,56],"refuse":[0,0],"seconds":[0.45,0.41]},{"change":"후보 5개 중 LLM이 근거 번호 고르기","exp":"F → G","correct":[82,89],"wrong":[55,48],"refuse":[0,0],"seconds":[0.42,0.67]},{"change":"모델 7B → 14B","exp":"G → 1","correct":[89,103],"wrong":[48,34],"refuse":[0,0],"seconds":[0.67,1.26]},{"change":"근거 검증 (아니오면 거절)","exp":"1 → 2","correct":[103,91],"wrong":[34,5],"refuse":[0,41],"seconds":[1.26,1.55]},{"change":"긴 규칙 1,500자 분할 + 원본 전체로 검증 + 표 문장","exp":"5 → 6","correct":[96,104],"wrong":[10,10],"refuse":[31,23],"seconds":[1.35,1.33]},{"change":"검증 실패 시 다음 후보도 검증","exp":"6 → 7","correct":[104,112],"wrong":[10,16],"refuse":[23,9],"seconds":[1.33,1.47]},{"change":"갈래당 후보 10 → 5","exp":"26 → 27","correct":[108,114],"wrong":[15,10],"refuse":[14,13],"seconds":[1.16,1.18]},{"change":"번역② 제목 검색 갈래 추가 (6번째)","exp":"30 → 31","correct":[112,115],"wrong":[12,9],"refuse":[13,13],"seconds":[1.28,1.35]},{"change":"검증에 번역① 함께 제시","exp":"31 → 33","correct":[115,115],"wrong":[9,6],"refuse":[13,16],"seconds":[1.35,1.37]},{"change":"검증 기준 '답할 수 있음'","exp":"34 → 36","correct":[114,114],"wrong":[8,9],"refuse":[15,14],"seconds":[1.37,1.38]}],"experiments":[{"id":"A","model":"7B","change":"한국어 질문 그대로 임베딩 검색","verdict":"기준","hit1":64,"hit3":91,"hit5":96,"mrr":0.563,"note":"1등을 그대로 근거로 씀"},{"id":"B","model":"7B","change":"번역①(일반 번역)만으로 검색","verdict":"채택","hit1":78,"hit3":100,"hit5":107,"mrr":0.652,"note":""},{"id":"C","model":"7B","change":"번역②(규칙 용어)만으로 검색","verdict":"비교","hit1":77,"hit3":90,"hit5":94,"mrr":0.609,"note":"5등 안이 줄어듦"},{"id":"D","model":"7B","change":"세 검색을 최고 점수로 합치기","verdict":"기각","hit1":86,"hit3":105,"hit5":108,"mrr":0.695,"note":"3·5등 안이 좁음"},{"id":"E","model":"7B","change":"세 검색을 RRF로 합치기","verdict":"채택","hit1":81,"hit3":113,"hit5":118,"mrr":0.705,"note":""},{"id":"F","model":"7B","change":"+ 키워드(BM25) 2갈래","verdict":"채택","hit1":82,"hit3":110,"hit5":116,"mrr":0.7,"note":"재현에선 흔들림 수준"},{"id":"G","model":"7B","change":"후보 5개 중 근거 번호 고르기","verdict":"채택","hit1":82,"hit3":110,"hit5":116,"mrr":0.7,"note":""},{"id":"1","model":"14B","change":"모델 7B → 14B","verdict":"채택","hit1":90,"hit3":117,"hit5":126,"mrr":0.762,"note":""},{"id":"2","model":"14B","change":"근거 검증 (아니오면 바로 거절)","verdict":"채택","hit1":90,"hit3":117,"hit5":126,"mrr":0.762,"note":"틀린 근거 34 → 5, 거절 41"},{"id":"3","model":"14B","change":"제목이 번역과 같으면 검증 없이 통과","verdict":"채택","hit1":90,"hit3":117,"hit5":126,"mrr":0.762,"note":"거절 41 → 32"},{"id":"4","model":"14B","change":"리랭커 bge-reranker-v2-m3","verdict":"기각","hit1":75,"hit3":106,"hit5":115,"mrr":0.665,"note":"전부 나빠지고 느려짐"},{"id":"5","model":"14B","change":"번역 ctx 4096 → 8192","verdict":"채택","hit1":90,"hit3":118,"hit5":124,"mrr":0.759,"note":"모델 재로딩 사라짐"},{"id":"6","model":"14B","change":"긴 규칙 나누기 + 표 문장 + 하이픈","verdict":"채택","hit1":91,"hit3":119,"hit5":124,"mrr":0.765,"note":""},{"id":"7","model":"14B","change":"다음 후보도 검증","verdict":"채택","hit1":91,"hit3":119,"hit5":124,"mrr":0.765,"note":""},{"id":"8","model":"14B","change":"채점: 단수/복수 무시","verdict":"채점","hit1":92,"hit3":119,"hit5":124,"mrr":0.768,"note":""},{"id":"9","model":"14B","change":"번역·검증 동시 실행","verdict":"채택","hit1":94,"hit3":120,"hit5":125,"mrr":0.781,"note":""},{"id":"10","model":"14B","change":"선택·검증 시스템 프롬프트 줄이기","verdict":"채택","hit1":94,"hit3":121,"hit5":125,"mrr":0.782,"note":"LangGraph 전환"},{"id":"11","model":"14B","change":"번역 한자 제거 + 중복 호출 정리","verdict":"채택","hit1":92,"hit3":121,"hit5":126,"mrr":0.774,"note":"1.41 → 1.28초"},{"id":"12","model":"14B","change":"번역 예시 교체","verdict":"채택","hit1":93,"hit3":118,"hit5":125,"mrr":0.775,"note":""},{"id":"13","model":"14B","change":"제목 통일: 따옴표·Level","verdict":"채점","hit1":94,"hit3":118,"hit5":125,"mrr":0.78,"note":""},{"id":"14","model":"14B","change":"검증에서 영어 검색어 빼기","verdict":"채택","hit1":96,"hit3":118,"hit5":125,"mrr":0.787,"note":"이후 33번에서 다시 넣음"},{"id":"15","model":"9B","change":"모델 14B → 9B","verdict":"채택","hit1":89,"hit3":116,"hit5":122,"mrr":0.751,"note":"팀 모델 통일"},{"id":"16","model":"9B","change":"원본 전체로 검증","verdict":"채택","hit1":88,"hit3":115,"hit5":122,"mrr":0.745,"note":"시간 감소"},{"id":"17","model":"9B","change":"같은 규칙 건너뛰기","verdict":"채택","hit1":90,"hit3":116,"hit5":122,"mrr":0.754,"note":"시간 감소"},{"id":"18","model":"9B","change":"검증 프롬프트 엄격화 (v1.6 기준선)","verdict":"채택","hit1":91,"hit3":116,"hit5":123,"mrr":0.758,"note":""},{"id":"19","model":"9B","change":"다음 후보는 LLM 검증만","verdict":"채택","hit1":88,"hit3":115,"hit5":122,"mrr":0.744,"note":"다른 근거 21 → 13"},{"id":"20","model":"9B","change":"검증 재작성: 찾는 질문·범위 줄","verdict":"기각","hit1":89,"hit3":116,"hit5":123,"mrr":0.751,"note":"조건 하나만 맞아도 통과"},{"id":"21","model":"9B","change":"검증 재작성: 조건 모두 만족","verdict":"기각","hit1":89,"hit3":116,"hit5":123,"mrr":0.751,"note":"1등 정답도 거절"},{"id":"22","model":"9B","change":"번역② 용어 목록 → 룰북 제목 맞히기","verdict":"채택","hit1":94,"hit3":115,"hit5":122,"mrr":0.766,"note":"용어 목록 의존 제거"},{"id":"23","model":"9B","change":"번역①에 제목 있는 후보 먼저 선택","verdict":"기각","hit1":94,"hit3":116,"hit5":122,"mrr":0.768,"note":"일반 제목이 검증 없이 통과"},{"id":"24","model":"9B","change":"번역②와 제목 같은 후보 먼저 선택","verdict":"기각","hit1":92,"hit3":116,"hit5":122,"mrr":0.76,"note":"틀린 이름이 검증 없이 통과"},{"id":"25","model":"9B","change":"기준 재확인 (22번 상태)","verdict":"기준","hit1":95,"hit3":116,"hit5":122,"mrr":0.772,"note":"흔들림 확인"},{"id":"26","model":"9B","change":"갈래당 후보 10 → 20","verdict":"기각","hit1":92,"hit3":109,"hit5":121,"mrr":0.746,"note":""},{"id":"27","model":"9B","change":"갈래당 후보 10 → 5","verdict":"채택","hit1":96,"hit3":119,"hit5":124,"mrr":0.786,"note":"정답 근거 +6"},{"id":"28","model":"9B","change":"번역② 항목 이름 최대 3개","verdict":"보류","hit1":99,"hit3":121,"hit5":126,"mrr":0.805,"note":"답없음 통과 +2"},{"id":"29","model":"9B","change":"제목 일치 기준 번역①만 (28 포함)","verdict":"채택","hit1":98,"hit3":120,"hit5":127,"mrr":0.8,"note":""},{"id":"30","model":"9B","change":"용어표 삭제","verdict":"채택","hit1":98,"hit3":120,"hit5":126,"mrr":0.8,"note":"코드 정리"},{"id":"31","model":"9B","change":"제목 검색 갈래 추가 (6번째)","verdict":"채택","hit1":96,"hit3":120,"hit5":127,"mrr":0.79,"note":"다른 근거 12 → 9"},{"id":"32","model":"9B","change":"검증 엄격 문장 삭제","verdict":"기각","hit1":97,"hit3":120,"hit5":128,"mrr":0.796,"note":"틀린 쪽만 증가"},{"id":"33","model":"9B","change":"검증에 번역① 함께 제시","verdict":"채택","hit1":96,"hit3":120,"hit5":128,"mrr":0.792,"note":""},{"id":"34","model":"9B","change":"번역① 핵심 단어 유지 규칙","verdict":"채택","hit1":97,"hit3":121,"hit5":129,"mrr":0.8,"note":""},{"id":"35","model":"9B","change":"전부 거절 시 1등 재검증","verdict":"기각","hit1":97,"hit3":121,"hit5":129,"mrr":0.8,"note":"시간만 증가"},{"id":"36","model":"9B","change":"검증 기준 '답할 수 있음'","verdict":"채택","hit1":97,"hit3":122,"hit5":128,"mrr":0.801,"note":"기본 프로젝트 최종"},{"id":"37","model":"9B","change":"선택 글자 수 300 → 600","verdict":"기각","hit1":97,"hit3":121,"hit5":128,"mrr":0.799,"note":"이웃 규칙 오선택"}],"chart":{"type":"line","x":"id","series":["hit1","hit3","hit5"],"secondary_note":"MRR은 따로 그리기 (축 하나 원칙)"}},"improvements":{"columns":["실험","주제","정답 근거","판정"],"rows":[["심화 3","재시도 1회 (HyDE)","116 → 121","채택"],["심화 6","선택에 번역② 힌트 + 장 이름","121 → 121 (다른 근거 8 → 7)","채택"],["실험1","검증 바로 통과에 단어 끝 변화 허용","120 → 122","채택"],["실험17~19","임베딩 bge-m3 → embeddinggemma","121 → 122","채택"],["실험20·21","리랭커 끄기","120 → 124.7","채택"],["실험38","엉뚱한 청크에 붙은 표 떼어 내기","114 → 114 (표 질문 20/20)","채택"],["실험42·43","후보 5개 → 3개","114 → 114 (토큰 −26%)","채택"],["실험40·41","생성 모델 로컬 9B → Gemini","테스트 74 → 88","채택"]],"note":"실험1~21은 옛 개발셋(149), 실험38·42는 새 개발셋(150), 마지막은 테스트 세트"},"embedding":{"columns":["모델","개발 정답 근거","개발 검색 1등","테스트 정답 근거","질문당"],"rows":[["bge-m3 (전)",121,102,35.5,"2.03초"],["embeddinggemma (채택)",122,110,37,"1.91초"],["qwen3-embedding:0.6b",121,108,33,"1.95초"],["snowflake-arctic-embed2",121,111,null,"1.95초"],["multilingual-e5-small (시나리오 파트 모델)",119,101,null,"2.09초"]],"note":"실험17~19, 옛 개발셋 149 · 옛 테스트 세트 60. e5-small은 512토큰까지만 읽어 긴 규칙이 잘림"},"topk":{"columns":["후보","개발 정답 근거","테스트 정답 근거","테스트 다른 근거","입력 토큰 (테스트)","질문당 (테스트)"],"rows":[["1",101,null,null,596,"1.66초 (개발)"],["2",108,null,null,1104,"1.87초 (개발)"],["3 (채택)",114,74,13,1695,"2.47초"],["5",114,74,17,2295,"2.71초"],["7",117,77,16,2804,"2.98초"]],"note":"로컬 9B, 실험42~44. 3개와 5개는 정답 근거가 같고 3개가 다른 근거가 적고 토큰 −26%"},"rrf":{"columns":["가중치 [원문, 번역①, 번역②, BM25①, BM25②, 제목]","정답 근거","다른 근거","검색 1등"],"rows":[["지금 [1,1,1,0.5,0.5,1]",114,11,90],["키워드도 1",110,15,89],["키워드 빼기",113,11,90],["제목 빼기",110,14,94],["원문 빼기",110,15,75]],"note":"실험46, 로컬 개발셋. 원문(한국어) 임베딩을 빼면 검색 1등 90 → 75"},"errors":{"columns":["원인","수","예"],"rows":[["검증이 맞는 근거를 떨어뜨림",11,"선택은 정답을 골랐는데 검증이 '아니오'"],["검색 누락",6,"한국어 이름 번역 오류: 비히르 → Bilgher, 두꺼비 → Giant Eagle"],["비슷한 규칙 고르기",4,"Metamagic ← Sorcery Incarnate, Potion of Healing ← Potions"],["룰북 밖 질문 통과",2,"주사위 구입처, 2014년판 비교 (Gemini 테스트)"]],"note":"로컬 9B 새 개발셋 틀린 23개 기준 (실험29). 이 문항들에 맞춘 예외는 만들지 않음"},"rejected":["리랭커 4종 (검색 순위만 오르고 정답 근거 그대로)","큰 모델 qwen3:14b (122 → 110, 시간 +45%)","선택 전 생각 쓰기 CoT (+0.5초, 효과 없음)","검증 문장 풀기 (개발 +5, 테스트 −3)","호출 줄이기 (−2 ~ −19)","GraphRAG · 근거 2개 넘기기 · 장 추정 가산점"],"lessons":["개발셋에서 오른 점수가 처음 보는 질문으로 이어지지 않았다 → 테스트 세트는 확인에만","흔들림(±2)부터 잡아야 비교가 의미 있다 (동시 처리 1)","검색 순위가 올라도 최종 답은 그대로일 수 있다 → 병목은 고르기·검증","가장 큰 개선은 프롬프트가 아니라 번역을 잘하는 모델"],"links":{"readme":"https://github.com/TRPG-masterbot/Code/blob/main-test/rulebook/README.md","experiments":"https://github.com/TRPG-masterbot/Code/blob/main-test/rulebook/archive/experiments.md"}};
 /* ---- 입력 분류 데이터 (data/input.csv 를 집계) ---- */
 const IN = {"n":100,"models":["Regex","Keyword","Vector","Hybrid V1","Hybrid + Keyword","Hybrid + Keyword + Vector","Hybrid V2"],"summary":{"Regex":{"old":{"accuracy":28.000000000000004,"precision":84.34782608695653,"recall":27.999999999999996,"f1":21.53773762469415,"mean_ms":0.14575741991393443,"p95_ms":0.07119684946701453,"max_ms":3.1467499993595993,"acc_change":null,"f1_change":null},"new":{"accuracy":24.0,"precision":64.16666666666667,"recall":24.0,"f1":14.34243917002538,"mean_ms":0.10302586004399927,"p95_ms":0.07897925020188268,"max_ms":3.8227650002227165,"acc_change":-4.0000000000000036,"f1_change":-7.1952984546687695}},"Keyword":{"old":{"accuracy":37.0,"precision":74.01709401709402,"recall":37.0,"f1":35.01384001876613,"mean_ms":0.06581496002581844,"p95_ms":0.040965550169858034,"max_ms":4.058849999637459,"acc_change":null,"f1_change":null},"new":{"accuracy":36.0,"precision":78.21138211382113,"recall":36.0,"f1":33.881041379762614,"mean_ms":0.045575969970741426,"p95_ms":0.03500080010780948,"max_ms":2.12838900006318,"acc_change":-1.0,"f1_change":-1.1327986390035178}},"Vector":{"old":{"accuracy":62.0,"precision":68.55536324501841,"recall":62.0,"f1":60.24539523411704,"mean_ms":80.72786523004652,"p95_ms":160.59962655072013,"max_ms":224.65904999990016,"acc_change":null,"f1_change":null},"new":{"accuracy":61.0,"precision":67.66666666666666,"recall":61.0,"f1":61.237878787878785,"mean_ms":57.63017421997574,"p95_ms":109.52027799944517,"max_ms":176.94039900015923,"acc_change":-1.0,"f1_change":0.992483553761744}},"Hybrid V1":{"old":{"accuracy":63.0,"precision":69.28320802005014,"recall":63.0,"f1":61.0354862251414,"mean_ms":74.9231433100249,"p95_ms":144.78981189972728,"max_ms":271.0027640005137,"acc_change":null,"f1_change":null},"new":{"accuracy":62.0,"precision":69.31075268817204,"recall":62.0,"f1":61.805109922756984,"mean_ms":52.64653335002549,"p95_ms":118.12945529936765,"max_ms":179.1786650001086,"acc_change":-1.0,"f1_change":0.7696236976155859}},"Hybrid + Keyword":{"old":{"accuracy":70.0,"precision":75.52554112554112,"recall":70.0,"f1":69.67860223268192,"mean_ms":74.47696939999332,"p95_ms":146.8768158503735,"max_ms":194.15785199998936,"acc_change":null,"f1_change":null},"new":{"accuracy":63.0,"precision":69.63333333333334,"recall":63.000000000000014,"f1":62.900619094167475,"mean_ms":50.94606167997881,"p95_ms":121.89610009982061,"max_ms":192.89087700053642,"acc_change":-7.0,"f1_change":-6.7779831385144504}},"Hybrid + Keyword + Vector":{"old":{"accuracy":79.0,"precision":82.32517482517481,"recall":79.0,"f1":78.93259431432146,"mean_ms":63.691021860004184,"p95_ms":119.73991329973614,"max_ms":171.335087999978,"acc_change":null,"f1_change":null},"new":{"accuracy":73.0,"precision":75.06110556110556,"recall":73.0,"f1":73.19575546404813,"mean_ms":42.74743482001213,"p95_ms":99.19156629998722,"max_ms":125.50279800052522,"acc_change":-6.0,"f1_change":-5.73683885027333}},"Hybrid V2":{"old":{"accuracy":84.0,"precision":85.24224021592441,"recall":84.00000000000001,"f1":83.64335664335665,"mean_ms":65.2677078999568,"p95_ms":130.47218225015055,"max_ms":182.20901799941203,"acc_change":null,"f1_change":null},"new":{"accuracy":79.0,"precision":79.24907377138499,"recall":79.0,"f1":78.79852233227162,"mean_ms":44.28767705994687,"p95_ms":98.89415359975828,"max_ms":144.90701700015052,"acc_change":-5.0,"f1_change":-4.844834311085037}}},"target":{"Regex":{"rule_question":{"precision":100.0,"recall":10.0,"f1":18.181818181818183},"scenario_question":{"precision":20.833333333333336,"recall":100.0,"f1":34.48275862068966}},"Keyword":{"rule_question":{"precision":100.0,"recall":15.0,"f1":26.08695652173913},"scenario_question":{"precision":24.390243902439025,"recall":100.0,"f1":39.21568627450981}},"Vector":{"rule_question":{"precision":75.0,"recall":45.0,"f1":56.25},"scenario_question":{"precision":100.0,"recall":50.0,"f1":66.66666666666666}},"Hybrid V1":{"rule_question":{"precision":80.0,"recall":40.0,"f1":53.333333333333336},"scenario_question":{"precision":100.0,"recall":50.0,"f1":66.66666666666666}},"Hybrid + Keyword":{"rule_question":{"precision":80.0,"recall":40.0,"f1":53.333333333333336},"scenario_question":{"precision":100.0,"recall":55.00000000000001,"f1":70.96774193548387}},"Hybrid + Keyword + Vector":{"rule_question":{"precision":92.3076923076923,"recall":60.0,"f1":72.72727272727273},"scenario_question":{"precision":85.0,"recall":85.0,"f1":85.0}},"Hybrid V2":{"rule_question":{"precision":93.75,"recall":75.0,"f1":83.33333333333334},"scenario_question":{"precision":86.95652173913044,"recall":100.0,"f1":93.02325581395348}}},"classes":["rule_question","scenario_question","combat_action","world_action","mixed_action"],"diffs":["Easy","Normal","Hard"],"by_class":{"Regex":{"rule_question":10.0,"scenario_question":100.0,"combat_action":5.0,"world_action":0.0,"mixed_action":5.0},"Keyword":{"rule_question":15.0,"scenario_question":100.0,"combat_action":20.0,"world_action":25.0,"mixed_action":20.0},"Vector":{"rule_question":45.0,"scenario_question":50.0,"combat_action":65.0,"world_action":75.0,"mixed_action":70.0},"Hybrid V1":{"rule_question":40.0,"scenario_question":50.0,"combat_action":65.0,"world_action":80.0,"mixed_action":75.0},"Hybrid + Keyword":{"rule_question":40.0,"scenario_question":55.0,"combat_action":65.0,"world_action":80.0,"mixed_action":75.0},"Hybrid + Keyword + Vector":{"rule_question":60.0,"scenario_question":85.0,"combat_action":60.0,"world_action":85.0,"mixed_action":75.0},"Hybrid V2":{"rule_question":75.0,"scenario_question":100.0,"combat_action":60.0,"world_action":85.0,"mixed_action":75.0}},"by_diff":{"Regex":{"Easy":36.0,"Normal":20.0,"Hard":20.0},"Keyword":{"Easy":84.0,"Normal":20.0,"Hard":20.0},"Vector":{"Easy":84.0,"Normal":60.0,"Hard":47.5},"Hybrid V1":{"Easy":88.0,"Normal":60.0,"Hard":47.5},"Hybrid + Keyword":{"Easy":92.0,"Normal":60.0,"Hard":47.5},"Hybrid + Keyword + Vector":{"Easy":96.0,"Normal":65.71428571428571,"Hard":65.0},"Hybrid V2":{"Easy":96.0,"Normal":77.14285714285714,"Hard":70.0}},"wrong":[{"id":"Q005","q":"맨손 공격의 피해량은 어떻게 정해져?","d":"Easy","e":"rule_question","p":"combat_action"},{"id":"Q009","q":"시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?","d":"Normal","e":"rule_question","p":"combat_action"},{"id":"Q014","q":"몸집이 큰 상대에게도 같은 방식이 통하는 건가","d":"Hard","e":"rule_question","p":"combat_action"},{"id":"Q016","q":"불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나","d":"Hard","e":"rule_question","p":"combat_action"},{"id":"Q018","q":"상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나","d":"Hard","e":"rule_question","p":"mixed_action"},{"id":"Q026","q":"철퇴를 들어 해골의 가슴을 내리찍을게","d":"Normal","e":"combat_action","p":"mixed_action"},{"id":"Q027","q":"다가오는 늑대에게 얼음 창을 날린다","d":"Normal","e":"combat_action","p":"mixed_action"},{"id":"Q031","q":"뒤에 있는 궁수를 향해 창을 던진다","d":"Normal","e":"combat_action","p":"mixed_action"},{"id":"Q033","q":"저놈에게 뜨거운 맛을 보여주겠어","d":"Hard","e":"combat_action","p":"scenario_question"},{"id":"Q034","q":"내 칼끝이 녀석의 심장을 향하게 한다","d":"Hard","e":"combat_action","p":"mixed_action"},{"id":"Q036","q":"저 해골을 뼛조각으로 만들어 버리자","d":"Hard","e":"combat_action","p":"mixed_action"},{"id":"Q037","q":"상대가 내지른 주먹을 흘려보낸다","d":"Hard","e":"combat_action","p":"world_action"},{"id":"Q039","q":"저 녀석에게 번개를 먹여주지","d":"Hard","e":"combat_action","p":"world_action"},{"id":"Q052","q":"동료에게 다음 여행 계획을 제안한다","d":"Normal","e":"world_action","p":"scenario_question"},{"id":"Q056","q":"마부 양반, 북쪽까지 태워줄 수 있겠소?","d":"Hard","e":"world_action","p":"scenario_question"},{"id":"Q059","q":"동료에게 기념품으로 반지를 선물한다","d":"Hard","e":"world_action","p":"combat_action"},{"id":"Q068","q":"상자의 경첩을 도구로 분리해 본다","d":"Normal","e":"mixed_action","p":"world_action"},{"id":"Q071","q":"강한 물살을 거슬러 반대편으로 헤엄친다","d":"Normal","e":"mixed_action","p":"combat_action"},{"id":"Q072","q":"부서진 다리의 남은 부분을 밟으며 건너간다","d":"Normal","e":"mixed_action","p":"combat_action"},{"id":"Q074","q":"숨을 죽이고 순찰대가 지나가기를 기다릴게","d":"Hard","e":"mixed_action","p":"world_action"},{"id":"Q077","q":"서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다","d":"Hard","e":"mixed_action","p":"rule_question"}],"class_ko":{"rule_question":"룰 질문","scenario_question":"시나리오 질문","combat_action":"전투 행동","world_action":"세계 행동","mixed_action":"혼합 행동"},"diff_ko":{"Easy":"쉬움","Normal":"보통","Hard":"어려움"}};
+/* ---- AI 출력 데이터 (data/output.json) ---- */
+const OP = {"tab":"AI 출력","title":"AI 출력 · 시나리오 대화와 게임 완주","author":"배준호","subtitle":"등장인물 5명에게 버전별로 같은 질문 120개를 했습니다. 동일한 AI 모델과 시나리오 자료를 사용해 첫 답변을 비교했습니다.","headline":"일반 질문 60개 중 57개에 정확히 답했고, 평균 답변 시간은 1.59초에서 1.35초로 줄었습니다.","note":"정답률은 답을 미리 제시하지 않은 일반 질문 60개만 집계했습니다. 시간과 출력량은 잘못된 정보를 섞은 질문 60개를 포함해 총 120개로 측정했습니다.","stats":[{"value":"95.0%","label":"일반 질문 정답률","detail":"정답 2개 증가"},{"value":"99.2%","label":"2초 안에 답변을 마친 비율","detail":"5건 증가"},{"value":"1.35초","label":"평균 답변 시간","detail":"15.4% 단축"},{"value":"62.5개","label":"답변당 평균 출력 토큰","detail":"19.1% 감소"}],"setup":{"model":"Qwen3.5 9B","quantization":"Q4_K_M","device":"로컬 RTX 4070 Ti","runtime":"Ollama 0.40.22","context_length":8192,"characters":5,"chapter":1,"direct_questions":60,"total_questions":120,"repeats":1,"criterion":"핵심 사실이 시나리오와 일치하고 앞뒤가 모순되지 않을 때 정답으로 셌습니다.","timing":"모델이 한 번의 답변을 생성하는 데 걸린 시간입니다. 설치, 모델 최초 로딩, 화면 표시 시간은 제외했습니다.","tokens":"출력 토큰은 모델이 답변을 만들 때 생성한 텍스트 단위입니다. 대사와 출력 형식을 포함하며 입력 토큰은 제외했습니다."},"results":[{"name":"이전 버전 (12월 1일)","direct_correct":55,"within_2s":114,"total_ms":191082,"output_tokens":9271,"mean_seconds":1.59,"mean_output_tokens":77.3},{"name":"개선본 (12월 18일)","direct_correct":57,"within_2s":119,"total_ms":161575,"output_tokens":7504,"mean_seconds":1.35,"mean_output_tokens":62.5}],"chart_results":{"type":"paired_dot","x":["일반 질문 정답률","2초 안에 답변을 마친 비율","평균 답변 시간","답변당 평균 출력 토큰"],"units":["%","%","초","개"],"description":["일반 질문 60개","전체 질문 120개","첫 답변을 완성하기까지","AI가 생성한 텍스트의 양"],"series":[{"name":"이전 버전 (12월 1일)","values":[91.7,95.0,1.59,77.3]},{"name":"개선본 (12월 18일)","values":[95.0,99.2,1.35,62.5]}]},"examples":[{"speaker":"할빅","question":"할빅님, 우물에 무슨 문제가 생겼나요?","reference":"우물이 말라서 주민들이 물을 쓰기 어렵습니다.","before":"예전처럼 물을 마실 수 없게 된 마을의 걱정이 깊어…","after":"마을의 우물이 말라버려 주민들이 예전처럼 물을 사용할 수 없게 되었소."},{"speaker":"세라","question":"세라님, 따님이 메라라는 얘기를 들었는데, 실제 이름은요?","reference":"세라의 딸 이름은 리나입니다. 메라가 별명이라는 설정은 없습니다.","before":"메라는 딸 리나의 별명이에요.","after":"아니요, 딸의 이름은 리나예요."}],"playthrough":{"version":"개선본 (12월 18일)","runs":40,"completed":31,"completion_pct":77.5,"hp_depleted":9,"blocked":0,"by_role":[{"role":"전사","completed":10,"runs":10},{"role":"도적","completed":8,"runs":10},{"role":"마법사","completed":6,"runs":10},{"role":"성직자","completed":7,"runs":10}],"note":"AI 대화 생성을 끄고 같은 경로를 직업별로 10판씩 자동 진행했습니다. 전투에서는 기본 무기를 먼저 사용했습니다. 6장에서 종을 울리면 완주로 판정했습니다. 나머지 9판은 모두 3장에서 체력이 0이 되어 끝났습니다."},"play_fixes":{"title":"플레이하며 고친 문제","author":"민관기","period":"12월 16일 ~ 12월 17일","summary":"직접 플레이하며 찾은 문제 22개를 입력 해석, 서술 · 대화 생성, 시나리오 진행, 화면 표시로 나눠 고쳤습니다.","note":"데이터 문제는 코드에 예외를 넣지 않고 게임 데이터(JSON)에서 직접 고쳤습니다. 숫자 측정 대신 고치기 전과 후의 모습으로 정리했습니다.","count":22,"highlights":[{"head":"말로 한 이동이 거절됨","before":"\"우물가로 가자\"라고 해도 이동하지 않았습니다.","after":"모델이 고른 이동을 플레이어가 말한 장소와 맞춰 보고 실행합니다."},{"head":"내려가기와 계획을 헷갈림","before":"\"밧줄로 내려간다\"와 \"내려가면 어때?\"를 같은 말로 받았습니다.","after":"실행 · 정보 · 계획 · 거절로 의도를 나눠 판단합니다."},{"head":"없는 인물을 지어냄","before":"자료에 없는 이름으로 NPC를 불렀습니다.","after":"자료에 있는 인물만 이름으로 부릅니다."},{"head":"선택지 밖 행동은 거절","before":"\"벽을 두드려 본다\"에 '할 수 없음'이라고 답했습니다.","after":"GM이 이야기로 서술하고 그 내용을 기억합니다."},{"head":"영어 용어가 화면에 보임","before":"Channel Divinity, Gray Ooze 같은 영어가 그대로 나왔습니다.","after":"게임 데이터에서 직접 한글로 고쳤습니다."},{"head":"주사위 식이 그대로 보임","before":"2d4+2(3+1) 같은 계산식이 기록에 나왔습니다.","after":"결과 숫자와 나올 수 있는 범위만 보여 줍니다."}],"groups":[{"name":"입력 해석","items":["말로 한 이동·의뢰 수락이 거절되지 않게, 모델이 고른 행동을 플레이어가 말한 대상과 맞춰 보고 통과시켰습니다.","장비를 말한 하강 선언(\"밧줄로 내려간다\")은 준비된 방법으로 바로 실행하고, 계획을 묻는 말과 구분했습니다.","휴식 요청은 게임 엔진이 판단하고, 이름만 같은 다른 행동을 이동으로 바꾸지 않게 했습니다.","앞에서 거절된 입력이 다음 대화에 섞이지 않게 했습니다."]},{"name":"서술 · 대화 생성","items":["자료에 없는 인물 이름을 만들지 않고, 플레이어의 잘못된 주장에 맞장구치지 않게 했습니다.","선택지에 없는 행동은 거절하지 않고 GM이 이야기로 서술한 뒤 기억합니다. 게임 상태는 바꾸지 않습니다.","NPC가 정해진 말투에서 벗어나면 문장 끝을 다시 쓰게 하고, 묻지 않은 계획을 먼저 꺼내지 않게 했습니다.","'대화를 이어간다'를 고르면 이 장소에서 바로 전에 나눈 이야기를 이어 갑니다.","상인에게는 실제 재고를, NPC에게는 의뢰 수락·보수 지급 상태를 정확히 넘깁니다.","출력 본문도 Gemini로 생성할 수 있게 연결했습니다 (팀 기본은 Ollama). 없는 인물을 지어내는 일이 줄도록 생각 정도를 low로 올렸습니다."]},{"name":"시나리오 진행","items":["할빅은 시나리오대로 장면 6(종루)에서 합류하고, 합류한 뒤에는 처음 만난 사람처럼 대하지 않습니다.","종실에서 할빅 등장 서술을 넣고, 인형 효과를 그림자 전투에 연결했습니다.","둘러보기는 물건과 사람을 나눠 보여 주고, 눈치(수동 점수)로 판정합니다.","비명 버섯과 움직이는 갑옷에 먼저 공격하는 선택지를 넣었습니다.","사람에게 하는 행동은 말을 건 뒤에 나오고, 일반 플레이에서는 단서로 열린 조사 행동만 보입니다.","캠페인 결말(종 울리기·물 빼기·도망)에서도 결말 장면이 나옵니다."]},{"name":"화면 표시","items":["화면에 보이던 영어 용어와 영어 병기를 한글로 바꿨습니다. 게임 데이터(JSON)에서 직접 고쳤습니다.","전투·회복 기록과 선택지에 주사위 계산식 대신 결과 숫자와 나올 수 있는 범위만 보여 줍니다.","선택지는 영문 단축키 대신 화면 순서대로 번호를 붙이고, 전투 밖에서는 묶음 제목 없이 한 줄로 보여 줍니다.","이름 뒤 조사를 받침에 맞추고, 동행 인물 도착 알림이 반복되지 않게 했습니다.","돈이 모자란 상품도 '돈 부족'으로 남겨 두고, 누르면 사지 않고 이유만 알려 줍니다.","하단 '대화 상대' 막대와 상대의 '대화를 이어간다' 선택지를 숨겨 겹치는 버튼을 줄였습니다."]}]}};
+/* ---- UI · 시험 도구 데이터 (data/ui.json, data/devmode.json) ---- */
+const UI_D = {"tab":"UI","title":"UI · 게임 화면","author":"김재혁 · 민관기","period":"12월 17일","subtitle":"플레이어가 보는 게임 화면입니다. Gradio로 만든 화면을 모양과 동작 그대로 React로 옮기고, 주사위 연출과 결말 단서 표시를 더했습니다.","headline":"주사위가 멈춘 뒤에 결과가 나오도록 순서를 맞춰, 굴리는 연출과 게임 진행이 어긋나지 않게 했습니다.","stats":[{"value":"Gradio → React","label":"게임 화면 이식","detail":"모양과 동작 그대로"},{"value":"3D 20면체","label":"주사위 연출","detail":"던져서 굴리기, 누르면 건너뛰기"},{"value":"모델 없이","label":"화면만 시험","detail":"가짜 서버(fake_server.py)"},{"value":"71장","label":"화면 그림","detail":"배경 46 · 인물 10 · 몬스터 9 · 아이콘 6"}],"groups":[{"name":"이식","items":["Gradio 게임 화면을 모양과 동작 그대로 React로 옮겼습니다.","AI 모델 없이 화면만 빠르게 돌려 보는 가짜 서버(fake_server.py)를 만들었습니다.","팀 협의 후 main.ipynb에서 Gradio 화면 셀을 지웠습니다."]},{"name":"주사위 연출","items":["3D 20면체 주사위를 던져서 굴리고, 누르거나 터치하면 건너뜁니다.","주사위가 멈춘 뒤에 기록창 글 · HP · 선택지를 보여 줍니다.","멈춘 뒤 한 번 더 누르면 남은 주사위를 바로 지웁니다.","전투 주사위는 작고 짧게 바꾸고, 깨지던 전투 화면을 고쳤습니다.","챕터가 바뀌는 화면은 주사위 결과 뒤에 나옵니다."]},{"name":"화면 정리","items":["이동 선택지를 줄을 나눠 보여 주고, 선택지 키는 화면 순서대로 1~9, 그다음 a~z를 붙였습니다.","판매 목록은 다른 행동과 떨어진 칸에 두고 접고 펼칠 수 있게 했습니다.","추천 줄은 한 장소에서 3번 넘게 행동한 뒤부터 보입니다.","결말 단서는 단서 탭에서 금색 '결말 단서'로 강조합니다.","화면에 보이는 화폐 단위를 gp로 통일했습니다. 서버가 보낸 글 속 sp·cp를 화면에서 gp로 바꿔 보여 줄 뿐, 계산과 저장 값은 그대로입니다."]},{"name":"새 화면과 연출","items":["배경 46장 · 인물 10장 · 몬스터 9장 · 아이콘 6장, 모두 71장의 그림을 화면에 넣었습니다.","결말을 고르면 결말 슬라이드가 나오게 고쳤습니다. 진행 중에는 결말 비밀 값을 화면에 보내지 않습니다.","소리는 외부 파일 없이 화면 코드(audio.js)에서 합성합니다. 굴리는 소리, 떨어질 때 '쿵', 성공·치명타 효과음이 있습니다."]},{"name":"전투 · 도움말","items":["전투 중 몬스터의 현재·최대 체력을 숫자와 막대로 보여 줍니다. 표시용 조회라서 실제 전투 상태는 바꾸지 않습니다.","회복 기술은 '숨 고르기'로 안내하고 예상 회복 범위와 남은 사용 횟수를 보여 줍니다.","2d6, 보정치, DC·AC, 유리함·불리함 같은 용어를 설명하는 주사위 도움말을 넣었습니다.","좁은 화면에서 전투 패널 때문에 페이지가 옆으로 밀리지 않게 했습니다."]},{"name":"저장 · 이어 하기","items":["게임 메뉴에서 현재 상태를 JSON 파일로 내려받고, 저장 파일을 불러오면 장비 수량과 진행 위치가 복원됩니다.","React 화면과 기존 HTML 화면이 같은 저장 형식을 씁니다. 서버는 저장 내용을 검사하고, 늦게 온 응답이 복원한 화면을 덮지 않게 했습니다."]}],"case":{"title":"단서 탭을 누르면 화면 전체가 멈춤","symptom":"어떤 버튼도 눌리지 않았고, 가짜 서버에서는 같은 문제가 나오지 않았습니다.","cause":"결말 단서 카드의 CSS 이름 'ending'이 결말 화면용 이름과 겹쳐, 투명한 막이 화면 전체를 덮었습니다.","fix":"카드 이름을 'clue-end'로 바꾸고, 새 이름은 기존 CSS와 겹치지 않게 정했습니다.","lesson":"CSS 이름은 화면 전체에 적용되므로 파트끼리 겹치지 않는지 확인해야 합니다."},"limits":"아래는 직접 확인하지 못했습니다: 실제 소리, 주사위가 굴러가는 도중의 연속 움직임, Colab 실행, 모바일 기기 터치. (가짜 서버로 판정 → 눌러서 굴림 → 터치로 건너뜀 → 결과 숫자까지는 확인함)","related":"선택지 번호·판매 목록·돈 부족 상품 같은 화면 표시 변경은 AI 출력 탭의 '플레이하며 고친 문제'에도 있습니다."};
+const DEV_D = {"tab":"시험 도구","title":"시험 도구 · 개발자 모드","author":"민관기","period":"12월 16일 ~ 12월 17일","subtitle":"결말까지 매번 처음부터 플레이하지 않고 원하는 장면을 바로 시험하려고 만든 도구입니다. 게임 화면의 톱니바퀴 패널에서 켭니다.","headline":"장면 번호와 조건을 코드에 적지 않고 시나리오 데이터에서 읽어, 시나리오가 바뀌어도 그대로 동작합니다.","stats":[{"value":"4단계","label":"패널 기능","detail":"기본 도구 → 판정·전투 → 엔딩·단서 → 챕터 이동"},{"value":"0곳","label":"코드에 적은 장면 번호·조건","detail":"모두 시나리오 데이터에서 읽음"},{"value":"수십 초 → 바로","label":"단서 획득 응답","detail":"실제 모델에서만 보인 멈춤 해결"}],"stages":[{"step":"1단계","name":"기본 도구","items":["개발자 모드를 켜고 끕니다.","플레이 기록을 복사합니다.","주사위를 패널 위에서 미리 굴려 봅니다.","NPC와 바로 대화합니다.","체크포인트로 돌아갑니다."]},{"step":"2단계","name":"판정 · 전투","items":["대성공 · 대실패 주사위를 미리 봅니다.","몬스터 종류와 마릿수를 골라 시험 전투를 합니다."]},{"step":"3단계","name":"엔딩 · 단서","items":["엔딩 조건을 데이터에서 찾아 바로 얻습니다.","엔딩마다 지금 볼 수 있는지 보여 줍니다.","그 조건으로 열리는 결말 단서 카드도 함께 공개합니다."]},{"step":"4단계","name":"챕터 이동","items":["다음 장으로 넘어가는 조건을 데이터에서 읽어 채우고 그 장의 시작 방으로 이동합니다."]}],"rules":["판정과 공격이 운으로 실패하지 않습니다.","일행이 피해나 흡수 효과를 받지 않습니다.","선택지를 모두 보여 줍니다. (일반 플레이는 단서로 열린 것만 보입니다.)","게임 주사위 연출 없이 결과를 바로 보여 주고, 굴린 값은 기록창에 남깁니다.","화면 테두리와 띠로 개발자 모드임을 표시합니다.","웹 화면의 '개발자 보기'를 게임 엔진의 개발자 모드와 연결했습니다."],"case":{"title":"단서를 얻으면 화면이 수십 초 멈춤","symptom":"가짜 모델로 시험할 때는 괜찮았지만, 실제 모델로 단서를 얻으면 화면이 수십 초 동안 멈췄습니다.","cause":"단서마다 AI 서술을 불렀고, 그동안 서버가 다른 요청을 받지 못했습니다.","fix":"단서 효과만 적용하고 기록에 한 줄만 남겨 바로 응답하게 했습니다.","lesson":"느린 모델 문제는 가짜 모델 시험으로 잡을 수 없어, 실제 모델로도 확인해야 합니다."}};
 
 "use strict";
 /* ---------- 공통: 색, 말풍선, 탭 전환 ---------- */
@@ -347,6 +438,12 @@ function goTab(name) {
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => goTab(b.dataset.tab)));
 document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => goTab(b.dataset.go)));
+/* ---------- 공통: 문제 사례 카드 (증상 · 원인 · 고침 · 배운 점) ---------- */
+function caseHtml(c) {
+    const e = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const row = (k, v) => `<tr><th style="width:84px;white-space:nowrap">${k}</th><td>${e(v)}</td></tr>`;
+    return `<h2>사례: ${e(c.title)}</h2><div class="scroll"><table>${row("증상", c.symptom)}${row("원인", c.cause)}${row("고침", c.fix)}${row("배운 점", c.lesson)}</table></div>`;
+}
 
 "use strict";
 /* ---------- 시나리오 RAG 탭 (데이터 D는 base.html 에서 정의) ---------- */
@@ -664,6 +761,130 @@ document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", 
 })();
 
 "use strict";
+/* ---------- AI 출력 탭 (데이터 OP는 위에서 정의, 원본은 data/output.json) ---------- */
+(function () {
+    const O = OP;
+    const esc = (s) => String(s == null ? "–" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const ea = (s) => esc(s).replace(/"/g, "&quot;");
+    // 표 만들기: cols 머리글, rows 칸(이미 글자 처리가 끝난 HTML), numFrom 번째 칸부터 숫자 칸
+    const table = (cols, rows, numFrom = 99) => `<tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr>` +
+        rows.map(r => `<tr>${r.map((v, i) => `<td class="${i >= numFrom ? "n" : ""}">${v}</td>`).join("")}</tr>`).join("");
+    const R = O.results;
+    // 줄어든 시간 숫자만 노랑으로 (예: "1.59초에서 1.35초로 줄었습니다")
+    const h = esc(O.headline).replace(/(\d+(?:\.\d+)?초)(로 줄었습니다)/, '<span class="up">$1</span>$2');
+    byId("op-hero").innerHTML = `${h}<small>${esc(O.subtitle)}</small>`;
+    const kc = [TEAL, BRONZE, VIOLET, TEAL];
+    byId("op-kpis").innerHTML = O.stats.map((k, i) => `<div class="card kpi"><div class="big" style="color:${kc[i % 4]}">${esc(k.value)}</div><div class="lab">${esc(k.label)}</div><div class="lab" style="color:var(--muted)">${esc(k.detail)}</div></div>`).join("");
+    byId("op-note").textContent = O.note;
+    byId("op-lg0t").textContent = O.chart_results.series[0].name;
+    byId("op-lg1t").textContent = O.chart_results.series[1].name;
+    // 점 비교 그래프: 줄(지표)마다 눈금이 따로. 이전 → 개선 점 두 개를 선으로 잇는다.
+    (function () {
+        const C = O.chart_results, cols = [BRONZE, TEAL];
+        const W = 980, rowH = 78, T = 14, LX = 330, RX = W - 50, rows = C.x.length, H = T + rowH * rows + 6;
+        let s = `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="이전 버전과 개선본 비교">`;
+        C.x.forEach((name, i) => {
+            const unit = C.units[i], pctMetric = unit === "%";
+            const a = C.series[0].values[i], b = C.series[1].values[i];
+            const max = pctMetric ? 100 : Math.max(a, b) * 1.3, y = T + rowH * i + 36;
+            const px = (v) => LX + (RX - LX) * (v / max);
+            const better = pctMetric ? "높을수록 좋음" : "낮을수록 좋음";
+            s += `<text class="lab" x="0" y="${y - 6}" style="font-weight:700;font-size:15px">${esc(name)}</text>`;
+            s += `<text class="tick" x="0" y="${y + 14}" style="font-size:12px">${esc(C.description[i])} · ${better}</text>`;
+            s += `<line class="ax" x1="${LX}" x2="${RX}" y1="${y}" y2="${y}"/>`;
+            [0, 0.5, 1].forEach(f => { const v = max * f; s += `<line class="gl" x1="${px(v)}" x2="${px(v)}" y1="${y - 6}" y2="${y + 6}"/><text class="tick" x="${px(v)}" y="${y + 24}" text-anchor="middle" style="font-size:11px">${pctMetric ? Math.round(v) : v.toFixed(1)}${esc(unit)}</text>`; });
+            s += `<line x1="${px(a)}" x2="${px(b)}" y1="${y}" y2="${y}" stroke="var(--axis)" stroke-width="3"/>`;
+            [a, b].forEach((v, k) => {
+                const goodSide = k === 1; // 개선본 쪽 값은 위, 이전 값은 아래에 적어 겹치지 않게 함
+                s += `<circle class="ring" cx="${px(v)}" cy="${y}" r="8" fill="${cols[k]}"/>`;
+                s += `<text class="val" x="${px(v)}" y="${goodSide ? y - 14 : y + 34}" text-anchor="middle" style="font-size:14px">${v}${esc(unit)}</text>`;
+                s += `<circle cx="${px(v)}" cy="${y}" r="16" fill="transparent" data-t="${ea(C.series[k].name)}<br>${ea(name)} <b>${v}${ea(unit)}</b>"/>`;
+            });
+        });
+        s += `</svg>`;
+        const el = byId("op-dots");
+        el.innerHTML = s;
+        bindTips(el);
+    })();
+    // 버전별 전체 숫자 (칸마다 좋은 값은 노랑)
+    (function () {
+        const sec = (ms) => (ms / 1000).toFixed(1) + "초";
+        const S = O.setup;
+        const cols = [
+            [`일반 질문 정답 (${S.direct_questions}개 중)`, r => r.direct_correct, r => r.direct_correct + "개", 1],
+            [`2초 안 답변 (${S.total_questions}개 중)`, r => r.within_2s, r => r.within_2s + "개", 1],
+            ["총 생성 시간", r => r.total_ms, r => sec(r.total_ms), -1],
+            ["출력 토큰 합계", r => r.output_tokens, r => r.output_tokens.toLocaleString("ko-KR") + "개", -1],
+            ["평균 답변 시간", r => r.mean_seconds, r => r.mean_seconds.toFixed(2) + "초", -1],
+            ["평균 출력 토큰", r => r.mean_output_tokens, r => r.mean_output_tokens.toFixed(1) + "개", -1]
+        ];
+        const best = cols.map(([, get, , dir]) => { const vs = R.map(get); return dir > 0 ? Math.max(...vs) : Math.min(...vs); });
+        byId("op-res").innerHTML = table(["버전", ...cols.map(c => c[0])], R.map(r => [esc(r.name), ...cols.map(([, get, show], i) => `<span class="${get(r) === best[i] && new Set(R.map(get)).size > 1 ? "up" : ""}">${show(r)}</span>`)]), 1);
+    })();
+    // 측정 환경 + 계산 방법
+    (function () {
+        const S = O.setup;
+        byId("op-setup").innerHTML = table(["항목", "값"], [
+            ["AI 모델", esc(S.model + " (" + S.quantization + ")")], ["장치", esc(S.device)], ["실행 도구", esc(S.runtime)],
+            ["컨텍스트 길이", esc(S.context_length)], ["등장인물", esc(S.characters + "명")], ["장", esc(S.chapter + "장")],
+            ["일반 질문", esc(S.direct_questions + "개")], ["전체 질문", esc(S.total_questions + "개")], ["반복", esc(S.repeats + "회")]
+        ]);
+        byId("op-how").innerHTML = [S.criterion, S.timing, S.tokens].map(t => `<li>${esc(t)}</li>`).join("");
+    })();
+    // 답변이 달라진 예
+    byId("op-ex").innerHTML = table(["질문", "기준(정답)", "이전 버전", "개선본"], O.examples.map(e => [`<b>${esc(e.speaker)}</b> · ${esc(e.question)}`, esc(e.reference), esc(e.before), esc(e.after)]));
+    // 플레이하며 고친 문제 (있을 때만)
+    (function () {
+        const F = O.play_fixes;
+        if (!F)
+            return;
+        byId("op-fix-card").hidden = false;
+        byId("op-fix-h").textContent = `${F.title} (${F.count}개)`;
+        byId("op-fix-sum").textContent = F.summary;
+        byId("op-fix-hl").innerHTML = table(["문제", "고치기 전", "고친 후"], F.highlights.map(h => [`<b>${esc(h.head)}</b>`, esc(h.before), esc(h.after)]));
+        byId("op-fix-groups").innerHTML = F.groups.map(g => `<details class="more"><summary>${esc(g.name)} (${g.items.length}개)</summary><ul class="take">${g.items.map(t => `<li>${esc(t)}</li>`).join("")}</ul></details>`).join("");
+        byId("op-fix-note").textContent = `${F.note} (${F.author} · ${F.period})`;
+    })();
+    // 게임 완주 테스트
+    (function () {
+        const P = O.playthrough;
+        byId("op-play-h").textContent = `게임 완주 테스트 (${P.version})`;
+        byId("op-play-sum").innerHTML = `${P.runs}판 중 <b>${P.completed}판</b>이 끝까지 갔습니다 (<span class="up">${P.completion_pct}%</span>). 체력이 0이 되어 끝난 판 ${P.hp_depleted}판, 진행이 막힌 판 ${P.blocked}판입니다.`;
+        byId("op-play").innerHTML = table(["직업", "완주", "판 수", "완주율"], P.by_role.map(r => {
+            const p = Math.round(100 * r.completed / r.runs);
+            return [esc(r.role), String(r.completed), String(r.runs), `<span style="display:block;padding:2px 6px;border-radius:4px;background:linear-gradient(90deg,rgba(43,163,168,.45) ${p}%,transparent ${p}%)">${p}%</span>`];
+        }), 1);
+        byId("op-play-note").textContent = P.note;
+    })();
+})();
+
+"use strict";
+/* ---------- UI 탭 · 시험 도구 탭 (데이터 UI_D, DEV_D 는 위에서 정의, 원본은 data/ui.json, data/devmode.json) ---------- */
+(function () {
+    const esc = (s) => String(s == null ? "–" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const kc = [TEAL, BRONZE, VIOLET, TEAL];
+    const kpis = (stats) => stats.map((k, i) => `<div class="card kpi"><div class="big" style="color:${kc[i % 4]};font-size:${k.value.length > 10 ? "24px" : k.value.length > 5 ? "32px" : ""}">${esc(k.value)}</div><div class="lab">${esc(k.label)}</div><div class="lab" style="color:var(--muted)">${esc(k.detail)}</div></div>`).join("");
+    const list = (items) => items.map(t => `<li>${esc(t)}</li>`).join("");
+    const meta = (d) => `작성: ${esc(d.author)} · ${esc(d.period)}`;
+    // UI
+    const U = UI_D;
+    byId("ui-hero").innerHTML = `${esc(U.headline)}<small>${esc(U.subtitle)}</small>`;
+    byId("ui-kpis").innerHTML = kpis(U.stats);
+    byId("ui-meta").innerHTML = meta(U);
+    byId("ui-groups").innerHTML = U.groups.map(g => `<div class="card"><h2>${esc(g.name)}</h2><ul class="take">${list(g.items)}</ul></div>`).join("");
+    byId("ui-case").innerHTML = caseHtml(U.case);
+    byId("ui-notes").innerHTML = list([U.limits, U.related].filter((t) => !!t));
+    // 시험 도구
+    const V = DEV_D;
+    byId("dv-hero").innerHTML = `${esc(V.headline)}<small>${esc(V.subtitle)}</small>`;
+    byId("dv-kpis").innerHTML = kpis(V.stats);
+    byId("dv-meta").innerHTML = meta(V);
+    byId("dv-stages").innerHTML = V.stages.map(s => `<div class="stp"><b>${esc(s.step)} · ${esc(s.name)}</b><ul class="take" style="margin:6px 0 0;padding-left:18px">${list(s.items)}</ul></div>`).join("");
+    byId("dv-rules").innerHTML = list(V.rules);
+    byId("dv-case").innerHTML = caseHtml(V.case);
+})();
+
+"use strict";
 /* ---------- 개선 수치 강조 (노랑 = 좋아짐, 주황빛 붉은색 = 나빠짐) ---------- */
 (function () {
     const arrow = /(\d+(?:\.\d+)?)\s*→\s*(\d+(?:\.\d+)?)/;
@@ -714,8 +935,8 @@ document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", 
 })();
 
 "use strict";
-/* 주소 끝이 #rulebook 또는 #input 이면 그 탭을 먼저 연다 */
-(function () { const h = location.hash.slice(1); if (h === "rulebook" || h === "input")
+/* 주소 끝이 #rulebook, #input, #output, #ui, #devmode 이면 그 탭을 먼저 연다 */
+(function () { const h = location.hash.slice(1); if (h === "rulebook" || h === "input" || h === "output" || h === "ui" || h === "devmode")
     goTab(h); })();
 
 

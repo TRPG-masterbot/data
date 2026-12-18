@@ -80,13 +80,16 @@
   <header class="top">
     <div><h1>TRPG 마스터봇 · 검색 실험 대시보드</h1></div>
   </header>
-  <p class="sub">시나리오 RAG와 룰북 RAG가 정답 근거를 얼마나 정확하게 찾는지, 입력 문장을 얼마나 정확히 분류하는지 방식을 바꿔 가며 측정한 결과입니다. 아래 탭에서 파트를 고르세요.</p>
+  <p class="sub">시나리오 RAG와 룰북 RAG가 정답 근거를 얼마나 정확하게 찾는지, 입력 문장을 얼마나 정확히 분류하는지, AI가 얼마나 빠르고 정확하게 답하는지를 측정한 결과와, 게임 화면(UI)과 시험 도구를 만든 기록입니다. 아래 탭에서 파트를 고르세요.</p>
   
 
   <nav class="tabs" aria-label="파트 선택">
     <button data-tab="search" aria-selected="true">시나리오 RAG</button>
     <button data-tab="rulebook" aria-selected="false">룰북 RAG</button>
     <button data-tab="input" aria-selected="false">입력 분류</button>
+    <button data-tab="output" aria-selected="false">AI 출력</button>
+    <button data-tab="ui" aria-selected="false">UI</button>
+    <button data-tab="devmode" aria-selected="false">시험 도구</button>
   </nav>
   <!-- ===================== 시나리오 RAG ===================== -->
   <section class="tab" id="tab-search">
