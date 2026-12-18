@@ -1,0 +1,73 @@
+  <!-- ===================== 룰북 RAG ===================== -->
+  <section class="tab" id="tab-rulebook" hidden>
+    <div class="hero" id="rb-hero"></div>
+    <div class="kpis" id="rb-kpis"></div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>정답 근거를 찾은 비율</h2>
+      <p class="note" id="rb-note"></p>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--bronze)"></i>기본 (v1.8)</span>
+        <span><i class="sw" style="background:var(--violet)"></i>지금 · 로컬 9B</span>
+        <span><i class="sw" style="background:var(--teal)"></i>지금 · Gemini</span>
+      </div>
+      <div id="rb-bars"></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>찾는 과정 (6단계)</h2>
+      <p class="note">한국어 질문을 영어 룰북에서 찾기 때문에, 먼저 번역하고 여러 방식으로 검색한 뒤 LLM이 하나를 고르고 검증합니다.</p>
+      <div class="steps5" id="rb-pipe"></div>
+      <p class="foot" id="rb-setup"></p>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>구성별 전체 숫자</h2>
+      <div class="scroll"><table id="rb-res"></table></div>
+      <p class="foot" id="rb-den"></p>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>기본 프로젝트: 실험마다 점수가 어떻게 변했나</h2>
+      <p class="note" id="rb-line-note"></p>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--teal)"></i>Hit@1</span>
+        <span><i class="sw" style="background:var(--bronze)"></i>Hit@3</span>
+        <span><i class="sw" style="background:var(--violet)"></i>Hit@5</span>
+      </div>
+      <div id="rb-line"></div>
+      <h2 style="margin-top:18px">점수를 크게 바꾼 단계</h2>
+      <div class="scroll"><table id="rb-key"></table></div>
+      <details class="more"><summary>실험 전체 목록 보기</summary>
+        <div class="scroll"><table id="rb-exp"></table></div>
+      </details>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>이후 개선 (심화)</h2>
+      <div class="scroll"><table id="rb-imp"></table></div>
+      <p class="foot" id="rb-imp-note"></p>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>임베딩 모델 비교</h2><div class="scroll"><table id="rb-emb"></table></div><p class="foot" id="rb-emb-note"></p></div>
+      <div class="card"><h2>LLM에 넘기는 후보 수</h2><div class="scroll"><table id="rb-topk"></table></div><p class="foot" id="rb-topk-note"></p></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>검색 합치기(RRF) 가중치 비교</h2>
+      <div class="scroll"><table id="rb-rrf"></table></div>
+      <p class="foot" id="rb-rrf-note"></p>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>틀린 이유</h2><div class="scroll"><table id="rb-err"></table></div><p class="foot" id="rb-err-note"></p></div>
+      <div class="card"><h2>해 봤지만 채택하지 않은 것</h2><ul class="take" id="rb-rej"></ul></div>
+    </div>
+
+    <div class="card">
+      <h2>알게 된 것</h2>
+      <ol class="take" id="rb-less"></ol>
+      <p class="foot" id="rb-links"></p>
+    </div>
+  </section>

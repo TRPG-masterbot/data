@@ -1,0 +1,20 @@
+  /* ===== 시안 A: 다크 슬레이트 + 청록 하나 (기존 규칙을 덮어씀) ===== */
+  :root {
+    color-scheme: dark;
+    --page:#0f1a1f; --surface:#172530; --surface2:#1d2e3a;
+    --ink:#e8eef0; --ink2:#a9bac1; --muted:#8fa3ab;
+    --grid:#233640; --axis:#3a505b; --ring:#2a3d47;
+    --teal:#2ba3a8; --bronze:#5b7480; --violet:#8fd6d8;
+    --teal-text:#5fd0d4; --bronze-text:#5fd0d4; --tint:rgba(43,163,168,.20);
+  }
+  body { background:var(--page); }
+  header.top .en { color:var(--muted); }
+  .hero { border-left-color:var(--teal); }
+  .kpi .big { color:var(--teal-text) !important; }
+  .chip[aria-pressed="true"] { color:#031417; }
+  td.best { color:#fff; }
+  .up { color:#ffd54a; font-weight:700; }
+  .down { color:#ff8f7a; font-weight:700; }
+  .kpi.imp .big { color:#ffd54a !important; }
+  .kpi.imp { border-color:rgba(255,213,74,.45); }
+  nav.tabs button[aria-selected="true"] { border-bottom-color:var(--teal); }

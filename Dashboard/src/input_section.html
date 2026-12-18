@@ -1,0 +1,45 @@
+  <!-- ===================== 입력 (의도 분류) ===================== -->
+  <section class="tab" id="tab-input" hidden>
+    <div class="hero" id="in-hero"></div>
+    <div class="kpis" id="in-kpis"></div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>방식별 정확도</h2>
+      <p class="note">플레이어가 입력한 문장이 어떤 종류(룰 질문, 시나리오 질문, 전투 행동, 세계 행동, 혼합 행동)인지 맞힌 비율입니다. 막대가 높을수록 좋습니다.</p>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--bronze)"></i>이전 평가셋</span>
+        <span><i class="sw" style="background:var(--teal)"></i>새 평가셋 (100문항)</span>
+      </div>
+      <div id="in-bars"></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>방식별 전체 숫자 (새 평가셋)</h2>
+      <p class="note">이전 평가셋 대비 변화는 %p(퍼센트포인트) 단위입니다. 칸마다 가장 좋은 값을 색으로 표시했습니다. 속도는 낮을수록 좋습니다.</p>
+      <div class="scroll"><table id="in-sum"></table></div>
+      <p class="foot">100문항 기준이라 1문제 차이가 1%p입니다. 3%p 이하 차이는 우연일 수 있습니다. 속도는 질문 하나를 분류하는 데 걸린 시간(밀리초, ms)입니다.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>질문 종류별 정확도</h2><p class="note">종류마다 20문항 (%)</p><div class="scroll"><table id="in-cls"></table></div></div>
+      <div class="card"><h2>난이도별 정확도</h2><p class="note">쉬움 25 · 보통 35 · 어려움 40문항 (%)</p><div class="scroll"><table id="in-dif"></table></div></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>룰 질문 · 시나리오 질문만 따로 보면</h2>
+      <p class="note">정밀도(찾았다고 한 것 중 맞은 비율)와 재현율(실제 있는 것 중 찾은 비율)입니다.</p>
+      <div class="scroll"><table id="in-tgt"></table></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2 id="in-wrong-h"></h2>
+      <p class="note">가장 정확한 방식이 틀린 문장입니다. 어떤 종류를 어떤 종류로 착각했는지 볼 수 있습니다.</p>
+      <div class="scroll"><table id="in-wrong"></table></div>
+    </div>
+
+    <div class="card">
+      <h2>알게 된 것</h2>
+      <ol class="take" id="in-take"></ol>
+      <p class="foot">원본 데이터: 팀원이 정리한 입력 성능 CSV (700건 평가 + 요약). 위 표와 그래프는 그 값에서 계산했습니다.</p>
+    </div>
+  </section>

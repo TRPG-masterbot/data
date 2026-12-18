@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRPG 마스터봇 · 검색 실험 대시보드</title>
+<meta name="claude:search" content="Dashboard of retrieval experiment results for a text-adventure game assistant. Three tabs compare how well the scenario search, the rulebook search and the player-input classifier do: line charts, bar charts and tables of Hit@k, MRR, correct-evidence counts and classification accuracy across experiments. Dark theme with teal accents. Also called a RAG evaluation report or benchmark results page.">
+<style>
+  :root {
+    color-scheme: dark;
+    --page:#0a1418; --surface:#122028; --surface2:#17272f;
+    --ink:#e6eeea; --ink2:#a7b7b3; --muted:#7e908c;
+    --grid:#1f323b; --axis:#3a5058; --ring:rgba(255,255,255,.08);
+    --teal:#1ea2a8; --bronze:#cd7c3b; --violet:#8a7fe0;
+    --teal-text:#5ccfd0; --bronze-text:#e8a468; --tint:rgba(30,162,168,.20);
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body { margin:0; color:var(--ink);
+         background:radial-gradient(1200px 500px at 50% -120px,#17323a 0%,transparent 70%),linear-gradient(180deg,#0a1418,#0b1a20 55%,#0a1418);
+         background-color:var(--page); min-height:100vh;
+         font:16px/1.6 system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif; }
+  .wrap { max-width:1080px; margin:0 auto; padding:26px 16px 60px; }
+  header.top { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:6px; }
+  header.top svg { width:46px; height:46px; flex:none; }
+  header.top h1 { font-size:26px; margin:0; letter-spacing:.2px; }
+  header.top .en { color:var(--bronze-text); font-size:13px; letter-spacing:1.6px; text-transform:uppercase; display:block; }
+  .sub { color:var(--ink2); margin:6px 0 16px; }
+  nav.tabs { display:flex; gap:6px; border-bottom:1px solid var(--axis); margin:12px 0 20px; }
+  nav.tabs button { font:inherit; font-size:17px; color:var(--ink2); background:none; border:0; padding:10px 20px; cursor:pointer;
+                    border-bottom:3px solid transparent; margin-bottom:-1px; }
+  nav.tabs button[aria-selected="true"] { color:var(--ink); font-weight:700; border-bottom-color:var(--bronze); }
+  nav.tabs button:hover { color:var(--ink); }
+  section.tab[hidden] { display:none; }
+  .hero { background:var(--surface); border:1px solid var(--ring); border-left:6px solid var(--bronze); border-radius:12px;
+          padding:18px 22px; margin-bottom:14px; font-size:20px; font-weight:600; }
+  .hero small { display:block; font-weight:400; font-size:14px; color:var(--ink2); margin-top:4px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-bottom:14px; }
+  .card { background:var(--surface); border:1px solid var(--ring); border-radius:12px; padding:18px 20px; }
+  .kpi .big { font-size:46px; font-weight:700; line-height:1.1; }
+  .kpi .lab { color:var(--ink2); font-size:15px; margin-top:4px; }
+  .kpi .two { display:flex; gap:26px; margin-top:6px; }
+  .kpi .two .v { font-size:36px; font-weight:700; line-height:1.1; }
+  .kpi .two .w { font-size:13px; color:var(--ink2); display:block; }
+  .card h2 { font-size:18px; margin:0 0 2px; }
+  .card .note { color:var(--ink2); font-size:14px; margin:0 0 10px; }
+  .tag { display:inline-block; font-size:12px; border:1px solid var(--axis); border-radius:999px; padding:0 9px; color:var(--ink2); margin-left:6px; vertical-align:middle; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 6px; }
+  .chip { border:1px solid var(--axis); background:var(--surface2); border-radius:999px; padding:4px 14px; font:inherit; font-size:14px; cursor:pointer; color:var(--ink2); }
+  .chip[aria-pressed="true"] { background:var(--teal); border-color:var(--teal); color:#031417; font-weight:700; }
+  .legend { display:flex; gap:18px; flex-wrap:wrap; color:var(--ink2); font-size:14px; margin:4px 0 6px; }
+  .legend span { display:inline-flex; align-items:center; gap:7px; }
+  .sw { width:14px; height:14px; border-radius:4px; display:inline-block; }
+  svg.ch { width:100%; height:auto; display:block; overflow:visible; }
+  svg.ch text { fill:var(--ink2); font-size:13px; font-family:inherit; }
+  svg.ch .tick { fill:var(--muted); }
+  svg.ch .val { fill:var(--ink); font-weight:600; }
+  svg.ch .lab { fill:var(--ink); font-size:14px; }
+  svg.ch .gl { stroke:var(--grid); } svg.ch .ax { stroke:var(--axis); }
+  svg.ch .ring { stroke:var(--surface); stroke-width:2; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  @media (max-width:820px) { .grid2 { grid-template-columns:1fr; } }
+  .take { margin:0; padding-left:20px; } .take li { margin:6px 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th,td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--grid); }
+  th { color:var(--ink2); font-weight:600; }
+  td.n { font-variant-numeric:tabular-nums; }
+  td.best { background:var(--tint); font-weight:700; color:#fff; }
+  tr.cardrow td:first-child { font-weight:700; }
+  .foot { color:var(--muted); font-size:13px; margin-top:12px; }
+  .linkbtn { font:inherit; color:var(--teal-text); background:none; border:0; padding:0; cursor:pointer; font-weight:600; }
+  #tip { position:fixed; pointer-events:none; background:#0d1a20; color:var(--ink); border:1px solid var(--axis); border-radius:8px; padding:6px 10px;
+         font-size:13px; box-shadow:0 4px 14px rgba(0,0,0,.5); display:none; z-index:5; white-space:nowrap; }
+  @media print { nav.tabs { display:none; } .chips { display:none; } #tip { display:none!important; } .card,.hero { break-inside:avoid; } }
+/*__EXTRA_CSS__*/
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><h1>TRPG 마스터봇 · 검색 실험 대시보드</h1></div>
+  </header>
+  <p class="sub">시나리오 RAG와 룰북 RAG가 정답 근거를 얼마나 정확하게 찾는지, 입력 문장을 얼마나 정확히 분류하는지 방식을 바꿔 가며 측정한 결과입니다. 아래 탭에서 파트를 고르세요.</p>
+  
+
+  <nav class="tabs" aria-label="파트 선택">
+    <button data-tab="search" aria-selected="true">시나리오 RAG</button>
+    <button data-tab="rulebook" aria-selected="false">룰북 RAG</button>
+    <button data-tab="input" aria-selected="false">입력 분류</button>
+  </nav>
+  <!-- ===================== 시나리오 RAG ===================== -->
+  <section class="tab" id="tab-search">
+    <p class="sub" style="margin-top:0">시나리오 RAG: 질문 120개(골든셋)로 시나리오를 나누는 방식과 필터를 바꿔 가며 측정했습니다.</p>
+    <div class="hero" id="hero"></div>
+    <div class="kpis" id="kpis"></div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>이렇게 좋아졌습니다 (개선 단계별)</h2>
+      <p class="note">글자 수로 자르던 방식에서 카드 단위로 나누고, 지금 볼 수 있는 카드만 남기는 필터를 더했을 때 점수가 어떻게 올랐는지입니다. 선이 위로 갈수록 좋습니다.</p>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--teal)"></i>Hit@1 (1등으로 찾음)</span>
+        <span><i class="sw" style="background:var(--bronze)"></i>Hit@3 (3등 안에 찾음)</span>
+        <span><i class="sw" style="background:var(--violet)"></i>MRR (순위 점수)</span>
+      </div>
+      <div id="steps"></div>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>방식별 비교</h2>
+      <p class="note">점수 종류를 눌러 바꿔 볼 수 있습니다. 막대가 높을수록 정답을 잘 찾은 것입니다.</p>
+      <div class="chips" id="chips"></div>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--bronze)"></i>필터 없음</span>
+        <span><i class="sw" style="background:var(--teal)"></i>필터 있음 (지금 볼 수 있는 카드만 검색)</span>
+      </div>
+      <div id="bars"></div>
+    </div>
+
+        <div class="card" style="margin-bottom:12px">
+      <h2>질문 120개는 이렇게 구성했습니다</h2>
+      <p class="note">기존 팀 질문 40개 + 기존 점검용 질문 중 정답이 있는 5개 + Claude가 새로 쓴 75개. 새로 쓴 질문이 더 쉬워서 점수가 오르지 않았는지 묶음별로 나눠 확인했습니다.</p>
+      <table id="tbl-sub"></table>
+      <p class="foot">카드(기준) 방식 기준. 기존 40문제의 값은 이전 대시보드(질문 40개)와 같습니다. 질문 묶음 사이 차이가 작아서 새 질문이 특별히 쉽지는 않았습니다.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <h2>원본 파일 vs 정제한 카드: 검색 단계에서 스포가 나오나</h2>
+      <p class="note">원본(scenario.jsonl)은 카드 166장 전부를 GM 문장까지 그대로 검색 대상으로 삼은 정제 전 파일입니다. 필터(장면·진행 조건·방·직업)는 둘 다 같은 규칙을 썼습니다. "스포"는 GM 전용 카드(비밀·판정·몬스터) 또는 공개 카드에 딸려온 GM 문장입니다.</p>
+      <table id="tbl-raw"></table>
+      <h2 style="margin-top:18px">몇 개를 가져올 때 스포가 섞이나 (스포가 하나라도 든 질문 수)</h2>
+      <table id="tbl-spoil"></table>
+      <h2 style="margin-top:18px">무엇이 섞여 나오나</h2>
+      <table id="tbl-cat"></table>
+      <p class="foot">정제 카드는 GM 전용 카드를 검색 대상에서 처음부터 뺐고, 청크 글에 GM 문장이 들어 있는지도 직접 확인해 0입니다. 비밀 카드는 원본 설계에서 일정 장면 뒤에 공개하려던 것이라, 판정·몬스터 카드와 공개 카드에 딸려온 GM 문장이 더 분명한 근거입니다.</p>
+      <h2 style="margin-top:16px">원본에서 섞여 나온 예 (필터 있음)</h2>
+      <ul class="take" id="leak-ex"></ul>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><h2>알게 된 것</h2><ol class="take" id="take"></ol></div>
+      <div class="card">
+        <h2>용어</h2>
+        <ul class="take">
+          <li><b>카드</b>: 시나리오 한 대목을 한 덩어리로 만든 단위 (플레이어에게 공개되는 112장)</li>
+          <li><b>글자 수 방식</b>: 카드 구분 없이 200자나 500자씩 자름</li>
+          <li><b>필터</b>: 아직 공개 안 된 장면, 가 보지 않은 방, 다른 직업의 카드는 검색에서 뺌</li>
+          <li><b>겹침</b>: 자를 때 앞 조각과 겹치는 글자 수</li>
+          <li><b>머리말</b>: 카드 앞에 붙인 "[종류] 방 이름"</li>
+          <li><b>원본 파일</b>: 정제 전 시나리오(scenario.jsonl). 166장 전부, GM 문장 포함, 머리말 없음</li>
+          <li><b>GM 전용 카드</b>: 비밀·판정·몬스터 카드 (플레이어에게 보이면 안 되는 54장)</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>전체 숫자</h2>
+      <p class="note">칸마다 가장 높은 값을 색으로 표시했습니다.</p>
+      <table id="tbl"></table>
+      <p class="foot">질문 120개 기준이라 1문제 차이가 약 0.008입니다. 0.05(약 6문제) 이하 차이는 우연일 수 있습니다.</p>
+    </div>
+  </section>
+
+<!--__TAB_SECTIONS__-->
+</div>
+<div id="tip"></div>
+
+<script>
+const D = /*__SCENARIO_DATA__*/null;
+const TEAL="#2ba3a8", BRONZE="#5b7480", VIOLET="#8fd6d8";
+const tip=document.getElementById("tip");
+function showTip(e,h){ tip.innerHTML=h; tip.style.display="block"; tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+"px"; tip.style.top=(e.clientY+14)+"px"; }
+function hideTip(){ tip.style.display="none"; }
+function bindTips(el){ el.querySelectorAll("[data-t]").forEach(n=>{n.addEventListener("mousemove",e=>showTip(e,n.dataset.t));n.addEventListener("mouseleave",hideTip);}); }
+const f2=v=>v.toFixed(2), pct=v=>Math.round(v*100)+"%";
+const grid=(W,L,Rr,yv,txt,align)=>`<line class="${txt?'gl':'ax'}" x1="${L}" x2="${W-Rr}" y1="${yv}" y2="${yv}"/>`;
+
+/* ---------- 탭 전환 ---------- */
+function goTab(name){
+  document.querySelectorAll("section.tab").forEach(s=>s.hidden = s.id!=="tab-"+name);
+  document.querySelectorAll("nav.tabs button").forEach(b=>b.setAttribute("aria-selected", b.dataset.tab===name));
+  try{ history.replaceState(null,"","#"+name); }catch(e){}
+  window.scrollTo(0,0);
+}
+document.querySelectorAll("nav.tabs button").forEach(b=>b.addEventListener("click",()=>goTab(b.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>goTab(b.dataset.go)));
+
+/* ---------- 검색 방식 실험 ---------- */
+(function(){
+  const R=D.search;
+  const get=(m,f)=>R.find(r=>r.method===m&&r.filter===f);
+  const A=get("카드(기준)",true), B=get("카드(기준)",false), NB=get("500자 겹침100",false);
+  const naiveOn=R.filter(r=>/자 겹침/.test(r.method)&&r.filter), naiveOff=R.filter(r=>/자 겹침/.test(r.method)&&!r.filter);
+  const bestNaive=[...naiveOn].sort((a,b)=>b.hit3-a.hit3)[0];
+
+  document.getElementById("hero").innerHTML =
+    `카드 단위로 나누고 필터를 쓰면, 정답 카드를 3등 안에 찾는 비율이 <span class="up">${pct(A.hit3)}</span>입니다. 글자 수로 자르면 ${pct(bestNaive.hit3)}에 그쳤습니다.
+     <small>질문 120개 · 같은 임베딩 모델(multilingual-e5-small) · 방식만 바꿔 비교</small>`;
+
+  const kp=[[pct(A.hit3),"카드 + 필터: 3등 안에 정답",TEAL],
+            [pct(bestNaive.hit3),"글자 수 방식 최고 ("+bestNaive.method+", 필터 있음)",BRONZE],
+            ["+"+Math.round((A.hit3-NB.hit3)*100)+"%p","글자 수(500자) → 카드 + 필터로 바꾼 향상 폭",VIOLET]];
+  document.getElementById("kpis").innerHTML=kp.map(k=>`<div class="card kpi"><div class="big" style="color:${k[2]}">${k[0]}</div><div class="lab">${k[1]}</div></div>`).join("");
+
+  // 개선 단계 줄그래프
+  (function(){
+    const st=[["① 글자 수 방식\n(500자·겹침 100)",NB],["② 카드로 나눔",B],["③ 카드 + 필터",A]];
+    const ser=[["Hit@1","hit1",TEAL,26],["Hit@3","hit3",BRONZE,-14],["MRR","mrr",VIOLET,24]];
+    const W=980,H=360,L=48,Rr=50,T=20,Bt=64,iw=W-L-Rr,ih=H-T-Bt;
+    const x=i=>L+iw*(i/(st.length-1)), y=v=>T+ih-v*ih, an=i=>i==0?'start':(i==st.length-1?'end':'middle');
+    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="개선 단계별 점수">`;
+    for(let v=0;v<=1.0001;v+=0.2) s+=`<line class="${v?'gl':'ax'}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+    st.forEach((a,i)=>a[0].split("\n").forEach((ln,k)=>s+=`<text class="lab" x="${x(i)}" y="${T+ih+24+k*17}" text-anchor="${an(i)}">${ln}</text>`));
+    ser.forEach(([nm,key,col,dy])=>{
+      s+=`<path d="${st.map((a,i)=>(i?'L':'M')+x(i)+','+y(a[1][key])).join(' ')}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+      st.forEach((a,i)=>{const v=a[1][key];
+        s+=`<circle class="ring" cx="${x(i)}" cy="${y(v)}" r="6" fill="${col}"/>`;
+        s+=`<text class="val" x="${x(i)}" y="${y(v)+dy}" text-anchor="${an(i)}" style="font-size:14px">${f2(v)}</text>`;
+        s+=`<circle cx="${x(i)}" cy="${y(v)}" r="14" fill="transparent" data-t="${nm} · ${a[0].replace('\n',' ')}<br><b>${f2(v)}</b>"/>`;});
+    });
+    s+=`</svg>`; const el=document.getElementById("steps"); el.innerHTML=s; bindTips(el);
+  })();
+
+  // 방식별 막대
+  const order=["카드(기준)","카드(머리말 없음)","200자 겹침0","200자 겹침50","500자 겹침0","500자 겹침100"];
+  const names={"카드(기준)":"카드","카드(머리말 없음)":"카드\n(머리말 뺌)","200자 겹침0":"200자\n겹침 0","200자 겹침50":"200자\n겹침 50","500자 겹침0":"500자\n겹침 0","500자 겹침100":"500자\n겹침 100"};
+  const metrics=[["Hit@1","hit1"],["Hit@3","hit3"],["MRR","mrr"]]; let cur="hit3";
+  function bars(){
+    const W=980,H=380,L=48,Rr=10,T=20,Bt=62,iw=W-L-Rr,ih=H-T-Bt,gw=iw/order.length,bw=44,gap=3,y=v=>T+ih-v*ih;
+    let s=`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="방식별 비교">`;
+    for(let v=0;v<=1.0001;v+=0.2) s+=`<line class="${v?'gl':'ax'}" x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+    order.forEach((m,i)=>{const cx=L+gw*i+gw/2;
+      [[false,BRONZE,-1,"필터 없음"],[true,TEAL,1,"필터 있음"]].forEach(([fl,col,d,lab])=>{
+        const r=get(m,fl); if(!r) return; const v=r[cur],x=cx+(d<0?-bw-gap/2:gap/2),yy=y(v);
+        s+=`<path d="M${x},${T+ih} V${yy+5} Q${x},${yy} ${x+5},${yy} H${x+bw-5} Q${x+bw},${yy} ${x+bw},${yy+5} V${T+ih} Z" fill="${col}"/>`;
+        s+=`<text class="val" x="${x+bw/2}" y="${yy-7}" text-anchor="middle">${f2(v)}</text>`;
+        s+=`<rect x="${x-2}" y="${T}" width="${bw+4}" height="${ih}" fill="transparent" data-t="${names[m].replace('\n',' ')} · ${lab}<br>${metrics.find(a=>a[1]===cur)[0]} <b>${f2(v)}</b>"/>`;});
+      names[m].split("\n").forEach((ln,k)=>s+=`<text class="lab" x="${cx}" y="${T+ih+22+k*16}" text-anchor="middle" ${i<2?'style="font-weight:700"':''}>${ln}</text>`);});
+    s+=`</svg>`; const el=document.getElementById("bars"); el.innerHTML=s; bindTips(el);
+  }
+  const chips=document.getElementById("chips");
+  chips.innerHTML=metrics.map(m=>`<button class="chip" data-k="${m[1]}" aria-pressed="${m[1]===cur}">${m[0]}</button>`).join("");
+  chips.addEventListener("click",e=>{const b=e.target.closest(".chip"); if(!b) return; cur=b.dataset.k; chips.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===cur)); bars();});
+  bars();
+
+  const c1=get("카드(머리말 없음)",true), gain=(a,b,k)=>Math.round((a[k]-b[k])*100);
+  (function(){
+    const off=R.filter(r=>/자 겹침/.test(r.method)&&!r.filter), bestOff=Math.max(...off.map(r=>r.hit3));
+    const gp=(a,b,k)=>((a[k]-b[k])*100).toFixed(1);
+    const L=D.leaks, rawOn=D.raw.find(r=>r.filter), rawOff=D.raw.find(r=>!r.filter);
+    const lkOn=L.find(l=>l.corpus.startsWith("원본")&&l.filter), lkOff=L.find(l=>l.corpus.startsWith("원본")&&!l.filter);
+    document.getElementById("take").innerHTML=[
+      `<b>카드로 나누는 것 자체가 효과적입니다.</b> 필터 없이 비교해도 카드는 Hit@3 ${pct(B.hit3)}로, 글자 수 방식(최대 ${pct(bestOff)})보다 높습니다.`,
+      `<b>필터를 켜면 카드 방식이 크게 오릅니다.</b> Hit@1이 ${gp(A,B,"hit1")}%p, Hit@3이 ${gp(A,B,"hit3")}%p 올랐습니다. 글자 수 방식은 오른 폭이 작거나 들쭉날쭉합니다.`,
+      `<b>머리말 "[종류] 방 이름"의 영향은 엇갈립니다.</b> 있으면 Hit@3은 ${gp(A,c1,"hit3")}%p 높지만, Hit@1은 ${Math.abs(gp(c1,A,"hit1"))}%p 낮습니다. 결론을 내리지 않았습니다.`,
+      `<b>청크 크기(200 대 500)와 겹침은 일정한 규칙이 없었습니다.</b> 이쪽도 결론을 내리지 않았습니다.`,
+      `<b>원본 파일은 정답을 비슷하게 찾지만 스포 정보도 함께 가져옵니다.</b> 필터를 켜도 상위 3개 중 하나라도 GM 내용이 섞인 질문이 ${D.spoil["원본"]["필터있음"].k3["스포 질문"]}/${D.spoil.n}개(${pct(D.spoil["원본"]["필터있음"].k3["스포 질문"]/D.spoil.n)})였고, 정제한 카드는 0개입니다.`
+    ].map(t=>`<li>${t}</li>`).join("");
+  })();
+
+  const cols=["hit1","hit3","mrr"],mx={}; cols.forEach(k=>mx[k]=Math.max(...R.map(r=>r[k])));
+  document.getElementById("tbl").innerHTML=`<tr><th>방식</th><th>필터</th><th>청크 수</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th></tr>`+
+    order.flatMap(m=>[false,true].map(fl=>get(m,fl))).filter(Boolean).map(r=>
+     `<tr class="${r.method.startsWith('카드')?'cardrow':''}"><td>${r.method}</td><td>${r.filter?'있음':'없음'}</td><td class="n">${r.chunks}</td>`+
+     cols.map(k=>`<td class="n ${Math.abs(r[k]-mx[k])<1e-9?'best':''}">${f2(r[k])}</td>`).join("")+`</tr>`).join("");
+})();
+
+
+/* ---------- 120문제 구성 / 원본 vs 정제 ---------- */
+(function(){
+  const pct1=v=>(v*100).toFixed(1)+"%", f3=v=>v.toFixed(3);
+  const S=D.subsets, key="카드(기준)|on", keyoff="카드(기준)|off";
+  const order=[["전체 120","전체 120"],["기존 40 (팀 작성)","기존 40 (팀 작성)"],["나머지 80 (기존5 + Claude 75)","기존 5 + Claude 75"],["Claude 작성 75","Claude 작성 75만"]];
+  document.getElementById("tbl-sub").innerHTML=`<tr><th>문제 묶음</th><th>문제 수</th><th>필터</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th></tr>`+
+    order.flatMap(([k,lab])=>[[false,S[keyoff][k]],[true,S[key][k]]].map(([fl,r],i)=>
+      `<tr class="${i? 'cardrow':''}"><td>${i?"":lab}</td><td class="n">${i?"":r.n}</td><td>${fl?"있음":"없음"}</td><td class="n">${f3(r.hit1)}</td><td class="n">${f3(r.hit3)}</td><td class="n">${f3(r.mrr)}</td></tr>`)).join("");
+
+  const SP=D.spoil, N=SP.n, all=D.search.concat(D.raw);
+  const rowsA=[["정제 카드 (현재 방식)","카드(기준)",false,SP["정제"]["필터없음"]],["정제 카드 (현재 방식)","카드(기준)",true,SP["정제"]["필터있음"]],
+               ["원본 scenario.jsonl","원본 scenario.jsonl",false,SP["원본"]["필터없음"]],["원본 scenario.jsonl","원본 scenario.jsonl",true,SP["원본"]["필터있음"]]];
+  document.getElementById("tbl-raw").innerHTML=`<tr><th>검색 대상</th><th>카드 수</th><th>필터</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th><th>상위 3개에 스포가<br>섞인 질문</th></tr>`+
+    rowsA.map(([lab,m,fl,sp],i)=>{const r=all.find(x=>x.method===m&&x.filter===fl), s3=sp.k3["스포 질문"];
+      return `<tr class="${lab.startsWith('정제')?'cardrow':''}"><td>${i%2?"":lab}</td><td class="n">${i%2?"":r.chunks}</td><td>${fl?"있음":"없음"}</td><td class="n">${f3(r.hit1)}</td><td class="n">${f3(r.hit3)}</td><td class="n">${f3(r.mrr)}</td><td class="n"><b>${s3}</b> / ${N} (${pct1(s3/N)})</td></tr>`;}).join("");
+
+  const cols=[["원본 · 필터 없음",SP["원본"]["필터없음"]],["원본 · 필터 있음",SP["원본"]["필터있음"]],["정제 · 필터 없음",SP["정제"]["필터없음"]],["정제 · 필터 있음",SP["정제"]["필터있음"]]];
+  document.getElementById("tbl-spoil").innerHTML=`<tr><th>가져오는 카드 수</th>${cols.map(c=>`<th>${c[0]}</th>`).join("")}</tr>`+
+    [["상위 1개 (가장 먼저 보이는 카드)","k1"],["상위 2개 (서술 모델에 넘기는 수)","k2"],["상위 3개 (검색 기본값)","k3"]].map(([lab,k])=>
+      `<tr><td>${lab}</td>${cols.map(c=>{const v=c[1][k]["스포 질문"];return `<td class="n"><b>${v}</b> / ${N} (${pct1(v/N)})</td>`;}).join("")}</tr>`).join("");
+
+  const T3=SP["원본"]["필터있음"].k3["유형별 질문"], ex=SP["원본"]["필터있음_추가"];
+  document.getElementById("tbl-cat").innerHTML=`<tr><th>원본 · 필터 있음 · 상위 3개 안에 있었던 것</th><th>질문 수</th><th>비율</th></tr>`+
+    [["판정·몬스터 카드 (DC, HP, CR, 약점·전술)","판정·몬스터 카드"],["비밀 카드 (수도원·그림자의 정체 등)","비밀 카드"],["공개 카드에 딸려온 GM 문장 (예: 지혜(통찰) DC 13)","공개 카드 속 GM 문장"]].map(([lab,k])=>
+      `<tr><td>${lab}</td><td class="n"><b>${T3[k]||0}</b> / ${N}</td><td class="n">${pct1((T3[k]||0)/N)}</td></tr>`).join("")+
+    `<tr><td>1등으로 보이는 카드가 스포인 질문</td><td class="n"><b>${ex["1등이 스포"]}</b> / ${N}</td><td class="n">${pct1(ex["1등이 스포"]/N)}</td></tr>`+
+    `<tr><td>정답 카드보다 위에 스포 카드가 있는 질문</td><td class="n"><b>${ex["정답보다 위에 스포 카드"]}</b> / ${N}</td><td class="n">${pct1(ex["정답보다 위에 스포 카드"]/N)}</td></tr>`;
+  const exs=D.leak_examples;
+  document.getElementById("leak-ex").innerHTML=exs.map(e=>`<li>장면 ${e.scene} · "${e.q}" → ${e.rank}번째로 <b>${e.종류}</b> <code>${e.id}</code><br><span style="color:var(--ink2)">${e.내용}…</span></li>`).join("");
+})();
+
+/*__EXTRA_JS__*/
+
+</script>
+</body>
+</html>

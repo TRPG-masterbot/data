@@ -1,0 +1,729 @@
+﻿record_type,dataset_version,model,sample_id,query,expected,difficulty,predicted,correct,latency_ms,intent,accuracy_pct,precision_pct,recall_pct,f1_pct,mean_latency_ms,p95_latency_ms,max_latency_ms,accuracy_change_pp,f1_change_pp,source_file
+model_summary,old,Regex,,,,,,,,,28.000000000000004,84.34782608695653,27.999999999999996,21.53773762469415,0.14575741991393443,0.07119684946701453,3.1467499993595993,,,generalization_comparison(1).csv
+model_summary,new,Regex,,,,,,,,,24.0,64.16666666666667,24.0,14.34243917002538,0.10302586004399927,0.07897925020188268,3.8227650002227165,-4.0000000000000036,-7.1952984546687695,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+model_summary,old,Keyword,,,,,,,,,37.0,74.01709401709402,37.0,35.01384001876613,0.06581496002581844,0.040965550169858034,4.058849999637459,,,generalization_comparison(1).csv
+model_summary,new,Keyword,,,,,,,,,36.0,78.21138211382113,36.0,33.881041379762614,0.045575969970741426,0.03500080010780948,2.12838900006318,-1.0,-1.1327986390035178,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+model_summary,old,Vector,,,,,,,,,62.0,68.55536324501841,62.0,60.24539523411704,80.72786523004652,160.59962655072013,224.65904999990016,,,generalization_comparison(1).csv
+model_summary,new,Vector,,,,,,,,,61.0,67.66666666666666,61.0,61.237878787878785,57.63017421997574,109.52027799944517,176.94039900015923,-1.0,0.992483553761744,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+model_summary,old,Hybrid V1,,,,,,,,,63.0,69.28320802005014,63.0,61.0354862251414,74.9231433100249,144.78981189972728,271.0027640005137,,,generalization_comparison(1).csv
+model_summary,new,Hybrid V1,,,,,,,,,62.0,69.31075268817204,62.0,61.805109922756984,52.64653335002549,118.12945529936765,179.1786650001086,-1.0,0.7696236976155859,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+model_summary,old,Hybrid + Keyword,,,,,,,,,70.0,75.52554112554112,70.0,69.67860223268192,74.47696939999332,146.8768158503735,194.15785199998936,,,generalization_comparison(1).csv
+model_summary,new,Hybrid + Keyword,,,,,,,,,63.0,69.63333333333334,63.000000000000014,62.900619094167475,50.94606167997881,121.89610009982061,192.89087700053642,-7.0,-6.7779831385144504,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+model_summary,old,Hybrid + Keyword + Vector,,,,,,,,,79.0,82.32517482517481,79.0,78.93259431432146,63.691021860004184,119.73991329973614,171.335087999978,,,generalization_comparison(1).csv
+model_summary,new,Hybrid + Keyword + Vector,,,,,,,,,73.0,75.06110556110556,73.0,73.19575546404813,42.74743482001213,99.19156629998722,125.50279800052522,-6.0,-5.73683885027333,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+model_summary,old,Hybrid V2,,,,,,,,,84.0,85.24224021592441,84.00000000000001,83.64335664335665,65.2677078999568,130.47218225015055,182.20901799941203,,,generalization_comparison(1).csv
+model_summary,new,Hybrid V2,,,,,,,,,79.0,79.24907377138499,79.0,78.79852233227162,44.28767705994687,98.89415359975828,144.90701700015052,-5.0,-4.844834311085037,generalization_comparison(1).csv; benchmark_summary_new(1).csv
+intent_summary,new,Regex,,,,,,,,rule_question,,100.0,10.0,18.181818181818183,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Regex,,,,,,,,scenario_question,,20.833333333333336,100.0,34.48275862068966,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Keyword,,,,,,,,rule_question,,100.0,15.0,26.08695652173913,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Keyword,,,,,,,,scenario_question,,24.390243902439025,100.0,39.21568627450981,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Vector,,,,,,,,rule_question,,75.0,45.0,56.25,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Vector,,,,,,,,scenario_question,,100.0,50.0,66.66666666666666,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid V1,,,,,,,,rule_question,,80.0,40.0,53.333333333333336,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid V1,,,,,,,,scenario_question,,100.0,50.0,66.66666666666666,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid + Keyword,,,,,,,,rule_question,,80.0,40.0,53.333333333333336,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid + Keyword,,,,,,,,scenario_question,,100.0,55.00000000000001,70.96774193548387,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid + Keyword + Vector,,,,,,,,rule_question,,92.3076923076923,60.0,72.72727272727273,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid + Keyword + Vector,,,,,,,,scenario_question,,85.0,85.0,85.0,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid V2,,,,,,,,rule_question,,93.75,75.0,83.33333333333334,,,,,,target_intent_metrics_new(1).csv
+intent_summary,new,Hybrid V2,,,,,,,,scenario_question,,86.95652173913044,100.0,93.02325581395348,,,,,,target_intent_metrics_new(1).csv
+evaluation,new,Regex,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,scenario_question,0,0.04961599915986881,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,rule_question,1,0.026804000299307518,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,rule_question,1,45.752189999802795,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,rule_question,1,23.199737999675563,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,rule_question,1,28.937347000464797,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,rule_question,1,20.8544469996923,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q001,죽음 내성 굴림의 성공 기준을 알려줘,rule_question,Easy,rule_question,1,21.703381999941485,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,0.021762999494967517,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,0.031069000215211418,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,46.97905800003355,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,45.5548859999908,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,51.3827360000505,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,38.0876850003915,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q002,주문 집중에 관한 규칙이 뭐야?,rule_question,Easy,rule_question,1,46.78261499975633,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,scenario_question,0,0.054339000598702114,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,scenario_question,0,0.022833000002719928,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,rule_question,1,55.382389000442345,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,rule_question,1,74.72039500044048,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,rule_question,1,42.04846600077872,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,rule_question,1,46.91647600066062,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q003,장비의 무게 제한은 어떻게 계산해?,rule_question,Easy,rule_question,1,62.35340300008829,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,0.029984999855514616,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,0.035168000067642424,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,109.74519999945187,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,44.645099000263144,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,51.71844800042891,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,53.51851599971269,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q004,짧은 휴식의 회복 규칙을 설명해 줘,rule_question,Easy,rule_question,1,45.40484599965566,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,scenario_question,0,0.053298000239010435,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,combat_action,0,0.028376000045682304,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,rule_question,1,54.76454800009378,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,combat_action,0,46.65682899940293,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,combat_action,0,51.96073199931561,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,combat_action,0,42.44830100014951,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q005,맨손 공격의 피해량은 어떻게 정해져?,rule_question,Easy,combat_action,0,37.89953100022103,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,scenario_question,0,0.04871700002695434,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,scenario_question,0,0.023780999981681816,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,combat_action,0,56.32672499996261,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,combat_action,0,62.47057499967923,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,combat_action,0,69.57748600052582,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,combat_action,0,56.20603400075197,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q006,두 무기를 동시에 장착하면 불이익이 있나?,rule_question,Normal,rule_question,1,35.80795499965461,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,scenario_question,0,0.046393999582505785,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,scenario_question,0,0.024933000531746075,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,combat_action,0,50.01061099937942,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,combat_action,0,41.916542000763,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,combat_action,0,35.52855899943097,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,rule_question,1,39.1508699995029,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q007,수면 마법에 걸리면 다음 차례를 건너뛰어?,rule_question,Normal,rule_question,1,46.10344000047917,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,scenario_question,0,0.0548230000276817,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,scenario_question,0,0.028067000130249653,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,mixed_action,0,54.32863800069754,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,mixed_action,0,53.39603499942314,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,mixed_action,0,55.04416200074047,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,rule_question,1,44.03404300046532,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q008,넘어진 상태에서 일어나려면 이동력을 얼마나 써?,rule_question,Normal,rule_question,1,47.57744600010483,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,scenario_question,0,0.05382300059864065,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,combat_action,0,0.03050499981327448,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,combat_action,0,57.41207899973233,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,combat_action,0,53.61985200033814,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,combat_action,0,44.237999999495514,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,combat_action,0,47.14494699965144,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q009,시전 시간이 긴 마법은 전투 중에도 쓸 수 있어?,rule_question,Normal,combat_action,0,54.15084800006298,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,scenario_question,0,0.06863199996587355,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,scenario_question,0,0.028790000214939937,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,rule_question,1,64.42076100029226,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,rule_question,1,43.596114000138186,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,rule_question,1,42.24538200014649,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,rule_question,1,40.02760800085525,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q010,독 저항이 있으면 받는 피해가 줄어드는 거야?,rule_question,Normal,rule_question,1,77.09723300013138,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,scenario_question,0,0.051498000175342895,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,scenario_question,0,0.02667299941094825,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,world_action,0,71.8142119994809,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,world_action,0,49.953005999668676,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,world_action,0,46.685762999914004,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,rule_question,1,46.36578499957977,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q011,동료에게 물건을 건네는 것도 행동에 포함돼?,rule_question,Normal,rule_question,1,41.473268999652646,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,scenario_question,0,0.05155300004844321,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,scenario_question,0,0.02470900017215172,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,mixed_action,0,79.5363939996605,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,mixed_action,0,57.97073899975658,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,mixed_action,0,48.78646699944511,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,mixed_action,0,49.15993600025104,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q012,사용하지 않은 이동력을 다음 차례에 쓸 수 있어?,rule_question,Normal,rule_question,1,41.6701659996761,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,scenario_question,0,0.05960399994364707,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,scenario_question,0,0.024418000066361856,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,rule_question,1,80.62839099966368,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,rule_question,1,47.720958000354585,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,rule_question,1,51.231204999567126,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,rule_question,1,49.040837000575266,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q013,내가 던진 돌에 적이 맞으면 어떤 수치를 적용하지,rule_question,Hard,rule_question,1,44.8195629996917,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,scenario_question,0,0.06491000021924265,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,scenario_question,0,0.027679000595526304,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,combat_action,0,48.81724300048518,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,combat_action,0,55.84640599954582,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,combat_action,0,78.53648299987981,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,combat_action,0,59.294444000443036,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q014,몸집이 큰 상대에게도 같은 방식이 통하는 건가,rule_question,Hard,combat_action,0,60.19527799981006,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,scenario_question,0,0.04970400004822295,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,scenario_question,0,0.024490999749104958,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,rule_question,1,100.47792000023037,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,rule_question,1,82.9799909997746,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,rule_question,1,90.10017700074968,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,rule_question,1,35.735897999984445,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q015,주문을 외우다가 입을 막히면 그 주문은 사라져?,rule_question,Hard,rule_question,1,30.682353000884177,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,scenario_question,0,0.04983999951946316,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,scenario_question,0,0.026338999305153266,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,combat_action,0,31.24367800046457,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,combat_action,0,25.82901200003107,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,combat_action,0,21.399967000434117,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,combat_action,0,26.53052400000888,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q016,불에 타고 있는 적을 물에 넣으면 추가 효과가 생기나,rule_question,Hard,combat_action,0,49.04912499932834,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,scenario_question,0,0.06176900024001952,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,scenario_question,0,0.02301400036230916,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,rule_question,1,41.19859699949302,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,rule_question,1,21.108134999849426,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,rule_question,1,26.340153999626637,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,rule_question,1,26.48515700002463,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q017,시야 밖에 있는 상대를 대상으로 지정해도 됨?,rule_question,Hard,rule_question,1,51.133730000401556,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,scenario_question,0,0.04685800013248809,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,scenario_question,0,0.0203139998120605,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,mixed_action,0,68.90524799928244,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,mixed_action,0,86.18735799973365,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,mixed_action,0,61.43758600046567,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,mixed_action,0,43.45106199980364,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q018,상대가 나보다 먼저 움직였는데 내가 끼어들 여지는 없나,rule_question,Hard,mixed_action,0,62.52330400002393,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,scenario_question,0,0.047419000111403875,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,scenario_question,0,2.12838900006318,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,combat_action,0,63.39995799953613,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,combat_action,0,67.95537500056525,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,combat_action,0,50.8754599995882,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,combat_action,0,43.09577200001513,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q019,갑옷을 벗지 않은 채 밤을 보내도 제대로 회복되는지 궁금해,rule_question,Hard,rule_question,1,56.84108399964316,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,scenario_question,0,0.051819999498547986,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,scenario_question,0,0.026087999685842078,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,mixed_action,0,87.61921600034839,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,mixed_action,0,57.103482999991684,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,mixed_action,0,78.18042800045077,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,rule_question,1,49.28233899954648,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q020,실패한 굴림에 동료의 도움을 나중에 적용할 수 있나,rule_question,Hard,rule_question,1,43.15189499993721,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,0.03933600055461284,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,0.02633099938975647,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,72.17610499992588,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,74.02148700020916,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,60.350615000061225,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,50.100526999813155,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q021,트롤의 몸통을 공격한다,combat_action,Easy,combat_action,1,19.52118499957578,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,scenario_question,0,0.04579799951898167,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,combat_action,1,0.02700000004551839,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,combat_action,1,75.5899750001845,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,combat_action,1,90.60849000070448,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,combat_action,1,73.30316700063122,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,combat_action,1,26.36119399994641,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q022,좀비에게 성스러운 마법을 시전한다,combat_action,Easy,combat_action,1,30.583961000047566,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q023,날아오는 창을 회피한다,combat_action,Easy,scenario_question,0,0.05716499981645029,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q023,날아오는 창을 회피한다,combat_action,Easy,combat_action,1,0.02979300006700214,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q023,날아오는 창을 회피한다,combat_action,Easy,combat_action,1,108.34022800008825,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q023,날아오는 창을 회피한다,combat_action,Easy,combat_action,1,117.3502349993214,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q023,날아오는 창을 회피한다,combat_action,Easy,combat_action,1,77.74676500048372,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q023,날아오는 창을 회피한다,combat_action,Easy,combat_action,1,53.06192799980636,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q023,날아오는 창을 회피한다,combat_action,Easy,combat_action,1,78.213974999926,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q024,적군에게 단검을 투척한다,combat_action,Easy,scenario_question,0,0.05029700059822062,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q024,적군에게 단검을 투척한다,combat_action,Easy,scenario_question,0,0.024099000256683212,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q024,적군에게 단검을 투척한다,combat_action,Easy,combat_action,1,69.19948700033274,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q024,적군에게 단검을 투척한다,combat_action,Easy,combat_action,1,80.79320900014864,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q024,적군에게 단검을 투척한다,combat_action,Easy,combat_action,1,37.64828499970463,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q024,적군에게 단검을 투척한다,combat_action,Easy,combat_action,1,37.73182500026451,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q024,적군에게 단검을 투척한다,combat_action,Easy,combat_action,1,38.17603699917527,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,scenario_question,0,0.04715900013252394,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,combat_action,1,0.02738900002441369,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,combat_action,1,96.02529099993262,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,combat_action,1,101.65413100003207,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,combat_action,1,71.95190699985687,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,combat_action,1,52.541619000294304,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q025,방패를 들어 적의 타격을 방어한다,combat_action,Easy,combat_action,1,38.394430999687756,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,scenario_question,0,0.05052300002716947,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,scenario_question,0,0.026947000151267275,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,mixed_action,0,54.90652699972998,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,mixed_action,0,59.94858300073247,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,mixed_action,0,65.95471000036923,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,mixed_action,0,37.73170000022219,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q026,철퇴를 들어 해골의 가슴을 내리찍을게,combat_action,Normal,mixed_action,0,42.12803299924417,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,scenario_question,0,0.04716500006907154,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,scenario_question,0,0.0229560000661877,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,combat_action,1,78.30043000012665,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,combat_action,1,50.28031199981342,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,combat_action,1,42.95493199970224,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,mixed_action,0,61.45645699962188,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q027,다가오는 늑대에게 얼음 창을 날린다,combat_action,Normal,mixed_action,0,54.48246800006018,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,scenario_question,0,0.05297499956213869,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,scenario_question,0,0.024553999537602067,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,combat_action,1,57.2313890006626,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,combat_action,1,48.00849200000812,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,combat_action,1,46.943112000008114,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,combat_action,1,50.796916999388486,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q028,적 기사의 투구를 망치로 부순다,combat_action,Normal,combat_action,1,50.10160399979213,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,scenario_question,0,0.04790599996340461,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,scenario_question,0,0.024171000404749066,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,combat_action,1,48.04658900047798,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,combat_action,1,49.34594099995593,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,combat_action,1,61.23711300006107,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,combat_action,1,77.76797899987287,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q029,투석구로 적의 머리를 맞혀볼래,combat_action,Normal,combat_action,1,49.348024999744666,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,scenario_question,0,0.048179999794228934,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,scenario_question,0,0.02471999960107496,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,combat_action,1,50.2784629998132,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,combat_action,1,88.5216289998425,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,combat_action,1,28.506698999990476,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,combat_action,1,30.066383000303176,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q030,괴물이 뻗은 팔을 검으로 잘라낸다,combat_action,Normal,combat_action,1,58.95310599953518,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,scenario_question,0,0.0608750005994807,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,scenario_question,0,0.029051999263174366,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,mixed_action,0,68.44449200070812,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,mixed_action,0,52.295003000836005,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,mixed_action,0,89.19882000009238,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,mixed_action,0,68.84187000014208,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q031,뒤에 있는 궁수를 향해 창을 던진다,combat_action,Normal,mixed_action,0,86.3453820002178,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,scenario_question,0,3.8227650002227165,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,scenario_question,0,0.026509999770496506,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,combat_action,1,109.50843999944482,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,combat_action,1,93.96120600013091,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,combat_action,1,76.95676499952242,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,combat_action,1,75.27162600035808,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q032,내게 달려드는 적에게 발차기를 한다,combat_action,Normal,combat_action,1,98.78477799975371,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,scenario_question,0,0.07888700019975659,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,scenario_question,0,0.038748999941162765,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,world_action,0,176.94039900015923,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,world_action,0,143.69342500049243,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,world_action,0,142.43259799968655,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,scenario_question,0,110.64154200084886,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q033,저놈에게 뜨거운 맛을 보여주겠어,combat_action,Hard,scenario_question,0,101.36086199963756,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,scenario_question,0,0.07092600026226137,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,scenario_question,0,0.028125999961048365,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,combat_action,1,88.86685500056046,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,combat_action,1,95.21336300076655,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,combat_action,1,105.0661310000578,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,mixed_action,0,98.5889359999419,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q034,내 칼끝이 녀석의 심장을 향하게 한다,combat_action,Hard,mixed_action,0,133.3539170000222,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,scenario_question,0,0.05096299992146669,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,scenario_question,0,0.024465999558742624,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,mixed_action,0,113.8621410000269,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,mixed_action,0,89.08290199997282,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,mixed_action,0,88.18528899973899,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,combat_action,1,48.361032000684645,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q035,놈의 턱에 무릎을 꽂아 넣을게,combat_action,Hard,combat_action,1,63.11867299973528,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,scenario_question,0,0.0493159996040049,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,scenario_question,0,0.023397999939334113,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,combat_action,1,70.30444600059127,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,combat_action,1,85.15919300043606,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,combat_action,1,95.42617999977665,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,mixed_action,0,75.88485199994466,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q036,저 해골을 뼛조각으로 만들어 버리자,combat_action,Hard,mixed_action,0,95.5691230001321,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,scenario_question,0,0.0649089997750707,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,scenario_question,0,0.02281300021422794,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,world_action,0,94.68614300021727,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,world_action,0,100.47071900044102,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,world_action,0,99.87990599984187,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,world_action,0,81.93482299975585,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q037,상대가 내지른 주먹을 흘려보낸다,combat_action,Hard,world_action,0,100.97228999984509,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,scenario_question,0,0.0497859991810401,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,scenario_question,0,0.024712000595172867,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,mixed_action,0,87.48557800026902,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,mixed_action,0,74.90606299961655,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,mixed_action,0,164.1752710002038,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,combat_action,1,125.50279800052522,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q038,괴물의 눈을 노려 돌을 날릴래,combat_action,Hard,combat_action,1,144.90701700015052,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,scenario_question,0,0.049092000153905246,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,scenario_question,0,0.022199000341061037,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,world_action,0,170.55592399992747,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,world_action,0,179.1786650001086,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,world_action,0,192.89087700053642,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,world_action,0,113.8562849992013,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q039,저 녀석에게 번개를 먹여주지,combat_action,Hard,world_action,0,85.65224300036789,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,scenario_question,0,0.05150300057721324,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,scenario_question,0,0.023352999960479792,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,combat_action,1,79.54450999932305,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,combat_action,1,113.4123379997618,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,combat_action,1,118.87629400007427,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,combat_action,1,110.68726899975445,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q040,철퇴로 놈의 방패째 부숴버릴게,combat_action,Hard,combat_action,1,128.8399990007747,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q041,사제에게 말을 걸어본다,world_action,Easy,scenario_question,0,0.04907500078843441,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q041,사제에게 말을 걸어본다,world_action,Easy,world_action,1,0.027258000045549124,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q041,사제에게 말을 걸어본다,world_action,Easy,world_action,1,95.31967699967936,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q041,사제에게 말을 걸어본다,world_action,Easy,world_action,1,165.23413000049914,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q041,사제에게 말을 걸어본다,world_action,Easy,world_action,1,121.78108799980691,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q041,사제에게 말을 걸어본다,world_action,Easy,world_action,1,85.53565300007904,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q041,사제에게 말을 걸어본다,world_action,Easy,world_action,1,93.68327100037277,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q042,약초상에게 약초를 판매한다,world_action,Easy,scenario_question,0,0.052131999837001786,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q042,약초상에게 약초를 판매한다,world_action,Easy,world_action,1,0.025815000299189705,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q042,약초상에게 약초를 판매한다,world_action,Easy,world_action,1,84.12070099984703,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q042,약초상에게 약초를 판매한다,world_action,Easy,world_action,1,52.177290999679826,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q042,약초상에게 약초를 판매한다,world_action,Easy,world_action,1,43.8175509998473,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q042,약초상에게 약초를 판매한다,world_action,Easy,world_action,1,41.16687199984881,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q042,약초상에게 약초를 판매한다,world_action,Easy,world_action,1,41.06021999996301,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,scenario_question,0,0.05385199983720668,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,world_action,1,0.026429999707033858,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,rule_question,0,58.98841599992011,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,world_action,1,73.28558599965618,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,world_action,1,53.18899700068869,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,world_action,1,89.71759799987922,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q043,마부에게 이동 비용을 질문한다,world_action,Easy,world_action,1,63.049118999515485,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q044,길드원에게 인사를 건넨다,world_action,Easy,scenario_question,0,0.053484000090975314,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q044,길드원에게 인사를 건넨다,world_action,Easy,world_action,1,0.02852299985534046,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q044,길드원에게 인사를 건넨다,world_action,Easy,world_action,1,75.1132929999585,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q044,길드원에게 인사를 건넨다,world_action,Easy,world_action,1,72.7061669995237,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q044,길드원에게 인사를 건넨다,world_action,Easy,world_action,1,70.7553829997778,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q044,길드원에게 인사를 건넨다,world_action,Easy,world_action,1,37.550712999291136,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q044,길드원에게 인사를 건넨다,world_action,Easy,world_action,1,49.12586200043734,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q045,여행자와 물자를 교환한다,world_action,Easy,scenario_question,0,0.05100599992147181,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q045,여행자와 물자를 교환한다,world_action,Easy,world_action,1,0.02711300021474017,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q045,여행자와 물자를 교환한다,world_action,Easy,world_action,1,88.36477199929504,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q045,여행자와 물자를 교환한다,world_action,Easy,world_action,1,23.984086000382376,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q045,여행자와 물자를 교환한다,world_action,Easy,world_action,1,33.42225800042797,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q045,여행자와 물자를 교환한다,world_action,Easy,world_action,1,23.570905000269704,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q045,여행자와 물자를 교환한다,world_action,Easy,world_action,1,21.81596799982799,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,scenario_question,0,0.08073200024227845,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,scenario_question,0,0.022604000150749926,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,world_action,1,41.669088000162446,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,world_action,1,48.86934600017412,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,world_action,1,40.54580000047281,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,world_action,1,21.029710000220803,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q046,촌장에게 오늘 밤 머물 곳을 마련해 달라고 한다,world_action,Normal,world_action,1,32.91241399983846,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,scenario_question,0,0.05857900032424368,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,scenario_question,0,0.021474999812198803,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,world_action,1,55.296317000284034,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,world_action,1,26.24040899991087,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,world_action,1,35.863754999809316,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,world_action,1,28.976415999750316,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q047,악사에게 노래 한 곡을 요청한다,world_action,Normal,world_action,1,20.41690100031701,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,scenario_question,0,0.044082999920647126,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,scenario_question,0,0.022337999325827695,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,world_action,1,66.24178399943048,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,world_action,1,72.5774669999737,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,world_action,1,28.337800999906904,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,world_action,1,23.578789000566758,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q048,약초상에게 남은 돈을 보여주고 물건을 고른다,world_action,Normal,world_action,1,55.73483599982865,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,scenario_question,0,0.04944400006934302,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,scenario_question,0,0.023601000066264533,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,world_action,1,47.76545000004262,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,world_action,1,33.65314500024397,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,world_action,1,47.78402100055246,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,world_action,1,29.331859999729204,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q049,마차 주인에게 우리 일행을 태워 달라고 한다,world_action,Normal,world_action,1,26.5164749998803,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,scenario_question,0,0.04570300006889738,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,scenario_question,0,0.023005999537417665,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,world_action,1,61.43690399949264,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,world_action,1,30.6643139992957,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,world_action,1,27.07019100034813,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,world_action,1,18.88965000034659,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q050,사제에게 감사의 뜻으로 금화를 건넨다,world_action,Normal,world_action,1,21.70726199983619,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,scenario_question,0,1.215270000102464,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,scenario_question,0,0.026976000299328007,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,world_action,1,35.10007400018367,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,world_action,1,37.5724679997802,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,world_action,1,47.91343600027176,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,world_action,1,41.263506000177586,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q051,길드 접수원에게 새로운 의뢰를 받고 싶다고 말한다,world_action,Normal,world_action,1,20.470552999540814,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,scenario_question,0,0.04605000049195951,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,scenario_question,0,0.03960600042773876,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,mixed_action,0,22.055733999877702,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,mixed_action,0,22.482739000224683,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,mixed_action,0,22.449916999903508,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,scenario_question,0,24.190570000428124,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q052,동료에게 다음 여행 계획을 제안한다,world_action,Normal,scenario_question,0,18.28426500014757,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,scenario_question,0,0.04803299998457078,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,scenario_question,0,0.021038999875599984,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,mixed_action,0,25.02240499961772,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,mixed_action,0,19.347583999660856,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,mixed_action,0,18.233816999781993,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,world_action,1,18.04997799990815,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q053,"주인장, 이 방을 내일까지 쓰겠소",world_action,Hard,world_action,1,19.31919300022855,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,scenario_question,0,0.043653000830090605,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,scenario_question,0,0.020622999727493152,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,world_action,1,22.776553000767308,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,world_action,1,19.85830600006011,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,world_action,1,20.66919200024131,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,world_action,1,36.28173500055709,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q054,이 은화 다섯 닢으로 빵 세 개를 주시오,world_action,Hard,world_action,1,22.834207999949285,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,scenario_question,0,0.03994599956058664,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,scenario_question,0,0.019965000319643877,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,mixed_action,0,31.14383699994505,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,mixed_action,0,44.2710570005147,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,mixed_action,0,39.41562199997861,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,world_action,1,24.82228799999575,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q055,그대와 한 잔 나누고 싶군,world_action,Hard,world_action,1,53.07287899995572,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,scenario_question,0,0.05787800000689458,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,scenario_question,0,0.02513799972803099,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,combat_action,0,47.865520999948785,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,combat_action,0,26.07313200041972,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,combat_action,0,22.39447600004496,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,scenario_question,0,25.617738000619283,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q056,"마부 양반, 북쪽까지 태워줄 수 있겠소?",world_action,Hard,scenario_question,0,29.783975999635004,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,scenario_question,0,0.04188999992038589,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,scenario_question,0,0.02025199955824064,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,world_action,1,31.646632999581925,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,world_action,1,58.050762000675604,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,world_action,1,45.483197000066866,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,world_action,1,32.93551400020078,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q057,노점 주인 앞에 금화 두 개를 내민다,world_action,Hard,world_action,1,22.415333000026294,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,scenario_question,0,0.04556800013233442,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,scenario_question,0,0.022573999558517244,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,world_action,1,46.43235899948195,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,world_action,1,27.83537499999511,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,world_action,1,38.89911199985363,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,world_action,1,19.46872899952723,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q058,길드 접수원에게 가입 신청서를 제출한다,world_action,Hard,world_action,1,24.247495999588864,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,scenario_question,0,0.08452099973510485,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,scenario_question,0,0.022369999896909576,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,world_action,1,28.758532999745512,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,world_action,1,46.25884600045538,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,world_action,1,49.36288200042327,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,combat_action,0,49.77433600015502,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q059,동료에게 기념품으로 반지를 선물한다,world_action,Hard,combat_action,0,49.11991999961174,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,scenario_question,0,0.038937000681471545,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,scenario_question,0,0.019329000679135788,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,world_action,1,64.57635199967626,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,world_action,1,83.67051899949729,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,world_action,1,59.20040899945889,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,world_action,1,64.16385700049432,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q060,마을 아이에게 우리 일행의 모험담을 들려준다,world_action,Hard,world_action,1,52.618689999690105,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,scenario_question,0,0.04112700025871163,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,mixed_action,1,0.021814999854541384,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,mixed_action,1,31.829685000047903,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,mixed_action,1,49.66670100020565,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,mixed_action,1,76.93919599932997,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,mixed_action,1,58.27867099924333,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q061,지붕 위로 올라가기 위해 등반을 시도한다,mixed_action,Easy,mixed_action,1,29.93180100020254,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,mixed_action,1,0.07147300038923277,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,mixed_action,1,0.029071999961161055,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,combat_action,0,63.393780999831506,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,mixed_action,1,25.753294999958598,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,mixed_action,1,31.996652000088943,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,mixed_action,1,29.416620999654697,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q062,적의 시야를 피해 은신한다,mixed_action,Easy,mixed_action,1,26.64264099985303,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,scenario_question,0,0.04981100028089713,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,scenario_question,0,0.021333999939088244,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,mixed_action,1,30.75229699970805,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,mixed_action,1,55.030866999914,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,mixed_action,1,31.839160999879823,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,mixed_action,1,20.148992999565962,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q063,서랍에 숨겨진 물건을 조사한다,mixed_action,Easy,mixed_action,1,19.42992000022059,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,scenario_question,0,0.03896500038536033,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,mixed_action,1,0.021025000023655593,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,mixed_action,1,24.34065899979032,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,mixed_action,1,27.75348200066219,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,mixed_action,1,27.377980999517604,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,mixed_action,1,29.77199399992969,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q064,동료에게 응급처치를 실시한다,mixed_action,Easy,mixed_action,1,21.150046000002476,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,scenario_question,0,0.042642000153136905,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,mixed_action,1,0.021924000066064764,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,mixed_action,1,42.776049000167404,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,mixed_action,1,30.95686999949976,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,mixed_action,1,37.48418800023501,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,mixed_action,1,36.209616000633105,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q065,숲속에서 사라진 짐승의 흔적을 추적한다,mixed_action,Easy,mixed_action,1,21.59975500035216,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,scenario_question,0,0.040612000702822115,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,scenario_question,0,0.019576999875425827,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,mixed_action,1,28.227955999682308,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,mixed_action,1,21.186401999329973,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,mixed_action,1,26.191283999651205,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,mixed_action,1,19.51652999923681,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q066,밧줄을 이용해 깊은 구덩이를 건너간다,mixed_action,Normal,mixed_action,1,18.73226599946065,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,scenario_question,0,0.037288999919837806,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,scenario_question,0,0.0162070000442327,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,mixed_action,1,40.108631000293826,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,mixed_action,1,46.470586999930674,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,mixed_action,1,20.227865999913774,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,mixed_action,1,20.510246999947412,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q067,문틈으로 새어 나오는 빛을 자세히 살핀다,mixed_action,Normal,mixed_action,1,19.298754000374174,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,scenario_question,0,0.034360999961791094,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,scenario_question,0,0.017993999790633097,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,world_action,0,34.40659899933962,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,world_action,0,21.730724000008195,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,world_action,0,31.259667999620433,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,world_action,0,22.558253000170225,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q068,상자의 경첩을 도구로 분리해 본다,mixed_action,Normal,world_action,0,22.025775000656722,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,scenario_question,0,0.04246700063958997,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,scenario_question,0,0.0211710002986365,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,mixed_action,1,23.138268000366224,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,mixed_action,1,29.950082999675942,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,mixed_action,1,26.438250999490265,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,mixed_action,1,21.004784000069776,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q069,흙에 묻힌 물체를 조심스럽게 파내 확인한다,mixed_action,Normal,mixed_action,1,27.297669999825303,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,scenario_question,0,0.04114700004720362,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,scenario_question,0,0.02037900048890151,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,mixed_action,1,28.349874000014097,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,mixed_action,1,25.727595999342157,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,mixed_action,1,28.117905999351933,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,mixed_action,1,19.089763000010862,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q070,경비병이 돌아설 때까지 기둥 뒤에서 기다린다,mixed_action,Normal,mixed_action,1,20.347202999801084,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,scenario_question,0,0.04092700055480236,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,scenario_question,0,0.020044999473611824,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,combat_action,0,32.069677999970736,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,combat_action,0,20.022848999360576,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,combat_action,0,26.42526299950987,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,combat_action,0,21.655878000274242,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q071,강한 물살을 거슬러 반대편으로 헤엄친다,mixed_action,Normal,combat_action,0,22.170614999595273,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,scenario_question,0,0.04260100013198098,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,scenario_question,0,0.040746999729890376,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,mixed_action,1,34.288868999283295,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,mixed_action,1,25.36721300020872,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,mixed_action,1,23.451903999557544,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,combat_action,0,19.182443999852694,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q072,부서진 다리의 남은 부분을 밟으며 건너간다,mixed_action,Normal,combat_action,0,18.457909999597177,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,scenario_question,0,0.03552999987732619,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,scenario_question,0,0.016309999409713782,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,mixed_action,1,30.94534100000601,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,mixed_action,1,20.115338999858068,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,mixed_action,1,41.54982399995788,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,mixed_action,1,42.746764999719744,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q073,바닥에 쌓인 먼지가 끊긴 지점을 찾아본다,mixed_action,Hard,mixed_action,1,24.864963000254647,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,scenario_question,0,0.07148300028347876,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,scenario_question,0,0.032310999813489616,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,world_action,0,25.31313700001192,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,world_action,0,23.128579000513128,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,world_action,0,24.715802999708103,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,world_action,0,25.21655100008502,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q074,숨을 죽이고 순찰대가 지나가기를 기다릴게,mixed_action,Hard,world_action,0,23.774011000568862,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,scenario_question,0,0.04843500028073322,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,scenario_question,0,0.02357500034122495,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,mixed_action,1,29.247276000205602,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,mixed_action,1,22.735217999979795,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,mixed_action,1,28.418551999493502,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,mixed_action,1,21.946449000097346,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q075,다친 동료의 부목을 만들어 고정해 준다,mixed_action,Hard,mixed_action,1,19.65806599946518,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,scenario_question,0,0.043928999730269425,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,scenario_question,0,0.02155499987566145,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,mixed_action,1,38.66408400062937,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,mixed_action,1,59.42324800071219,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,mixed_action,1,65.85255299978598,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,mixed_action,1,56.40182499973889,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q076,천장에 달린 고리를 붙잡고 건너편으로 넘어간다,mixed_action,Hard,mixed_action,1,72.50477999969007,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,scenario_question,0,0.04184099998383317,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,scenario_question,0,0.02154199955839431,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,rule_question,0,31.1175099996035,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,rule_question,0,18.702827999732108,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,rule_question,0,18.122267999387986,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,rule_question,0,27.04622799956269,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q077,서로 다른 잉크 색을 비교해 위조된 기록인지 알아본다,mixed_action,Hard,rule_question,0,33.80099100013467,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,scenario_question,0,0.03939099951821845,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,scenario_question,0,0.018302999706065748,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,mixed_action,1,68.29082000058406,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,mixed_action,1,57.4360410000736,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,mixed_action,1,51.52112199994008,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,mixed_action,1,53.039530999740236,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q078,돌판의 홈에 맞춰 부품을 하나씩 끼워본다,mixed_action,Hard,mixed_action,1,48.61825099942507,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,scenario_question,0,0.05922700074734166,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,scenario_question,0,0.028888000088045374,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,combat_action,0,91.83381900038512,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,combat_action,0,36.15397099929396,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,combat_action,0,42.237542000293615,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,mixed_action,1,50.4302090002966,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q079,발밑의 흙이 무너지는지 조심스럽게 무게를 실어본다,mixed_action,Hard,mixed_action,1,64.2908259997057,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,scenario_question,0,0.0470649993076222,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,scenario_question,0,0.02319899977010209,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,mixed_action,1,53.05147700073576,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,mixed_action,1,24.973923999823455,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,mixed_action,1,22.777956999561866,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,mixed_action,1,20.491317000050913,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q080,낡은 지도의 기호를 해독해 숨겨진 길을 찾아낸다,mixed_action,Hard,mixed_action,1,21.484520000740304,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,0.05919399973208783,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,0.02433200006635161,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,35.648699999910605,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,24.05824000015855,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,21.18954900015524,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,35.83834500022931,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q081,이 성의 주인은 누구야?,scenario_question,Easy,scenario_question,1,30.646535999949265,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,0.049324999963573646,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,0.025178999749186914,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,42.484895000598044,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,31.96477299934486,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,22.43658699990192,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,32.259947000056854,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q082,가장 가까운 마을은 어디에 있어?,scenario_question,Easy,scenario_question,1,32.37771600015549,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,0.05220399998506764,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,0.026308999622415286,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,29.922643999270804,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,43.78895399986504,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,25.7171630000812,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,26.538860000073328,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q083,지금 퀘스트의 진행 상황을 알려줘,scenario_question,Easy,scenario_question,1,24.700840000150492,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,scenario_question,1,0.045371999476628844,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,scenario_question,1,0.01994400008697994,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,mixed_action,0,34.23470300003828,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,mixed_action,0,20.379125000545173,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,scenario_question,1,20.750144999510667,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,scenario_question,1,22.567619999790622,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q084,이 유적의 이름이 뭐야?,scenario_question,Easy,scenario_question,1,18.96947499972157,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,scenario_question,1,0.04160499975114362,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,scenario_question,1,0.021254999410302844,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,world_action,0,31.49205099998653,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,world_action,0,34.542352999778814,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,world_action,0,36.68471700075315,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,scenario_question,1,26.504671000111557,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q085,현재 일행에 합류한 인물들을 알려줘,scenario_question,Easy,scenario_question,1,19.0066149998529,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,scenario_question,1,0.06223299988050712,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,scenario_question,1,0.021739000658271834,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,mixed_action,0,26.71419699981925,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,mixed_action,0,26.559762999568193,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,mixed_action,0,21.90197699928831,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,mixed_action,0,56.30849799945281,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q086,이전에 받은 보상은 어떤 것들이 있었어?,scenario_question,Normal,scenario_question,1,47.815215000809985,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,scenario_question,1,0.054959000408416614,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,scenario_question,1,0.022742000510334037,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,combat_action,0,45.18227399967145,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,combat_action,0,27.210475000174483,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,combat_action,0,34.824604999812436,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,combat_action,0,21.7082199997094,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q087,왕국과 반란군의 관계는 어떻게 되어 있어?,scenario_question,Normal,scenario_question,1,21.509665999474237,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,0.04191599964542547,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,0.02025499998126179,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,34.72169999986363,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,22.886642999765172,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,23.74406499984616,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,19.76598900000681,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q088,동쪽 산맥 너머에는 어떤 지역이 펼쳐져 있어?,scenario_question,Normal,scenario_question,1,36.59040399998048,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,0.045730000238108914,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,0.02234499970654724,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,31.937859000208846,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,25.868813000670343,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,31.600214999343734,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,20.420955999725265,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q089,우리를 이곳으로 보낸 인물은 어떤 사람이야?,scenario_question,Normal,scenario_question,1,21.34130800004641,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,scenario_question,1,0.05338099981599953,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,scenario_question,1,0.030053000045882072,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,world_action,0,38.85894300037762,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,world_action,0,20.954521000021487,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,world_action,0,21.426969000458485,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,scenario_question,1,17.442312999264686,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q090,저 마차에 실려 있는 물건이 뭐지?,scenario_question,Normal,scenario_question,1,19.721472999663092,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,0.040672000068298075,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,0.020203000531182624,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,25.853475000076287,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,32.32332999959908,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,25.48884400039242,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,22.70601700001862,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q091,지난밤에 우리 일행을 따라온 존재가 있었어?,scenario_question,Normal,scenario_question,1,19.324492000123428,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,0.046346999624802265,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,0.018549999367678538,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,27.476538999508193,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,21.810115000334918,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,32.159571000192955,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,24.616611999590532,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q092,지금까지 만난 적 중 살아남은 자가 있나?,scenario_question,Normal,scenario_question,1,27.532260000043607,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,0.04053900011058431,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,0.01929300015035551,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,34.73338200001308,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,21.170300999983738,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,20.427290000043286,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,19.582141999308078,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q093,저 문양을 전에 본 적이 있었던가,scenario_question,Hard,scenario_question,1,24.92170999994414,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,scenario_question,1,0.42502199994487455,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,scenario_question,1,0.025305000235675834,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,rule_question,0,27.61946699956752,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,rule_question,0,21.260972000163747,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,rule_question,0,27.217942000788753,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,scenario_question,1,19.5053880006526,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q094,우리 일행이 지닌 증거만으로 알 수 있는 사실을 정리해 줘,scenario_question,Hard,scenario_question,1,19.099490999906266,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,0.040691000322112814,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,0.021476999791048,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,30.929382000067562,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,21.52597400072409,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,21.898498999689764,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,24.663457999849925,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q095,마을 사람들이 북쪽 숲에 가지 않는 이유가 밝혀졌나,scenario_question,Hard,scenario_question,1,22.849785999824235,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,scenario_question,1,0.03732900040631648,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,scenario_question,1,0.020698999833257403,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,world_action,0,33.21929100002308,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,world_action,0,26.282042999810074,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,world_action,0,19.685075999404944,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,scenario_question,1,17.54722199984826,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q096,그 사제가 처음 우리에게 전했던 말이 뭐였더라,scenario_question,Hard,scenario_question,1,17.16069800022524,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,scenario_question,1,0.04166100006841589,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,scenario_question,1,0.020401000256242696,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,mixed_action,0,50.70514700037165,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,mixed_action,0,41.82975200001238,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,mixed_action,0,50.52746000001207,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,scenario_question,1,52.52139799995348,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q097,이 장소에서 발견된 기록은 어느 시대의 것이지,scenario_question,Hard,scenario_question,1,57.07012099992426,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,scenario_question,1,0.048875999709707685,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,scenario_question,1,0.022316000467981212,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,mixed_action,0,83.69093900000735,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,mixed_action,0,57.84488900008,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,mixed_action,0,52.434156000344956,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,scenario_question,1,57.40956899990124,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q098,지금 이 방에서 확인된 출입구를 전부 설명해 줘,scenario_question,Hard,scenario_question,1,63.513928999782365,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,scenario_question,1,0.061828000070818234,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,scenario_question,1,0.023421999685524497,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,mixed_action,0,150.65967099963018,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,mixed_action,0,152.02319800027908,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,mixed_action,0,144.93571799994243,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,mixed_action,0,115.25651100055256,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q099,지난 교전에서 사라진 궁수의 행방에 관한 정보가 있어?,scenario_question,Hard,scenario_question,1,94.08420300042053,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Regex,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,0.051651999456225894,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Keyword,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,0.03499200010992354,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Vector,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,96.03548199993384,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V1,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,132.9346410002472,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,124.08133000008092,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid + Keyword + Vector,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,46.98241700043582,,,,,,,,,,,intent_evaluation_new(1).csv
+evaluation,new,Hybrid V2,Q100,우리가 구해낸 아이가 원래 살던 곳은 어딘지 기억해?,scenario_question,Hard,scenario_question,1,41.03458800000226,,,,,,,,,,,intent_evaluation_new(1).csv
